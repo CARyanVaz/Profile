@@ -3,7 +3,7 @@ var q=document.getElementById('blog-q'); if(!q) return;
 var items=[].slice.call(document.querySelectorAll('.qa')), cats=[].slice.call(document.querySelectorAll('.blog-cat')),
 st=document.getElementById('blog-status'), none=document.getElementById('blog-none'),
 chips=document.querySelector('.blog-chips'), tab='all', extra={}, PREVIEW=4, STEP=12;
-var BANKS={'income-tax-questions-and-answers':'Income tax','gst-questions-and-answers':'GST','nri-taxation-questions-and-answers':'NRI taxation','tds-questions-and-answers':'TDS','tcs-questions-and-answers':'TCS','accounts-and-cfo-questions-and-answers':'Accounts and CFO','audit-questions-and-answers':'Audit'};
+var BANKS={'income-tax-questions-and-answers':'Income tax','gst-questions-and-answers':'GST','nri-taxation-questions-and-answers':'NRI taxation','tds-questions-and-answers':'TDS','tcs-questions-and-answers':'TCS','accounts-and-cfo-questions-and-answers':'Accounts and CFO','audit-questions-and-answers':'Audit','automation-questions-and-answers':'Automation'};
 /* chips become filter buttons: All plus one per category */
 var li=document.createElement('li'); chips.insertBefore(li,chips.firstChild);
 var tot=items.length; li.innerHTML='<a href="#all">All <span class="count">'+tot+'</span></a>';

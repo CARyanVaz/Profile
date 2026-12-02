@@ -1,0 +1,395 @@
+{
+ "slug": "automation-questions-and-answers",
+ "date": "2026-12-02",
+ "title": "Accounting Automation Questions and Answers: Python, VBA, Excel, Tally, TDS and Payroll",
+ "desc": "Q&A bank on automating accounting work: Python, VBA and Excel, Power Query, Tally, bank and GST reconciliation, TDS working and payroll.",
+ "crumb": "Automation questions and answers",
+ "service_url": "../../services/finance-automation/",
+ "service_name": "Finance automation",
+ "h1": "Automation questions and answers: Python, VBA, Excel, Tally, TDS and payroll",
+ "lead": "What people ask about automating accounting, tax working and payroll: which tools to use, what to automate first and how to keep it accurate and safe.",
+ "status": "First batch, 2 December 2026. Practice guidance from Vaz & Associates on tools and methods.",
+ "cat": "cat-automation",
+ "related": [
+  [
+   "../../services/finance-automation/",
+   "Finance automation"
+  ],
+  [
+   "../../services/automated-bookkeeping/",
+   "Automated bookkeeping"
+  ],
+  [
+   "../../services/google-apps-script/",
+   "Google Apps Script"
+  ],
+  [
+   "../../services/technology-chartered-accountant/",
+   "Technology for chartered accountants"
+  ]
+ ],
+ "cta_title": "Have a repetitive task you want automated?",
+ "cta_text": "Tell us the task, the files involved and how often it runs. We will say what can be automated and what it would take.",
+ "items": [
+  {
+   "q": "What is accounting automation?",
+   "a": "<p>It is using software to do repetitive accounting work without manual typing: importing bank statements, matching entries, posting journals, preparing returns data, generating reports and sending reminders. The aim is fewer errors and less time on mechanical work, so people can spend more on review and judgement.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "Which accounting tasks suit automation first?",
+   "a": "<p>Start with high-volume, rule-based work: bank statement import and matching, expense and sales data entry from files, GST 2B and purchase register matching, TDS working from ledgers, payroll sheets, and month-end reports. Avoid starting with tasks that need judgement every time.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "Which accounting tasks should not be automated?",
+   "a": "<p>Anything where a wrong output has no check before it goes out: filing a return without review, paying a vendor, or booking a journal in a closed period. Automate the preparation and keep a human approval before the action.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "Is automation going to replace accountants?",
+   "a": "<p>It replaces typing and matching, not responsibility. Someone must still decide treatment, review exceptions, sign statutory documents and answer to the client or department. Accountants who automate the routine work usually take on more advisory work.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "How do I start automating my accounting practice or business?",
+   "a": "<p>Pick one repeated task, write down the steps and the rules, collect sample files, build a small script or sheet, run it side by side with the manual work for a month, and compare. Move to the next task only when the first one is stable.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "What should I check before I automate a process?",
+   "a": "<p>That the manual process is already correct and documented, that inputs come in a stable format, that you can verify the output against a source, and that exceptions are listed with an owner. Automating a broken process only produces wrong answers faster.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "How do I measure whether automation is worth it?",
+   "a": "<p>Compare hours saved per month at your effective hourly cost against build time, software cost and maintenance. Add the value of fewer errors and faster closing. If a task happens once a year and takes an hour, it is rarely worth automating.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "What are the risks of accounting automation?",
+   "a": "<p>Silent errors when the input format changes, wrong rules applied at scale, loss of data through bad scripts, dependence on one person who built it, and confidential data leaving your control. Every automation needs a test set, a log, a backup and a named owner.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "How do I keep an audit trail in an automated process?",
+   "a": "<p>Keep the original input files untouched, write outputs to a new file with a date and version, log which rule matched each item, and record who ran it and when. A reviewer should be able to trace any output figure back to its source row.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "Can Excel automate accounting work without programming?",
+   "a": "<p>Yes, to a good extent. Formulas such as XLOOKUP or INDEX and MATCH, pivot tables, Power Query for cleaning and combining files, and data validation handle many routine tasks. Learn these before VBA or Python.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "What is Power Query and how does it help accountants?",
+   "a": "<p>Power Query is a tool inside Excel for importing data from files, cleaning it and combining it with a repeatable set of steps. For example, you can combine twelve monthly bank statements, remove blank rows and split narrations. When next month's file arrives, you refresh instead of redoing the steps.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "What is VBA in Excel?",
+   "a": "<p>Visual Basic for Applications is the built-in programming language of Excel. A macro is a saved set of steps, recorded or written in VBA, that Excel can repeat on a click. It is used to format reports, merge files, generate payslips and run checks.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "How do I learn VBA for accounting?",
+   "a": "<p>Record a macro of a task you do often, open it in the editor and read the code. Then change small things, such as the range or the file name. Learn loops, conditions, ranges and how to read and write files. A few weeks of practice on real tasks is better than a long course.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "What are common VBA macros accountants use?",
+   "a": "<p>Formatting a trial balance, splitting a sheet into one file per party, merging many workbooks into one, sending statements by email, comparing two lists to find unmatched items, and creating payslips in PDF from a payroll sheet.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "How do I write a VBA macro to compare two lists?",
+   "a": "<p>Loop through the first list and look up each value in the second, then mark matched and unmatched rows in a status column. For large lists use a Dictionary object instead of repeated lookups, as it is much faster. Always report unmatched items separately with a reason column.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "Is VBA still worth learning, or should I learn Python?",
+   "a": "<p>VBA is good if your work stays inside Excel and Office on Windows and needs quick tools. Python handles larger data, many file types, web and API work and runs on any system. Many accountants use VBA first and add Python later. Choose by the tasks you have, not the fashion.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "Why does my VBA macro run slowly?",
+   "a": "<p>The usual causes are screen updating, automatic recalculation and cell-by-cell reads and writes. Turn off screen updating and calculation while the macro runs, read a range into an array, work in memory and write the result back once.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "Can VBA macros be a security risk?",
+   "a": "<p>Yes. Macros from unknown files can run harmful code. Open macro files only from trusted sources, keep macro-enabled files in a trusted location, and do not enable macros in files received by email without checking.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "What are the limits of Excel for automation?",
+   "a": "<p>Excel gets slow with very large files, has no real audit trail, and is easy to break by accident. When many people or many entities are involved, move the data to a database or accounting software and use Excel only for reporting.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "How can Python be used in accounting?",
+   "a": "<p>Python reads and combines Excel, CSV and PDF files, cleans data, matches records, runs checks, builds reports and talks to software through APIs. Common uses are bank reconciliation, GST 2B matching, TDS working, ledger scrutiny, payroll sheets and report generation.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "Do accountants need to learn Python?",
+   "a": "<p>It is not a requirement, but it is useful once your tasks involve large files or many formats. A few libraries cover most needs. Start with one task you repeat and build up from there.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "Which Python libraries are useful for accountants?",
+   "a": "<p>Pandas for tables and matching, openpyxl or xlsxwriter for Excel files, pdfplumber or similar for reading PDFs, requests for web and API calls, and matplotlib for charts. Read each library's own documentation for the current usage.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "How do I read an Excel bank statement in Python?",
+   "a": "<p>Use pandas to read the sheet into a table, then clean the columns:<pre><code>import pandas as pd\ndf = pd.read_excel('bank.xlsx', skiprows=5)\ndf = df.dropna(subset=['Date'])\ndf['Amount'] = df['Credit'].fillna(0) - df['Debit'].fillna(0)</code></pre>The skipped rows and column names depend on the bank's format, so adjust them for each file.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "How do I match bank entries with ledger entries in Python?",
+   "a": "<p>Merge the two tables on amount and date, then handle the leftovers by a looser rule such as amount with a date window or a reference number. Output three lists: matched, unmatched in bank and unmatched in books, with a reason against each unmatched item.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "How do I read PDF bank statements or invoices with Python?",
+   "a": "<p>Text-based PDFs can be read with a PDF text library, and tables can often be extracted. Scanned PDFs need OCR first. Always compare totals from the extracted data with the totals printed on the document to catch missed rows.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "Can Python reconcile GSTR-2B with the purchase register?",
+   "a": "<p>Yes. Read both files, clean the GSTIN and invoice number (strip spaces, make case and format consistent), then match on GSTIN, invoice number and amount with a small tolerance. Output matched, mismatched in amount or date, in 2B only, and in books only.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "How do I clean invoice numbers before matching?",
+   "a": "<p>Remove spaces, slashes, dashes and leading zeros, change to one case and compare the cleaned strings. Keep the original value in a separate column so a reviewer can see the raw entry.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "Is it safe to use Python with client data?",
+   "a": "<p>It is as safe as the machine and files it runs on. Keep data on an encrypted, access-controlled device, do not paste client data into online tools without permission, avoid sending files to third-party services, and delete working copies when done. Personal data of clients is covered by data protection law.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "How do I schedule a Python script to run every day or month?",
+   "a": "<p>On Windows use Task Scheduler, on Linux or macOS use cron, or use a hosted scheduler. Make the script write a log file and send an alert if it fails, so a silent failure does not go unnoticed.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "How do I share a Python tool with a non-programmer colleague?",
+   "a": "<p>Give it a simple front end: a command with clear prompts, a small web form, or a one-click shortcut, plus written instructions, sample input and a test file. Keep the code in version control so changes can be tracked.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "Can I use Python to generate payslips or statements in bulk?",
+   "a": "<p>Yes. Read the payroll or ledger table, fill a template for each person, and save each as a PDF or Excel file with a clear file name. Check a sample against the source before sending any of them out.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "How do I learn Python for accounting from scratch?",
+   "a": "<p>Learn the basics of variables, loops, functions and files, then pandas for tables. Practise on your own anonymised data, such as a bank statement or a sales register. Build small tools that you actually use.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "Can Tally be automated?",
+   "a": "<p>Yes. Tally can import and export data through XML, and through ODBC and TDL customisation. A script can post vouchers from a spreadsheet or pull ledgers into a report. Test on a copy of the company before using on live data.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "How do I import bank statement entries into Tally automatically?",
+   "a": "<p>Convert the statement to the format Tally accepts (Excel or XML), map each narration to a ledger by rules, check the preview and import. Keep a mapping sheet of narration keywords to ledgers, and review entries that do not match any rule.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "How can I export Tally data to Excel for reports?",
+   "a": "<p>Use Tally's export option for reports, or fetch data through its interface into Excel or a script. A common setup is to refresh a monthly Excel pack from Tally data with Power Query or a script.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "What is TDL in Tally?",
+   "a": "<p>Tally Definition Language is used to customise Tally screens, reports and fields. It suits changes inside Tally, while scripts outside suit file handling and reporting. Use it carefully, since a customisation may need updating when Tally is upgraded.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "Can QuickBooks, Zoho Books or other cloud software be automated?",
+   "a": "<p>Most have an API and integration options that allow invoices, bills and bank feeds to be created or read by scripts. Read the vendor's current API documentation and limits before building.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "What is Google Apps Script and how is it useful?",
+   "a": "<p>It is JavaScript that runs inside Google Sheets, Docs, Gmail and Drive. It can send reminder emails from a sheet, create PDFs from a template, and move data between files. It suits teams already working in Google Workspace.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "What is the difference between RPA and scripting?",
+   "a": "<p>RPA tools imitate a person clicking through software screens and are used where there is no API. Scripts work with files and APIs directly and are more stable. Use RPA only where a direct route does not exist, since screen changes break it.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "Can AI tools help with accounting work?",
+   "a": "<p>They can summarise documents, draft explanations, suggest ledger mapping and write small scripts. The output must be checked by a person, and client data should not be sent to a service without permission and a review of its data terms. They do not replace the rules of your chart of accounts.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "How can TDS calculation be automated?",
+   "a": "<p>Keep a master of vendors with PAN status, section and rate, then compute TDS from each bill using rules held in a table. A sheet or script reads the ledger, applies the rule, and gives a payable list and a working for the return. The rule table must be updated whenever rates or thresholds change.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "How do I automate TDS return preparation?",
+   "a": "<p>Prepare the deductee data (name, PAN, amount, date, section, tax) in the format the return utility asks for, from the ledger. Run checks for missing PAN, wrong section, late deposit and mismatch with challans, then generate the file for validation. Read the utility's current specification before building.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "Can I automate TDS challan reconciliation?",
+   "a": "<p>Yes. List challans from the books and from the department's statement, match on amount, date and challan number, and report differences. Run it before each quarterly return so that mismatches are fixed before filing.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "How can I check PAN and section errors in TDS in bulk?",
+   "a": "<p>Add checks in the sheet: blank or malformed PAN, deductee type that does not fit the section, amounts below or above the limit applied, and duplicate bills. Flag them for review instead of correcting automatically.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "Can Python or Excel do the TDS on salary working?",
+   "a": "<p>Yes, the computation can be built in a sheet or script from the pay data and the employee's declarations, with rules held in a table. The rules for the year, the regime and the slabs must be taken from the current law and rules, and the tool should be tested against known cases.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "How can I automate reminders for TDS due dates?",
+   "a": "<p>Keep a calendar of due dates in a sheet, and run a script or calendar rule to send reminders to the person who handles each payment and return. Check the dates against the current notified dates every year.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "How can payroll be automated?",
+   "a": "<p>Keep an employee master, a monthly input sheet for attendance and changes, and a calculation sheet or script that computes earnings, deductions and net pay by rule. Then generate payslips, bank transfer files and statutory working from the same data, with a review before release.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "Can I make a payroll sheet in Excel?",
+   "a": "<p>Yes. Use one sheet for the master, one for monthly inputs and one for calculation, with formulas that read the master. Protect formula cells, lock past months and keep a copy of each month's final version.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "How do I generate payslips in bulk?",
+   "a": "<p>From the payroll sheet, use a mail merge, a VBA macro, a Google Apps Script or a Python script to fill a template and save a PDF for each employee. Protect each file with a password if it is emailed, and send only to the employee's own address.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "How should payroll data be protected?",
+   "a": "<p>Limit access to named people, store files in a controlled folder, do not circulate whole sheets, protect payslip files and delete working copies after use. Salary data is personal data and should be handled under the data protection law.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "What checks should payroll automation have?",
+   "a": "<p>Compare headcount with last month, list new joiners and leavers, flag large changes in net pay, check totals against the bank file and make a second person review before payment. Keep each month's inputs and outputs together.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "Can payroll software replace a manual payroll?",
+   "a": "<p>It can handle the calculations, statutory working and payslips, which saves time and reduces errors. You still need to supply correct inputs, apply company policies and review the output. Compare at least two options on statutory coverage, support and data export.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "How do I automate monthly MIS reports?",
+   "a": "<p>Pull the trial balance from the accounting software, map accounts to report lines in a table, and build the profit and loss, balance sheet, ageing and ratios from that map. A refresh then updates the whole pack. Add a short commentary written by a person.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "How do I automate receivable reminders?",
+   "a": "<p>Keep an ageing list updated from the books, and send a standard reminder by email or message to customers above a set age. Include invoice number, date and amount, and leave a human step for sensitive or disputed accounts.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "What is a good first automation project for a small CA practice?",
+   "a": "<p>A client document tracker with reminders, a bank reconciliation helper, or a monthly MIS template. Each is small, repeatable and easy to check, and each saves time every month.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "How do I document an automation so someone else can run it?",
+   "a": "<p>Write what it does, what input files it needs and their format, how to run it, what the output files mean, known limits and who to call when it fails. Keep a sample input and expected output for testing.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "What does it cost to automate accounting work?",
+   "a": "<p>Excel and Python are free; the cost is your time or a developer's. Software subscriptions and API plans are charged by vendors. A small tool for one task can be built in days; a full workflow across systems takes longer and needs maintenance. Ask for a fixed scope and a test plan before you pay.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "Can payroll for the whole company be outsourced to a chartered accountant?",
+   "a": "<p>Yes. Many companies hand the monthly payroll to a chartered accountant or an accounting firm. The firm collects attendance and changes, computes salaries and deductions, prepares payslips and bank files, and handles the statutory workings and returns. The company stays responsible for approving the payroll and funding it.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "What does outsourced payroll management usually include?",
+   "a": "<p>Employee master maintenance, monthly salary computation, payslips, bank payment file, provident fund and ESI workings, professional tax, TDS on salary, Form 16 and year-end statements, joiner and leaver processing and MIS on payroll cost. The scope should be listed in the engagement letter.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "What inputs must the company give for outsourced payroll?",
+   "a": "<p>Attendance and leave, new joiners and leavers with documents, salary revisions, reimbursements, loans and advances, tax declarations and proofs from employees, and approval of the draft before payment. A fixed monthly cut-off date avoids delays.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "How does outsourced payroll work month to month?",
+   "a": "<p>The company sends inputs by the cut-off date. The firm prepares the draft payroll, the company checks and approves, the firm issues payslips and the bank file and prepares the statutory payments and returns for the month. Records are kept for every cycle.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "What are the benefits of outsourcing payroll to a CA?",
+   "a": "<p>Fewer calculation and compliance errors, no need for in-house payroll expertise, continuity when staff leave, one point for payroll and TDS on salary, and time saved for the finance team. A CA can also link payroll to the books.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "What are the risks of outsourcing payroll?",
+   "a": "<p>Salary data is sensitive, so confidentiality and access control matter. Delays in inputs cause delays in output, and unclear scope causes disputes. Use a written engagement, a data protection undertaking and an agreed check before each payment.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "What should be in the engagement letter for outsourced payroll?",
+   "a": "<p>Scope of services, monthly calendar and cut-offs, who approves, fees and how they change with headcount, data handling and confidentiality, responsibility for errors, handover on termination and the period for which records are kept.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "How are fees for outsourced payroll usually decided?",
+   "a": "<p>Commonly a fixed monthly fee based on headcount and the services in scope, with extra charges for one-off work such as year-end returns. The fee is agreed in the engagement letter, and varies by firm and city.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "Can a CA also file the company's TDS returns?",
+   "a": "<p>Yes. TDS returns on salary and on payments to vendors and professionals are commonly prepared and filed by a chartered accountant for the company, using the company's TAN and the deduction details from its books. The company remains the deductor and is responsible for correct deduction and deposit.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "What does outsourced TDS compliance include?",
+   "a": "<p>Reviewing payments for deduction, computing TDS, tracking deposit due dates, preparing the quarterly returns, reconciling with the department's statements, correcting defaults, issuing certificates to deductees and replying to notices. The scope should be written down.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "What does a company need to give for TDS return filing?",
+   "a": "<p>Vendor and employee details with PAN, payment ledgers, bills and contracts where needed, challans with payment details, and the company's TAN and portal access as agreed. The firm should be told of any change in rates or PAN status.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "How do I choose a chartered accountant for payroll and TDS outsourcing?",
+   "a": "<p>Look for experience with companies of your size, a clear scope and calendar, data security practices, a named person responsible, references and a sensible fee. Ask for a short trial period or a clear exit and handover clause.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "Can a company keep payroll in-house and outsource only TDS returns?",
+   "a": "<p>Yes. Many do. The in-house team produces the payroll and the ledger, and the CA does the TDS working, returns and reconciliations. Agree on how data flows between the two each month.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "Does the company stay responsible if the CA makes an error in payroll or TDS?",
+   "a": "<p>The deductor remains responsible to the department and employees under the law, whoever prepares the work. The engagement letter sets out the arrangement between the company and the CA. Careful review before payment and filing reduces the risk.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "Which payroll and TDS tasks can be automated within an outsourced arrangement?",
+   "a": "<p>Salary computation, payslip generation, bank files, challan and ledger matching, TDS working and return data preparation can be largely automated. Approvals, exception handling and final review stay with people.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  }
+ ]
+}
