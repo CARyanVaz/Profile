@@ -1,0 +1,235 @@
+{
+ "slug": "tds-questions-and-answers",
+ "date": "2026-12-02",
+ "title": "TDS Questions and Answers: Rates, Thresholds, Due Dates and Returns",
+ "desc": "Q&A bank on TDS: rates, thresholds, due dates, returns, certificates, interest and penalty, with the basis of each answer. Checked 2 Dec 2026.",
+ "crumb": "TDS questions and answers",
+ "service_url": "../../services/tds-tcs/",
+ "service_name": "TDS and TCS",
+ "h1": "TDS questions and answers: rates, thresholds, due dates and returns",
+ "lead": "A growing bank of questions we are asked about TDS. Each answer names its basis, and where sources differ we say so.",
+ "status": "First batch, 2 December 2026. Figures follow the Income-tax Act, 1961 as amended to Finance Act 2025. Income-tax Act, 2025 references are unconfirmed pending the Gazette text. For professional review.",
+ "cat": "cat-tds",
+ "related": [
+  [
+   "../../services/tds-tcs/",
+   "TDS and TCS"
+  ],
+  [
+   "../tds-on-rent-threshold-rates-section-393/",
+   "TDS on rent"
+  ],
+  [
+   "../quarterly-tds-returns/",
+   "Quarterly TDS returns"
+  ],
+  [
+   "../tds-nri-property-sale-mumbai/",
+   "TDS on NRI property sale"
+  ]
+ ],
+ "cta_title": "Need TDS handled correctly every month?",
+ "cta_text": "We deduct, deposit, file and reconcile. Send a recent ledger and we will tell you what applies.",
+ "items": [
+  {
+   "q": "What is TDS and who has to deduct it?",
+   "a": "<p>TDS is tax deducted by the payer at the time of paying or crediting certain payments such as salary, interest, rent, contractor and professional fees. The deductor deposits it with the government and reports it to the department, and the receiver gets credit in Form 26AS and AIS.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review."
+  },
+  {
+   "q": "What is a TAN and who needs one?",
+   "a": "<p>TAN is a ten-character number that a deductor must quote on challans, returns and certificates. Anyone deducting tax needs one, except individuals and HUFs paying rent or buying property under the once-a-year routes, which use PAN.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review."
+  },
+  {
+   "q": "What is the TDS rate on contractor payments?",
+   "a": "<p>Payments to contractors are at 1% where the contractor is an individual or HUF and 2% for others. Payments for transport contractors with a PAN declaration have no deduction in the usual case.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 194C."
+  },
+  {
+   "q": "What is the threshold for TDS on contractor payments?",
+   "a": "<p>Deduction applies where a single payment exceeds Rs 30,000 or total payments in the year exceed Rs 1,00,000.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 194C."
+  },
+  {
+   "q": "What is the TDS rate on professional fees?",
+   "a": "<p>Professional and technical fees are at 10%. Fees for technical services (not professional), call-centre payments and certain others are at 2%.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 194J."
+  },
+  {
+   "q": "What is the threshold for TDS on professional fees?",
+   "a": "<p>Rs 50,000 in a year for each payee, after Finance Act 2025 raised it from Rs 30,000, with effect from 1 April 2025.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 194J."
+  },
+  {
+   "q": "Is TDS on director's fees different?",
+   "a": "<p>Fees paid to a director that are not salary are treated as fees under 194J at 10%. Whether any threshold applies to them is not settled in our reading, so confirm for your case.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 194J. Check for your case."
+  },
+  {
+   "q": "What is the TDS rate on commission and brokerage?",
+   "a": "<p>5% on commission or brokerage, other than insurance commission.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 194H."
+  },
+  {
+   "q": "What is the threshold for TDS on commission?",
+   "a": "<p>Rs 20,000 in the year under the earlier rule. Finance Act 2025 is reported to have changed it to Rs 15,000. Sources differ in what they list. Mark for confirmation against the Act.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 194H. Sources differ; confirm."
+  },
+  {
+   "q": "What is the TDS rate on interest other than interest on securities?",
+   "a": "<p>10%, for interest paid by anyone other than an individual or HUF who is not under tax audit.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 194A."
+  },
+  {
+   "q": "What is the threshold for TDS on interest from a bank?",
+   "a": "<p>Rs 50,000 a year for ordinary customers and Rs 1,00,000 for senior citizens, after Finance Act 2025. Other interest has a Rs 10,000 threshold in the earlier rule; confirm.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 194A."
+  },
+  {
+   "q": "What is TDS on rent and what is the threshold?",
+   "a": "<p>See our guide on TDS on rent. All five sources we read give Rs 50,000 for a month or part of a month; one adds Rs 6 lakh a year. Each view is named there.</p>",
+   "basis": "Published commentary named in our guide on rent TDS. Sources differ."
+  },
+  {
+   "q": "What is TDS on purchase of property?",
+   "a": "<p>A buyer deducts 1% of the price where the seller is a resident and the value is Rs 50 lakh or more. It is paid using Form 26QB, using the buyer's PAN and no TAN.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 194-IA."
+  },
+  {
+   "q": "What is the rate of TDS on property sold by an NRI?",
+   "a": "<p>The buyer deducts under section 195 at the capital gains rate, plus surcharge and cess, on the full amount unless a lower-deduction certificate is obtained. See our guide on TDS on NRI property sale.</p>",
+   "basis": "See our guide on TDS on NRI property sale. Primary text to be checked."
+  },
+  {
+   "q": "Who deducts TDS on purchase of goods?",
+   "a": "<p>A buyer whose turnover exceeded Rs 10 crore in the previous year deducts 0.1% on purchases over Rs 50 lakh from one seller in the year. It applies on the amount above Rs 50 lakh.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 194Q."
+  },
+  {
+   "q": "What is TDS on salary?",
+   "a": "<p>The employer deducts tax on estimated income at the average slab rate for the year, after the employee's regime choice and declared investments. It is reported in Form 24Q and Form 16.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 192."
+  },
+  {
+   "q": "When is TDS to be deposited?",
+   "a": "<p>By the 7th of the next month. For March, the deposit is due on 30 April.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Rule 30."
+  },
+  {
+   "q": "What is the interest for late deduction or late payment of TDS?",
+   "a": "<p>1% a month or part of a month from the date it was deductible to the date of deduction, and 1.5% a month or part of a month from the date of deduction to the date of deposit.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 201(1A)."
+  },
+  {
+   "q": "What are the due dates for quarterly TDS returns?",
+   "a": "<p>31 July, 31 October, 31 January and 31 May for the four quarters of the financial year.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Rule 31A. Dates are moved when the department extends them."
+  },
+  {
+   "q": "What is the late fee for filing a TDS return late?",
+   "a": "<p>Rs 200 a day until the return is filed, capped at the TDS amount for that return.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 234E."
+  },
+  {
+   "q": "Is there a penalty for not filing a TDS return?",
+   "a": "<p>A penalty from Rs 10,000 to Rs 1,00,000 may be levied in addition to the late fee, if the return is not filed within a year of the due date and the tax and fee have not been paid.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Sections 234E, 271H."
+  },
+  {
+   "q": "What is Form 16 and when is it issued?",
+   "a": "<p>Form 16 is the employer's TDS certificate for salary. It is due by 15 June after the end of the financial year.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Rule 31."
+  },
+  {
+   "q": "What is Form 16A?",
+   "a": "<p>Form 16A is the TDS certificate for non-salary payments. It is issued every quarter, within 15 days of the due date of the quarterly return.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Rule 31."
+  },
+  {
+   "q": "What is Form 26AS and how is it linked to TDS?",
+   "a": "<p>Form 26AS lists tax deducted against your PAN as reported by deductors, along with advance tax and some high-value transactions. TDS credit appears there only after the deductor files the return.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review."
+  },
+  {
+   "q": "What happens if the deductor deducted TDS but did not deposit it?",
+   "a": "<p>The receiver's credit follows the deductor's return, and a mismatch may stop it. Ask the deductor to file or correct the return, and keep the certificate and bank entries.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review."
+  },
+  {
+   "q": "Can I claim TDS credit that is not shown in Form 26AS?",
+   "a": "<p>The credit is allowed only against what the deductor has reported. Where it is missing, ask the deductor to correct the return and keep proof of deduction.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review."
+  },
+  {
+   "q": "What is the higher rate for no PAN?",
+   "a": "<p>Where the payee does not give a PAN, tax is deducted at the higher of the applicable rate, 20% and certain other rates.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 206AA."
+  },
+  {
+   "q": "Is there a higher rate for non-filers of returns?",
+   "a": "<p>Section 206AB (higher rate for specified persons who did not file returns) was reported as omitted from 1 April 2025 by Finance Act 2025. Confirm in the Act.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 206AB. Confirm."
+  },
+  {
+   "q": "How do I get a lower or nil TDS certificate?",
+   "a": "<p>The payee applies on Form 13 with details of estimated income and the TDS expected. The Assessing Officer may then issue a certificate, valid for the stated period.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 197."
+  },
+  {
+   "q": "What is Form 15G and Form 15H?",
+   "a": "<p>They are declarations by a payee whose total income is below the taxable limit, asking the payer, for example a bank, not to deduct TDS on interest. Form 15H is for senior citizens.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 197A."
+  },
+  {
+   "q": "What is TDS on cash withdrawals?",
+   "a": "<p>TDS applies on cash withdrawals above Rs 1 crore in a year from a bank account, at 2%. Higher rate applies where returns for three years were not filed.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 194N."
+  },
+  {
+   "q": "What is TDS on winnings from a lottery or online game?",
+   "a": "<p>At 30% on winnings from lottery, crossword or online games, and on horse racing above the threshold.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Sections 194B, 194BA, 194BB."
+  },
+  {
+   "q": "What is TDS on payment to an e-commerce operator or participant?",
+   "a": "<p>The e-commerce operator deducts at 0.1% on gross sales by the participant, with a threshold of Rs 5 lakh a year for individuals or HUFs with a PAN or Aadhaar.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 194-O."
+  },
+  {
+   "q": "Is TDS on the GST amount in an invoice?",
+   "a": "<p>The department's circulars have said TDS may be on the amount excluding GST where GST is shown separately in the invoice. Confirm the circular and its section before relying on it.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review."
+  },
+  {
+   "q": "When is TDS deducted: on payment or on credit?",
+   "a": "<p>Normally the earlier of credit to the payee's account (including provision at year end) or payment. Check for each section.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review."
+  },
+  {
+   "q": "What is a TDS default and what are its consequences?",
+   "a": "<p>A default is not deducting, short deducting, or not depositing. It leads to interest, a possible disallowance of 30% of the expense in the deductor's accounts, and possible penalty.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Sections 40(a)(ia), 201."
+  },
+  {
+   "q": "How can a TDS demand shown on TRACES be resolved?",
+   "a": "<p>Check the default summary, correct the statement or pay the shortfall with interest, and file a correction return if the issue is a data error.</p>",
+   "basis": "General practice; no statutory figure involved."
+  },
+  {
+   "q": "What is a correction statement for a TDS return?",
+   "a": "<p>A statement filed to fix errors such as wrong PAN, wrong challan details or wrong amounts, usually made through the TRACES or the filing utility.</p>",
+   "basis": "General practice; no statutory figure involved."
+  },
+  {
+   "q": "What records should a deductor keep?",
+   "a": "<p>Agreements, invoices, PAN of payees, challans, certificates, returns and bank entries. Keep them for at least as long as assessments for the year can be reopened.</p>",
+   "basis": "General practice; no statutory figure involved."
+  },
+  {
+   "q": "How does Vaz & Associates help with TDS?",
+   "a": "<p>We register for TAN, work out deduction on each payment, deposit tax, file quarterly returns, issue certificates and clear TRACES defaults. Send us a sample ledger to start.</p>",
+   "basis": "General practice; no statutory figure involved."
+  }
+ ]
+}
