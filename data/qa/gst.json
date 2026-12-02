@@ -220,6 +220,36 @@
    "q": "What did the Finance Act 2026 change about the National Appellate Authority?",
    "a": "<p>Section 156 of the Finance Act, 2026 inserts section 101A(1A) in the CGST Act: until the National Appellate Authority is constituted, the Government, on the Council's recommendation, may notify an existing authority, which includes a Tribunal, to hear appeals under section 101B. Section 1(2)(a) says section 156 came into force on 1 April 2026; sections 153 to 155 await notification.</p>",
    "basis": "CGST Act, 2017, Finance Act, 2026, sections 1(2)(a) and 156, inserting section 101A(1A) of the CGST Act."
+  },
+  {
+   "q": "How do I file GSTR-1 and GSTR-3B?",
+   "a": "<p>GSTR-1 reports your outward supplies. Prepare it from your sales records and upload or enter the invoice details on the GST portal. GSTR-3B is the summary return in which you declare outward tax, claim input tax credit and pay the tax. In practice the order is: finalise sales, file GSTR-1, compare purchases with GSTR-2B, then fill and file GSTR-3B after paying through the cash or credit ledger. Frequency (monthly or quarterly) and due dates depend on your turnover and scheme; see the compliance calendar.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. It describes the process only. Due dates and frequency were not checked here."
+  },
+  {
+   "q": "Why is my input tax credit not showing in GSTR-2B?",
+   "a": "<p>Common reasons: the supplier has not filed their GSTR-1, or filed it after the cut-off for that month; the invoice was reported under the wrong GSTIN or with the wrong date; the supplier is a composition dealer or an unregistered person who cannot pass on credit; or the invoice is in a later month's GSTR-2B. Ask the supplier to confirm their filing, and keep the invoice details ready to compare. Credit is not safe to claim until the conditions in the Act are met, including that it appears in your GSTR-2B.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Reasons are common causes seen in practice and are not an exhaustive statement of section 16."
+  },
+  {
+   "q": "I received a GST notice. What should I do?",
+   "a": "<p>Do not ignore it and do not reply in a hurry. First read what kind of notice it is (a scrutiny query, a show cause notice, a demand order or an advisory) and note the reply date. Download it from the GST portal, collect the returns, invoices and reconciliations it refers to, and prepare a reply that answers each point with documents. File the reply on the portal within the date given or ask in writing for more time. Pay any tax you agree is due, with interest, under advice. Then have a CA review before you file. See our GST notices page.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. It gives the general steps only. Time limits and consequences depend on the section under which the notice is issued."
+  },
+  {
+   "q": "What is the GST composition scheme and who can choose it?",
+   "a": "<p>It is an optional scheme for small taxpayers under section 10 of the CGST Act. The taxpayer pays tax at a fixed percentage of turnover and files a simpler return, but cannot claim input tax credit and cannot issue a tax invoice charging GST. Eligibility depends on turnover limits and the nature of the business, which are set by notification and change over time. Check the current limits and conditions before opting.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Section 10 is cited for the existence of the scheme only. Turnover limits, rates and exclusions were not checked."
+  },
+  {
+   "q": "When is e-invoicing mandatory for a business?",
+   "a": "<p>E-invoicing applies to a registered person whose aggregate turnover crosses the limit notified by the Government. The limit has been lowered over the years, so check the current notification before you decide that you are outside it. Once it applies, invoices to registered businesses must be reported on the Invoice Registration Portal to obtain an invoice reference number and QR code.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. The limit was deliberately not stated. It must be checked against the current notification."
+  },
+  {
+   "q": "When is an e-way bill needed?",
+   "a": "<p>An e-way bill is generally needed for moving goods in a vehicle when the consignment value is above the limit notified, with some exceptions for specified goods and transport. It is generated on the e-way bill portal by the supplier, the recipient or the transporter. The value limit and the exceptions are set under the GST rules and can differ for movement within a State. Check the current rule before sending goods.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. The value limit and the exemptions were not stated or checked."
   }
  ]
 }

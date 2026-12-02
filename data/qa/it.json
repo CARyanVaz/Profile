@@ -291,6 +291,31 @@
    "q": "Are there special company rates at the option of the company?",
    "a": "<p>These sections give options at lower rates to certain co-operative societies, with conditions on disallowing deductions.</p>",
    "basis": "Income-tax Act, 2025, sections 203 to 205, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
+  },
+  {
+   "q": "Which income tax return form should a small business use?",
+   "a": "<p>As a general guide, a proprietor with business or professional income files ITR-3, or ITR-4 if the person has opted for presumptive taxation and is eligible. A partnership firm or LLP files ITR-5, and a company files ITR-6. The forms are notified afresh each year, so confirm the form for the year on the income tax portal before filing, and note that the new Income-tax Act, 2025 applies from 1 April 2026.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Form numbers follow past practice. The forms for TY 2026-27 were not checked."
+  },
+  {
+   "q": "How is advance tax worked out for a business?",
+   "a": "<p>Estimate your total income for the year, work out the tax on it, deduct the tax already deducted at source, and pay the balance in instalments during the year rather than at the end. Interest is charged if the instalments are short or late. Revise the estimate as the year progresses and top up if profit is higher than expected. Instalment dates and percentages are on the compliance calendar and should be checked against the current Act.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. It describes the method only. Instalment dates, percentages and any exemption (for example for presumptive taxpayers) were not checked."
+  },
+  {
+   "q": "Which business expenses can I claim?",
+   "a": "<p>The test is that the expense was incurred for the business, is of a revenue and not a capital nature, and is supported by a bill or voucher and proper payment. Personal expenses of the owner and their family are not business expenses. Some expenses are restricted or disallowed by specific provisions, for example certain cash payments, penalties, or payments on which TDS was not deducted. Keep invoices, record the business purpose, and pay through the bank where you can.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. It states the general principle only. Specific disallowance rules were not checked against the current Act."
+  },
+  {
+   "q": "I received an income tax notice for my business. What should I do?",
+   "a": "<p>Read the section and the date on the notice, check the portal for the same notice and its due date, and do not miss the reply date. Collect the return, books, bank statements and the documents the notice asks for, and reply through the e-filing portal in the manner it asks. If the notice is a demand, check whether it is correct before paying. Have it reviewed by a CA before filing the reply, since an inaccurate or late reply can lead to an assessment on the department's own figures.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "Can I pay my family members a salary and claim it as a business expense?",
+   "a": "<p>Only where they actually work for the business, the pay is reasonable for the work and comparable to what you would pay an outsider, and it is paid through the bank and recorded. A salary to a family member who does no work, or pay far above market, is likely to be disallowed. Deduct TDS where it applies, and keep attendance or work records, an appointment letter and bank proof.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   }
  ]
 }
