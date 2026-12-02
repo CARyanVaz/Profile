@@ -1,0 +1,416 @@
+{
+ "slug": "audit-questions-and-answers",
+ "date": "2026-12-02",
+ "title": "Audit Questions and Answers: Statutory, Tax, Internal and Forensic Audit",
+ "desc": "Q&A bank on the different audits: statutory, tax, internal and forensic audit, with opinions, materiality, fraud and going concern. Based on ICAI Standards on Auditing, checked 2 Dec 2026.",
+ "crumb": "Audit questions and answers",
+ "service_url": "../../services/audit-assurance/",
+ "service_name": "Audit and assurance",
+ "h1": "Audit questions and answers: statutory, tax, internal and forensic audit",
+ "lead": "Answers on the different kinds of audit and how each works. Statutory audit answers rely on the ICAI Standards on Auditing; tax audit answers rely on section 63 of the Income-tax Act, 2025.",
+ "status": "First batch, 2 December 2026. Statutory audit answers cite ICAI Standards on Auditing as downloaded from ICAI. Tax audit answers cite section 63 of the Income-tax Act, 2025 as passed. The Companies Act, 2013, CARO 2020, the Income-tax Rules and penalty provisions are not checked in this batch. For professional review.",
+ "cat": "cat-audit",
+ "related": [
+  [
+   "../../services/audit-assurance/",
+   "Audit and assurance"
+  ],
+  [
+   "../../services/forensic-audit/",
+   "Forensic audit"
+  ],
+  [
+   "../accounts-and-cfo-questions-and-answers/",
+   "Accounts and CFO questions"
+  ]
+ ],
+ "cta_title": "Need an audit or a second opinion on your books?",
+ "cta_text": "Tell us which audit you need and for which period. We will confirm the scope and the documents required.",
+ "items": [
+  {
+   "q": "What are the different types of audit?",
+   "a": "<p>The main ones are statutory audit (of financial statements, where the law requires it), tax audit (under the income tax law), internal audit (a review of controls and processes for management), forensic audit (an investigation of suspected fraud or loss) and other special audits such as cost, secretarial, GST or stock audits. They have different purposes, different reporting and different standards.</p>",
+   "basis": "Internal and forensic audit: ICAI Standards on Internal Audit and Forensic Accounting and Investigation Standards named only. Paragraph text was not relied on for this answer; the description is practice guidance. Companies Act, 2013 not checked. Marked for review."
+  },
+  {
+   "q": "What is the difference between statutory audit, tax audit and internal audit?",
+   "a": "<p>A statutory audit gives an opinion on whether the financial statements are prepared, in all material respects, under the applicable framework. A tax audit reports particulars required by the income tax law, in a separate report. An internal audit is commissioned by management or the board to test controls and processes, and gives no public opinion on the accounts. One firm can do more than one of these for a client only if the independence rules allow, which should be checked each time.</p>",
+   "basis": "Internal and forensic audit: ICAI Standards on Internal Audit and Forensic Accounting and Investigation Standards named only. Paragraph text was not relied on for this answer; the description is practice guidance. Companies Act, 2013 not checked. Marked for review."
+  },
+  {
+   "q": "What is the difference between audit and review?",
+   "a": "<p>An audit aims at reasonable assurance, which is a high but not absolute level, and ends with an opinion. A review gives limited assurance, through enquiry and analytical procedures. The scope and the level of assurance should be stated in the engagement letter.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+  },
+  {
+   "q": "What is the difference between audit, compilation and certification?",
+   "a": "<p>An audit tests evidence and gives an opinion. A compilation arranges the client's information into statements without assurance. A certificate confirms a specific fact or figure, for example turnover, from the records. The wording of the report must match what was actually done.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+  },
+  {
+   "q": "What is a statutory audit?",
+   "a": "<p>It is an audit that a law requires. The auditor examines the financial statements and gives an opinion on whether they are prepared, in all material respects, in accordance with the applicable financial reporting framework. Which entities need one, who can be appointed and for how long are set by the Companies Act and other laws, and are not covered in this answer.</p>",
+   "basis": "ICAI SA 200, paragraphs 3 to 5; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "What is the purpose of an audit of financial statements?",
+   "a": "<p>To increase the confidence of users in the financial statements. The auditor does this by giving an opinion on whether they are prepared, in all material respects, in accordance with the applicable financial reporting framework. For most general-purpose frameworks the opinion is on whether they give a true and fair view or present fairly.</p>",
+   "basis": "ICAI SA 200, paragraph 3; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "Who is responsible for the financial statements, management or the auditor?",
+   "a": "<p>Management, with those charged with governance, prepares the financial statements and is responsible for them. The audit does not relieve them of that responsibility. The auditor is responsible for forming and expressing an opinion on them.</p>",
+   "basis": "ICAI SA 200, paragraph 4; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "What does reasonable assurance mean in an audit?",
+   "a": "<p>It is a high level of assurance but not absolute. The auditor obtains sufficient appropriate evidence to reduce the risk of material misstatement to an acceptably low level. Absolute assurance is not possible because of inherent limitations such as testing on a sample basis, judgement, and the possibility of concealment.</p>",
+   "basis": "ICAI SA 200, paragraph 5; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "What does 'true and fair view' mean?",
+   "a": "<p>In ICAI's audit standards, a true and fair view, or fair presentation, is the opinion basis for general-purpose frameworks that call for it. The statements must be prepared in all material respects under the applicable framework. The phrase is not a guarantee of accuracy to the last rupee.</p>",
+   "basis": "ICAI SA 200, paragraph 3; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "What is professional skepticism?",
+   "a": "<p>It is an attitude of questioning, being alert to conditions that may indicate misstatement, and critically assessing evidence. The auditor exercises it, and professional judgement, throughout the audit instead of accepting management's explanations at face value.</p>",
+   "basis": "ICAI SA 200, paragraph 7; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "What happens if the auditor cannot follow a requirement of the standards?",
+   "a": "<p>The auditor must comply with each requirement that is relevant. In exceptional circumstances the auditor may depart from a requirement, but only by performing alternative procedures that achieve its aim. If an objective cannot be achieved, the auditor considers whether this needs a modified opinion or withdrawal from the engagement.</p>",
+   "basis": "ICAI SA 200, paragraphs 22 to 24; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "What is an audit engagement letter and what does it contain?",
+   "a": "<p>It records the terms of the audit that the auditor and the client have agreed: the objective and scope, the responsibilities of each side, and the reporting framework. The standard requires the auditor to establish that the preconditions for an audit are present, and to confirm a common understanding of the terms with management, before accepting or continuing the audit.</p>",
+   "basis": "ICAI SA 210, paragraph 3; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "What are the preconditions for an audit?",
+   "a": "<p>The auditor establishes whether the preconditions are present, which include an acceptable financial reporting framework and management's acceptance of its responsibilities. The full list should be read from SA 210.</p>",
+   "basis": "ICAI SA 210, paragraph 3; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "Why does the auditor plan the audit?",
+   "a": "<p>The objective is to plan so that the audit is performed effectively. The engagement partner and key team members are involved in planning, and the plan is updated as the audit proceeds.</p>",
+   "basis": "ICAI SA 300, paragraphs 3 and 4; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "How does an auditor assess risk?",
+   "a": "<p>By understanding the entity and its environment, including its internal control, to identify and assess the risks of material misstatement at the financial statement and assertion levels, whether from fraud or error. This gives the basis for the procedures that follow.</p>",
+   "basis": "ICAI SA 315, paragraph 3; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "What are the auditor's responses to assessed risks?",
+   "a": "<p>The auditor designs and carries out further audit procedures to obtain sufficient appropriate evidence about the assessed risks of material misstatement.</p>",
+   "basis": "ICAI SA 330, paragraph 3; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "What is audit documentation and why does it matter?",
+   "a": "<p>It is the record of what the auditor planned, did and concluded. The standard requires documentation that is a sufficient and appropriate record of the basis for the audit report, and evidence that the audit was planned and performed in accordance with the standards and applicable legal requirements.</p>",
+   "basis": "ICAI SA 230, paragraph 5; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "What quality control applies to an audit?",
+   "a": "<p>The engagement partner implements quality control procedures at engagement level that give reasonable assurance that the audit complies with professional standards and legal requirements. The detail is in SA 220.</p>",
+   "basis": "ICAI SA 220, paragraph 6; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "What is materiality in an audit?",
+   "a": "<p>Misstatements are material if, individually or in aggregate, they could reasonably be expected to influence the economic decisions of users taken on the basis of the financial statements. The auditor sets materiality for the financial statements as a whole and may set lower levels for particular classes of transactions, balances or disclosures.</p>",
+   "basis": "ICAI SA 200 paragraph 6 and SA 320, paragraphs 8 to 10; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "What is performance materiality?",
+   "a": "<p>It is an amount set below overall materiality to reduce, to an appropriately low level, the chance that uncorrected and undetected misstatements added together exceed materiality for the financial statements as a whole.</p>",
+   "basis": "ICAI SA 320, paragraph 9; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "Can materiality change during the audit?",
+   "a": "<p>Yes. The auditor must revise materiality if information comes to light during the audit that would have led to a different amount initially.</p>",
+   "basis": "ICAI SA 320, paragraph 12; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "What is audit evidence?",
+   "a": "<p>Information used by the auditor to arrive at conclusions. The auditor designs and performs procedures to obtain sufficient appropriate audit evidence to draw reasonable conclusions on which to base the opinion.</p>",
+   "basis": "ICAI SA 500, paragraph 4; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "What is audit sampling?",
+   "a": "<p>Applying procedures to less than 100 percent of the items in a population so that every item has a chance of selection, to give a reasonable basis for conclusions about the whole population. Sampling can be statistical or non-statistical.</p>",
+   "basis": "ICAI SA 530, paragraph 4, definition (a) and A4; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "What are external confirmations?",
+   "a": "<p>Evidence obtained directly from a third party, such as a bank, customer or supplier, in response to a request from the auditor. The auditor designs and performs these procedures to obtain relevant and reliable evidence.</p>",
+   "basis": "ICAI SA 505, paragraph 5; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "What is an analytical procedure in an audit?",
+   "a": "<p>Evaluation of financial information through analysis of plausible relationships, for example comparing margins with last year. They are used as substantive procedures and again near the end of the audit to help form an overall conclusion that the statements agree with the auditor's understanding of the entity.</p>",
+   "basis": "ICAI SA 520, paragraph 3; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "Does the auditor attend the physical stock count?",
+   "a": "<p>The standard requires evidence about the existence and condition of inventory, as well as litigation and claims, and segment information. Attendance at the count is one common way of obtaining that evidence where inventory is material; the specific requirement should be read from SA 501.</p>",
+   "basis": "ICAI SA 501, paragraph 3; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "How does an auditor test accounting estimates?",
+   "a": "<p>By obtaining sufficient appropriate evidence whether estimates, including fair value estimates, and the related disclosures are reasonable in the context of the applicable framework.</p>",
+   "basis": "ICAI SA 540, paragraph 6; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "What are written representations from management?",
+   "a": "<p>Written statements from management, and where appropriate those charged with governance, that they have fulfilled their responsibility for preparing the statements and for the completeness of the information given to the auditor. They support other evidence but do not replace it.</p>",
+   "basis": "ICAI SA 580, paragraph 5; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "How does the auditor deal with comparatives?",
+   "a": "<p>The auditor obtains sufficient appropriate evidence that comparative information is presented, in all material respects, as the framework requires, and reports in accordance with the reporting responsibilities. Opening balances in a first audit are dealt with in SA 510.</p>",
+   "basis": "ICAI SA 710, paragraph 5; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "What is the auditor's duty on laws and regulations?",
+   "a": "<p>The auditor obtains evidence about compliance with laws generally recognised to have a direct effect on material amounts and disclosures, and performs specified procedures to help identify non-compliance with other laws that may have a material effect. It is not a full compliance review.</p>",
+   "basis": "ICAI SA 250, paragraph 10; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "What does the auditor do about related parties?",
+   "a": "<p>The auditor obtains an understanding of related party relationships and transactions sufficient to recognise fraud risk factors arising from them, and to evaluate whether the statements are fairly presented in this area.</p>",
+   "basis": "ICAI SA 550, paragraph 9; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "What are subsequent events and why do they matter?",
+   "a": "<p>They are events between the date of the financial statements and the date of the auditor's report, and facts that become known after that date. The auditor checks that events needing adjustment or disclosure are reflected, and responds appropriately to later facts that might have changed the report.</p>",
+   "basis": "ICAI SA 560, paragraph 4; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "Can an auditor rely on an expert?",
+   "a": "<p>The auditor decides whether to use the work of an auditor's expert, and if so, whether that work is adequate for the audit's purposes.</p>",
+   "basis": "ICAI SA 620, paragraph 5; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "Can an auditor use the work of internal audit?",
+   "a": "<p>SA 610 deals with using the work of internal auditors. Its detailed requirements were not read for this answer, so the conditions are not stated here.</p>",
+   "basis": "ICAI SA 610, named only; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "Is the auditor responsible for detecting fraud?",
+   "a": "<p>Primary responsibility for preventing and detecting fraud rests with management and those charged with governance. The auditor obtains reasonable assurance that the statements are free of material misstatement, whether from fraud or error, and cannot guarantee detection of all fraud because of collusion, forgery and concealment.</p>",
+   "basis": "ICAI SA 240, paragraphs 4 to 8; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "Why is management fraud harder to detect than employee fraud?",
+   "a": "<p>Management is often in a position to manipulate records or override controls. The standard says the risk of not detecting a material misstatement from management fraud is greater, and requires the auditor to maintain skepticism and consider the risk of management override.</p>",
+   "basis": "ICAI SA 240, paragraphs 5 to 8; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "What are the auditor's objectives on fraud?",
+   "a": "<p>To identify and assess the risks of material misstatement due to fraud, to obtain sufficient appropriate evidence on those risks through suitable responses, and to respond appropriately to fraud or suspected fraud found during the audit.</p>",
+   "basis": "ICAI SA 240, paragraph 10; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "Does a clean audit report mean there is no fraud?",
+   "a": "<p>No. An unmodified opinion gives reasonable, not absolute, assurance that the statements are free of material misstatement. Fraud that is immaterial, concealed by collusion or outside the financial statements may not be detected. Where fraud is suspected, a separate forensic review is a different engagement.</p>",
+   "basis": "ICAI SA 200 paragraph 5 and SA 240, paragraphs 5 to 8; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "What is going concern?",
+   "a": "<p>It is the basis of accounting that assumes the entity will continue in business for the foreseeable future. The auditor concludes on whether management's use of this basis is appropriate and whether a material uncertainty exists that casts significant doubt on the entity's ability to continue.</p>",
+   "basis": "ICAI SA 570, paragraph 9; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "What does the auditor do if there is a material uncertainty about going concern?",
+   "a": "<p>If management's use of the basis is appropriate but a material uncertainty exists, the auditor determines whether the statements adequately disclose the principal events or conditions and management's plans, and disclose clearly that a material uncertainty exists and that the entity may be unable to realise its assets and discharge its liabilities in the normal course.</p>",
+   "basis": "ICAI SA 570, paragraph 19; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "What are the types of audit opinion?",
+   "a": "<p>An unmodified opinion, and three modified opinions: qualified, adverse and disclaimer. A modified opinion arises when the statements are materially misstated or the auditor cannot obtain sufficient appropriate evidence.</p>",
+   "basis": "ICAI SA 705, paragraphs 6 to 10; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "When does an auditor give a qualified opinion?",
+   "a": "<p>When the auditor concludes that misstatements are material but not pervasive, or cannot obtain sufficient appropriate evidence and the possible effects are material but not pervasive.</p>",
+   "basis": "ICAI SA 705, paragraph 7; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "When does an auditor give an adverse opinion?",
+   "a": "<p>When the auditor has obtained sufficient appropriate evidence and concludes that misstatements, individually or in aggregate, are both material and pervasive to the financial statements.</p>",
+   "basis": "ICAI SA 705, paragraph 8; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "When does an auditor disclaim an opinion?",
+   "a": "<p>When the auditor cannot obtain sufficient appropriate evidence on which to base an opinion and concludes that the possible effects of undetected misstatements could be both material and pervasive. In extremely rare cases involving multiple uncertainties, a disclaimer may also apply.</p>",
+   "basis": "ICAI SA 705, paragraphs 9 and 10; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "What is an emphasis of matter paragraph?",
+   "a": "<p>A paragraph that refers to a matter properly presented or disclosed in the financial statements that, in the auditor's judgement, is so important that it is fundamental to users' understanding of them. It does not modify the opinion.</p>",
+   "basis": "ICAI SA 706, definition (a); Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "What is an other matter paragraph?",
+   "a": "<p>A paragraph that refers to a matter other than those presented or disclosed in the financial statements that, in the auditor's judgement, is relevant to users' understanding of the audit, the auditor's responsibilities or the auditor's report.</p>",
+   "basis": "ICAI SA 706, definition (b); Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "What are key audit matters?",
+   "a": "<p>Matters that, in the auditor's professional judgement, were of most significance in the audit. The auditor determines them and communicates them in the auditor's report after forming the opinion. Whether a given entity's report must include them depends on the standard's scope and the law, which should be checked.</p>",
+   "basis": "ICAI SA 701, paragraphs 7 and 8; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "What does an auditor do about other information in an annual report?",
+   "a": "<p>SA 720 deals with the auditor's responsibilities for other information accompanying the audited statements. Its requirements were not read for this answer.</p>",
+   "basis": "ICAI SA 720, named only; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "What is an audit of summary financial statements?",
+   "a": "<p>The auditor decides whether it is appropriate to accept an engagement to report on summary financial statements, and if so forms an opinion on them based on conclusions drawn from the evidence.</p>",
+   "basis": "ICAI SA 810, paragraph 3; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "What does the auditor communicate to those charged with governance?",
+   "a": "<p>The auditor explains the auditor's responsibilities and the planned scope and timing of the audit, obtains information relevant to the audit from them, and communicates audit findings on matters that need their attention.</p>",
+   "basis": "ICAI SA 260, paragraph 9; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "What is a management letter or internal control deficiency communication?",
+   "a": "<p>The auditor communicates to those charged with governance and management the internal control deficiencies identified during the audit that, in professional judgement, are important enough to merit their attention.</p>",
+   "basis": "ICAI SA 265, paragraph 5; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "What if the audit is of a group with components audited by other auditors?",
+   "a": "<p>SA 600 deals with special considerations in audits of group financial statements, including the work of component auditors. Its requirements were not read for this answer.</p>",
+   "basis": "ICAI SA 600, named only; Standards on Auditing issued by ICAI, text as downloaded from ICAI on 2 Dec 2026. The Companies Act, 2013 was not checked in this batch. Marked for review."
+  },
+  {
+   "q": "What is a tax audit?",
+   "a": "<p>It is an audit of the accounts of a business or profession for the tax year, which the income tax law requires for persons meeting its conditions. An accountant audits the accounts and signs a report in the prescribed form, which the assessee furnishes by the specified date.</p>",
+   "basis": "Income-tax Act, 2025, section 63, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 not rechecked for this section in this batch. Rules, forms, the prescribed audit report and penalties not checked. Marked for review."
+  },
+  {
+   "q": "Who has to get their accounts audited under the income tax law?",
+   "a": "<p>Under section 63(1) of the Income-tax Act, 2025, as passed: a person carrying on business whose total sales, turnover or gross receipts exceed one crore rupees in a tax year; a person carrying on a profession whose gross receipts exceed fifty lakh rupees in a previous year; and certain persons who claim profits lower than the deemed profits under the presumptive provisions. For business, the limit becomes ten crore rupees where cash receipts and cash payments are each within five percent of the total.</p>",
+   "basis": "Income-tax Act, 2025, section 63, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 not rechecked for this section in this batch. Rules, forms, the prescribed audit report and penalties not checked. Marked for review."
+  },
+  {
+   "q": "Is the turnover limit for tax audit one crore or ten crore rupees?",
+   "a": "<p>Under section 63(1) as passed, the base limit for business is one crore rupees. Clause (b) substitutes ten crore rupees where cash receipts do not exceed five percent of the total amount received and cash payments do not exceed five percent of the total payments. The 1961 Act had a similar structure; commentary written for that Act should be checked against the new text before use.</p>",
+   "basis": "Income-tax Act, 2025, section 63, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 not rechecked for this section in this batch. Rules, forms, the prescribed audit report and penalties not checked. Marked for review."
+  },
+  {
+   "q": "What is the tax audit limit for professionals?",
+   "a": "<p>Under section 63(1) of the Income-tax Act, 2025, as passed, a person carrying on a profession is covered if gross receipts in profession exceed fifty lakh rupees in the previous year.</p>",
+   "basis": "Income-tax Act, 2025, section 63, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 not rechecked for this section in this batch. Rules, forms, the prescribed audit report and penalties not checked. Marked for review."
+  },
+  {
+   "q": "Does a person on presumptive taxation need a tax audit?",
+   "a": "<p>Section 63(2) says the section does not apply where the profits declared are as per section 58(2) or 61(2). If a person claims profits lower than the deemed profits under those sections, section 63(1) Table serial 2 can apply. The conditions of sections 58 and 61 were not reviewed in this answer.</p>",
+   "basis": "Income-tax Act, 2025, section 63, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 not rechecked for this section in this batch. Rules, forms, the prescribed audit report and penalties not checked. Marked for review."
+  },
+  {
+   "q": "What is the due date for the tax audit report?",
+   "a": "<p>Section 63(5)(a) defines the specified date as one month before the due date for furnishing the return of income under section 263(1). The actual calendar date depends on the due date that applies to the assessee and any extension notified, and was not checked here.</p>",
+   "basis": "Income-tax Act, 2025, section 63, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 not rechecked for this section in this batch. Rules, forms, the prescribed audit report and penalties not checked. Marked for review."
+  },
+  {
+   "q": "What counts as cash for the five percent test in tax audit?",
+   "a": "<p>Section 63(5)(b) says that a payment or receipt by a cheque or bank draft which is not account payee is deemed to be a payment or receipt in cash.</p>",
+   "basis": "Income-tax Act, 2025, section 63, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 not rechecked for this section in this batch. Rules, forms, the prescribed audit report and penalties not checked. Marked for review."
+  },
+  {
+   "q": "If I already have a statutory audit, do I need a separate tax audit?",
+   "a": "<p>Section 63(4) says that where a person must get accounts audited under another law, it is sufficient compliance if the accounts are audited under that law before the specified date and the audit report is furnished by that date along with the accountant's report in the prescribed form. The form is in the rules and was not checked here.</p>",
+   "basis": "Income-tax Act, 2025, section 63, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 not rechecked for this section in this batch. Rules, forms, the prescribed audit report and penalties not checked. Marked for review."
+  },
+  {
+   "q": "Who can do a tax audit?",
+   "a": "<p>Section 63(1) calls for the accounts to be audited by an 'accountant'. The definition of accountant is in the Act and should be read from the text; it was not checked in this answer.</p>",
+   "basis": "Income-tax Act, 2025, section 63, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 not rechecked for this section in this batch. Rules, forms, the prescribed audit report and penalties not checked. Marked for review."
+  },
+  {
+   "q": "What is the ICAI guidance on tax audit?",
+   "a": "<p>ICAI has a Guidance Note on Tax Audit, revised in 2023. It was written for the Income-tax Act, 1961 and its section references do not map one for one to the Income-tax Act, 2025. It can be used as practice commentary, but each reference must be checked against the new Act and rules before relying on it.</p>",
+   "basis": "ICAI Guidance Note on Tax Audit, revised 2023, named only; written for the Income-tax Act, 1961. Not mapped paragraph by paragraph to the Income-tax Act, 2025. Marked for review."
+  },
+  {
+   "q": "What is the penalty for not getting accounts audited?",
+   "a": "<p>The penalty provision and amount were not checked in this batch. Read the Act text and any Finance Act 2026 amendment before quoting a figure.</p>",
+   "basis": "Penalty provisions of the Income-tax Act, 2025 not checked in this batch. Marked for review."
+  },
+  {
+   "q": "What is an internal audit?",
+   "a": "<p>An independent review of an organisation's processes, controls and risk management, carried out for management or the board. It tests whether controls work and recommends improvements. It does not give an opinion on the financial statements.</p>",
+   "basis": "Internal and forensic audit: ICAI Standards on Internal Audit and Forensic Accounting and Investigation Standards named only. Paragraph text was not relied on for this answer; the description is practice guidance. Companies Act, 2013 not checked. Marked for review."
+  },
+  {
+   "q": "Who does an internal audit?",
+   "a": "<p>It can be an in-house team or an outside professional firm. Independence from the process audited matters more than the label. A person should not audit work they designed or performed.</p>",
+   "basis": "Internal and forensic audit: ICAI Standards on Internal Audit and Forensic Accounting and Investigation Standards named only. Paragraph text was not relied on for this answer; the description is practice guidance. Companies Act, 2013 not checked. Marked for review."
+  },
+  {
+   "q": "What does an internal audit cover?",
+   "a": "<p>Typical areas are purchasing and payments, sales and collection, inventory, payroll, fixed assets, cash and bank, IT access and controls, compliance with policies and laws, and fraud risk. The scope is set by an internal audit plan approved by management or the board.</p>",
+   "basis": "Internal and forensic audit: ICAI Standards on Internal Audit and Forensic Accounting and Investigation Standards named only. Paragraph text was not relied on for this answer; the description is practice guidance. Companies Act, 2013 not checked. Marked for review."
+  },
+  {
+   "q": "How is an internal audit different from a statutory audit?",
+   "a": "<p>A statutory audit looks back at the year and gives an opinion on the financial statements for outside users. Internal audit is continuing, risk-based and aimed at improving controls, with reports to management. The two should coordinate but are not substitutes.</p>",
+   "basis": "Internal and forensic audit: ICAI Standards on Internal Audit and Forensic Accounting and Investigation Standards named only. Paragraph text was not relied on for this answer; the description is practice guidance. Companies Act, 2013 not checked. Marked for review."
+  },
+  {
+   "q": "What are the Standards on Internal Audit?",
+   "a": "<p>ICAI issues Standards on Internal Audit (SIAs) for members who perform internal audits. They deal with planning, evidence, reporting, the use of experts and similar matters. A specific requirement should be read from the current text.</p>",
+   "basis": "Internal and forensic audit: ICAI Standards on Internal Audit and Forensic Accounting and Investigation Standards named only. Paragraph text was not relied on for this answer; the description is practice guidance. Companies Act, 2013 not checked. Marked for review."
+  },
+  {
+   "q": "How often should internal audit be done?",
+   "a": "<p>It depends on risk and size. Many businesses review key areas quarterly or half-yearly, and lower-risk areas annually. The plan should be approved in advance and reviewed when risks change.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+  },
+  {
+   "q": "What should an internal audit report contain?",
+   "a": "<p>The scope and period covered, what was tested, observations with evidence, the risk or impact, a recommendation, management's response, and a date and owner for action. Rank the observations so the owner can see what to fix first.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+  },
+  {
+   "q": "What is a forensic audit?",
+   "a": "<p>An investigation of accounts and transactions to establish facts about suspected fraud, misappropriation or financial irregularity, in a way that can stand up to scrutiny by a court or regulator. It differs from a routine audit in purpose, scope and the way evidence is preserved and documented.</p>",
+   "basis": "Internal and forensic audit: ICAI Standards on Internal Audit and Forensic Accounting and Investigation Standards named only. Paragraph text was not relied on for this answer; the description is practice guidance. Companies Act, 2013 not checked. Marked for review."
+  },
+  {
+   "q": "When is a forensic audit needed?",
+   "a": "<p>When there is a specific suspicion or allegation of fraud, diversion of funds, a whistleblower complaint, a dispute needing quantification, a regulator or lender request, or an unexplained loss. A routine audit is not designed for these.</p>",
+   "basis": "Internal and forensic audit: ICAI Standards on Internal Audit and Forensic Accounting and Investigation Standards named only. Paragraph text was not relied on for this answer; the description is practice guidance. Companies Act, 2013 not checked. Marked for review."
+  },
+  {
+   "q": "How does a forensic audit proceed?",
+   "a": "<p>It starts with a defined scope, preserves the data and documents, interviews relevant people with care, analyses transactions, quantifies the loss, and ends with a report of facts. Legal advice usually runs alongside, because findings may be used in proceedings.</p>",
+   "basis": "Internal and forensic audit: ICAI Standards on Internal Audit and Forensic Accounting and Investigation Standards named only. Paragraph text was not relied on for this answer; the description is practice guidance. Companies Act, 2013 not checked. Marked for review."
+  },
+  {
+   "q": "What is the difference between forensic audit and statutory audit?",
+   "a": "<p>A statutory audit tests whether statements are fairly presented and rests on materiality and sampling. A forensic audit goes after a specific concern, may test every transaction in an area, and is not limited by materiality in the same way.</p>",
+   "basis": "Internal and forensic audit: ICAI Standards on Internal Audit and Forensic Accounting and Investigation Standards named only. Paragraph text was not relied on for this answer; the description is practice guidance. Companies Act, 2013 not checked. Marked for review."
+  },
+  {
+   "q": "What are the Forensic Accounting and Investigation Standards?",
+   "a": "<p>ICAI issues Forensic Accounting and Investigation Standards (FAIS). More than one edition exists, the numbering differs between them, and a revised version was in draft in 2025. Always name the edition in use and read the text.</p>",
+   "basis": "Internal and forensic audit: ICAI Standards on Internal Audit and Forensic Accounting and Investigation Standards named only. Paragraph text was not relied on for this answer; the description is practice guidance. Companies Act, 2013 not checked. Marked for review."
+  },
+  {
+   "q": "Who can do a forensic audit?",
+   "a": "<p>The work calls for training in accounting, law and investigation methods, and independence from the people under review. Whether a specific law reserves any forensic work to a class of professionals was not checked here.</p>",
+   "basis": "Internal and forensic audit: ICAI Standards on Internal Audit and Forensic Accounting and Investigation Standards named only. Paragraph text was not relied on for this answer; the description is practice guidance. Companies Act, 2013 not checked. Marked for review."
+  },
+  {
+   "q": "What evidence is kept in a forensic review?",
+   "a": "<p>Original documents or certified copies, forensic images of electronic data, a log of who held each item and when, and notes of interviews. Evidence that has been altered or poorly preserved may not be accepted later.</p>",
+   "basis": "Internal and forensic audit: ICAI Standards on Internal Audit and Forensic Accounting and Investigation Standards named only. Paragraph text was not relied on for this answer; the description is practice guidance. Companies Act, 2013 not checked. Marked for review."
+  }
+ ]
+}
