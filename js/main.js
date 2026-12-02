@@ -187,7 +187,16 @@
         data.get("message");
       window.location.href = "mailto:" + encodeURIComponent(to).replace("%40", "@") +
         "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
-      say("Your email app should open with the message ready to send.");
+      say("Your email app should open with the message ready to send. If nothing opens, please ");
+      var wl = document.createElement("a");
+      wl.href = "https://wa.me/916366446161?text=" + encodeURIComponent("Hello Ryan, I tried your contact form. " + (data.get("message") || ""));
+      wl.target = "_blank"; wl.rel = "noopener"; wl.textContent = "message us on WhatsApp";
+      var el = document.createElement("a");
+      el.href = "mailto:" + to; el.textContent = to;
+      status.appendChild(wl);
+      status.appendChild(document.createTextNode(", write to "));
+      status.appendChild(el);
+      status.appendChild(document.createTextNode(", or call +91 63664 46161."));
     });
   }
 })();
