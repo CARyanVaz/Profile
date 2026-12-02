@@ -7,8 +7,8 @@
  "service_url": "../../services/nri-taxation/",
  "service_name": "NRI taxation",
  "h1": "NRI taxation questions and answers: residential status, income and special provisions",
- "lead": "Questions NRIs ask us about residence and tax in India. Each answer names the section of the Income-tax Act, 2025 it rests on. Rates, rules, treaties and foreign exchange law are marked where not checked.",
- "status": "First batch, 2 December 2026. Answers follow the Income-tax Act, 2025 Gazette text, sections 5, 6, 9 and 212 to 218. Rules, treaties, FEMA and RBI directions not covered. For professional review.",
+ "lead": "Questions NRIs ask us about residence and tax in India. Each answer names the section of the Income-tax Act, 2025 it rests on.",
+ "status": "First batch, 2 December 2026. Answers follow the Income-tax Act, 2025 Gazette text, sections 5, 6, 9 and 212 to 218. Rules, treaties, FEMA and RBI directions not covered.",
  "cat": "cat-nri",
  "related": [
   [
@@ -30,107 +30,107 @@
   {
    "q": "How is an NRI's residential status decided for a tax year?",
    "a": "<p>Section 6(2) makes an individual resident in India in a tax year if the person is in India for 182 days or more in that year, or is in India for 60 days or more in that year and 365 days or more in the four preceding tax years. An individual who meets neither test is a non-resident. The word NRI is not used in section 6; it matters only for the special provisions in sections 212 to 218.</p>",
-   "basis": "Income-tax Act, 2025, section 6(1) and (2), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found. Rules, forms, treaties, FEMA and RBI directions not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 6(1) and (2), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found."
   },
   {
    "q": "What is the 182-day rule?",
    "a": "<p>An individual who is in India for a total of 182 days or more in the tax year is resident in India for that year. The days need not be continuous. Which days count as days in India for arrival and departure dates is not set out in the section; check the practice and rules before relying on a count at the margin.</p>",
-   "basis": "Income-tax Act, 2025, section 6(2)(a), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found. Rules, forms, treaties, FEMA and RBI directions not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 6(2)(a), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found."
   },
   {
    "q": "What is the 60-day and 365-day rule?",
    "a": "<p>An individual who is in India for 60 days or more in the tax year and for 365 days or more in the four tax years before it is resident, even if the stay in the year is under 182 days. Section 6(3) and (4) switch this second test off for some persons, described in the next answers.</p>",
-   "basis": "Income-tax Act, 2025, section 6(2)(b), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found. Rules, forms, treaties, FEMA and RBI directions not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 6(2)(b), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found."
   },
   {
    "q": "Does the 60-day test apply to an Indian citizen who left India for a job abroad?",
    "a": "<p>No. Section 6(3) says section 6(2)(b) does not apply to an individual who is a citizen of India and leaves India in the tax year as a crew member of an Indian ship, or for the purposes of employment outside India. Such a person is resident only if in India for 182 days or more.</p>",
-   "basis": "Income-tax Act, 2025, section 6(3), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found. Rules, forms, treaties, FEMA and RBI directions not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 6(3), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found."
   },
   {
    "q": "Does the 60-day test apply to an NRI visiting India?",
    "a": "<p>Section 6(4) says section 6(2)(b) does not apply to a citizen of India or a person of Indian origin who is outside India and comes on a visit to India in the tax year. Section 6(5) takes this back where total income, other than income from foreign sources, exceeds Rs 15 lakh: then 120 days replaces 60 days in the second test.</p>",
-   "basis": "Income-tax Act, 2025, section 6(4) and (5), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found. Rules, forms, treaties, FEMA and RBI directions not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 6(4) and (5), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found."
   },
   {
    "q": "What changes if an NRI's Indian income is above Rs 15 lakh?",
    "a": "<p>For a citizen or person of Indian origin visiting India, the 60 days in section 6(2)(b) become 120 days where total income excluding income from foreign sources exceeds Rs 15 lakh. Section 6(13)(b) adds that such a person who is in India for 120 days or more but under 182 days is resident but not ordinarily resident. Income from foreign sources is defined in section 6(14).</p>",
-   "basis": "Income-tax Act, 2025, section 6(5) and (13)(b), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found. Rules, forms, treaties, FEMA and RBI directions not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 6(5) and (13)(b), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found."
   },
   {
    "q": "What is the deemed resident rule for Indian citizens not taxed anywhere?",
    "a": "<p>Section 6(7) deems an Indian citizen resident in India for a tax year if the person is not liable to tax in any other country or territory by reason of domicile, residence or a similar criterion, and has total income exceeding Rs 15 lakh in the year, other than income from foreign sources. Section 6(8) says the rule does not apply to a person who is already resident under section 6(2) to (6). Section 6(13)(c) makes such a person not ordinarily resident.</p>",
-   "basis": "Income-tax Act, 2025, section 6(7) and (8), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found. Rules, forms, treaties, FEMA and RBI directions not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 6(7) and (8), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found."
   },
   {
    "q": "What does resident but not ordinarily resident mean?",
    "a": "<p>Section 6(13) treats an individual as not ordinarily resident if the person was a non-resident in nine of the ten preceding tax years, or was in India for 729 days or less in the seven preceding tax years. It also covers the visiting citizen or person of Indian origin of section 6(13)(b), and the deemed resident citizen of section 6(7).</p>",
-   "basis": "Income-tax Act, 2025, section 6(13), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found. Rules, forms, treaties, FEMA and RBI directions not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 6(13), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found."
   },
   {
    "q": "Is the income of an NRI abroad taxable in India?",
    "a": "<p>Section 5(2) charges a non-resident only on income received or deemed received in India, or accruing or arising, or deemed to accrue or arise, in India in the tax year. Salary, interest or business profit that arises and is received outside India is not within section 5(2), unless some other provision deems it to accrue in India.</p>",
-   "basis": "Income-tax Act, 2025, section 5(2), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found. Rules, forms, treaties, FEMA and RBI directions not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 5(2), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found."
   },
   {
    "q": "What income of a resident is taxed in India?",
    "a": "<p>A resident is taxed on income from all sources: income received or deemed received in India, income accruing or arising in India, and income accruing or arising outside India. Section 5(1)(c) limits the last item for a person who is not ordinarily resident to income derived from a business controlled in India or a profession set up in India.</p>",
-   "basis": "Income-tax Act, 2025, section 5(1), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found. Rules, forms, treaties, FEMA and RBI directions not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 5(1), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found."
   },
   {
    "q": "If I am resident for one source of income, am I resident for all?",
    "a": "<p>Yes. Section 6(12) says a person who is resident in India for any source of income in a tax year is deemed resident for each of the other sources in that year. There is no separate residence for each income.</p>",
-   "basis": "Income-tax Act, 2025, section 6(12), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found. Rules, forms, treaties, FEMA and RBI directions not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 6(12), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found."
   },
   {
    "q": "Is income received in India but earned abroad taxable for an NRI?",
    "a": "<p>Yes, if it is received or deemed received in India in the tax year. Section 5(3) says income arising outside India is not deemed received in India only because it is taken into account in a balance sheet prepared in India. Whether a transfer to an Indian account counts as receipt depends on the facts, so we treat this as needing professional judgment.</p>",
-   "basis": "Income-tax Act, 2025, section 5(2)(a) and 5(3), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found. Rules, forms, treaties, FEMA and RBI directions not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 5(2)(a) and 5(3), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found."
   },
   {
    "q": "When does income accrue in India for a non-resident?",
    "a": "<p>Section 9(2) deems income to accrue or arise in India if it comes directly or indirectly from an asset or source of income in India, property in India, a business connection in India, or the transfer of a capital asset situated in India. Section 9(3) onward deals with salaries and other specific incomes.</p>",
-   "basis": "Income-tax Act, 2025, section 9(1) and (2), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found. Rules, forms, treaties, FEMA and RBI directions not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 9(1) and (2), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found."
   },
   {
    "q": "Who is a non-resident Indian under the Act?",
-   "a": "<p>Section 212(d) defines a non-resident Indian as an individual who is not a resident and is either a citizen of India or a person of Indian origin. The definition in sections 212 to 218 is separate from the definition of NRI in the foreign exchange laws, which we have not checked.</p>",
-   "basis": "Income-tax Act, 2025, section 212(d), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found. Rules, forms, treaties, FEMA and RBI directions not checked. Marked for review."
+   "a": "<p>Section 212(d) defines a non-resident Indian as an individual who is not a resident and is either a citizen of India or a person of Indian origin.</p>",
+   "basis": "Income-tax Act, 2025, section 212(d), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found."
   },
   {
    "q": "What is the special regime for NRI investment income and long-term capital gains?",
    "a": "<p>Sections 212 to 218 apply to an NRI whose total income includes investment income or long-term capital gains from a foreign exchange asset. Section 213(1) allows no deduction for expenditure or allowance against investment income. Section 214 taxes investment income at 20% and long-term capital gains on a specified asset at 12.5%. The Gazette text of the table shows the words rates in force against serial number 2 in an unclear layout; we have taken them as applying to the remaining income. Confirm before quoting.</p>",
-   "basis": "Income-tax Act, 2025, sections 212 to 214, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found. Rules, forms, treaties, FEMA and RBI directions not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, sections 212 to 214, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found."
   },
   {
    "q": "What is a foreign exchange asset?",
    "a": "<p>Section 212(a) calls it a specified asset acquired or purchased with, or subscribed to in, convertible foreign exchange. Section 212(e) lists the specified assets: shares in an Indian company, debentures of an Indian company that is not a private company, deposits with such a company, Central Government securities, and other assets the Central Government notifies.</p>",
-   "basis": "Income-tax Act, 2025, section 212(a) and (e), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found. Rules, forms, treaties, FEMA and RBI directions not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 212(a) and (e), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found."
   },
   {
    "q": "Can an NRI reinvest capital gains to avoid tax?",
    "a": "<p>Section 215 applies where long-term gains arise from transferring a foreign exchange asset and the net consideration, in whole or part, is invested in another specified asset within six months of the transfer. If the cost of the new asset is not less than the net consideration, the whole gain is not charged under section 67. If less, the gain not charged is the gain multiplied by the cost of the new asset and divided by the net consideration. Section 215(3) taxes the saved gain in the year the new asset is transferred or converted into money within three years of acquisition.</p>",
-   "basis": "Income-tax Act, 2025, section 215, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found. Rules, forms, treaties, FEMA and RBI directions not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 215, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found."
   },
   {
    "q": "Does an NRI have to file a return?",
    "a": "<p>Section 216 says an NRI need not furnish a return under section 263(1) if the total income of the tax year consists only of investment income or long-term capital gains or both, and tax deductible at source under Chapter XIX-B has been deducted. Any other income, or tax not deducted, means the exemption does not apply. A return may still be needed to claim a refund.</p>",
-   "basis": "Income-tax Act, 2025, section 216, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found. Rules, forms, treaties, FEMA and RBI directions not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 216, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found."
   },
   {
    "q": "What if the NRI becomes resident later?",
    "a": "<p>Section 217 lets an NRI who later becomes assessable as a resident continue under sections 212 to 218 for investment income from foreign exchange assets other than shares in an Indian company. The NRI must furnish a written declaration to the Assessing Officer with the return for the first year of residence. The benefit lasts until the asset is transferred or converted into money.</p>",
-   "basis": "Income-tax Act, 2025, section 217, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found. Rules, forms, treaties, FEMA and RBI directions not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 217, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found."
   },
   {
    "q": "Can an NRI opt out of the special regime?",
    "a": "<p>Yes. Section 218 allows an NRI to choose, by a declaration in the return under section 263, not to be governed by sections 212 to 217 for that tax year. Total income is then computed and charged under the other provisions of the Act. The choice is made year by year.</p>",
-   "basis": "Income-tax Act, 2025, section 218, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found. Rules, forms, treaties, FEMA and RBI directions not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 218, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found."
   },
   {
    "q": "Is the deduction under Chapter VIII allowed against NRI investment income?",
    "a": "<p>Section 213(2) says that where gross total income consists only of investment income or long-term capital gains, no Chapter VIII deduction is allowed. Where it includes other income, the investment income and long-term gains are excluded and the deductions are worked as if the reduced gross total income were the whole.</p>",
-   "basis": "Income-tax Act, 2025, section 213(2), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found. Rules, forms, treaties, FEMA and RBI directions not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 213(2), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found."
   }
  ]
 }

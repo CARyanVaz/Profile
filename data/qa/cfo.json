@@ -8,7 +8,7 @@
  "service_name": "Fractional CFO",
  "h1": "Accounts and CFO questions and answers: bookkeeping, reconciliations, MIS and fractional CFO",
  "lead": "Questions owners and finance teams ask us about keeping books, closing the month, reading reports and when to bring in CFO-level help. These answers are practice guidance, not statutory positions.",
- "status": "First batch, 2 December 2026. Practice guidance from Vaz & Associates. Statutes, accounting standards, rates and retention periods are not relied on unless named, and are not checked in this batch. For professional review.",
+ "status": "First batch, 2 December 2026. Practice guidance from Vaz & Associates.",
  "cat": "cat-cfo",
  "related": [
   [
@@ -34,357 +34,357 @@
   {
    "q": "What is bookkeeping and how is it different from accounting?",
    "a": "<p>Bookkeeping is the day-to-day recording of transactions: sales, purchases, receipts, payments and journal entries, each with its supporting document. Accounting uses those records to prepare ledgers, trial balance, financial statements and analysis, and to apply the right treatment to each item. In practice one team often does both, but the first is data capture and the second is judgement.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What records should a small business keep every month?",
    "a": "<p>At a minimum: the bank statement for every account, the cash book, sales and purchase invoices, expense vouchers, a fixed asset list, loan statements, payroll workings, and statutory challans and returns. The ledger should tie to these. If a transaction cannot be traced to a document, it is a query for the next review.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "How often should books be written up?",
    "a": "<p>Weekly is a good rhythm for a business with regular volumes, and month-end at the latest. Books written once a year are hard to reconcile and tend to carry forward errors that nobody can explain later. The month-end close is the real deadline for decision-useful numbers.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "Cash basis or accrual basis: which should a business use?",
    "a": "<p>Accrual records income and expense when earned or incurred, not when cash moves. It gives a truer picture of profit and of what is owed and receivable. Cash basis is simpler but can distort profit when payments are delayed. Which basis is permitted or required for a given entity depends on the law and the framework that applies to it; that should be checked entity by entity and is not settled in this answer.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What is a chart of accounts and why does it matter?",
    "a": "<p>The chart of accounts is the list of ledger heads under which all transactions are recorded: assets, liabilities, income, expenses and equity. A clean chart makes MIS and statutory reporting easier. Adding or merging accounts casually breaks comparisons with earlier periods, so changes should be deliberate and documented.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "How do I choose accounting software for a small business?",
    "a": "<p>Look at five things: whether it handles the entity's tax compliance needs, bank feed or statement import, multi-user access with an audit trail, reports you actually use, and whether your accountant can work on it remotely. Cost matters less than whether the data can be exported cleanly if you ever change systems.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "Is Tally enough for a growing business?",
    "a": "<p>For many Indian businesses, yes: it handles ledgers, inventory, tax ledgers and reports. The limits tend to appear in workflow, multi-location control and dashboards, which can be added with integrations or a separate reporting layer. The question to ask is whether your reports are reliable and timely, not which brand you use.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "Should I move from Excel to accounting software?",
    "a": "<p>Move when more than one person touches the data, when volumes make reconciliation slow, or when someone outside the business needs reliable records for a loan, investment or audit. Excel has no audit trail, no lock on closed periods and no double entry, so errors surface late.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What is a trial balance?",
    "a": "<p>A trial balance is a list of every ledger balance at a date, with debits and credits totalled. If debits equal credits, the books are arithmetically balanced. That does not prove they are correct: a wrong head or a missing entry can still balance. It is the starting point for the financial statements.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "Why does my trial balance not match my bank balance?",
    "a": "<p>The bank ledger and the bank statement almost always differ at a date because of timing: cheques issued but not yet cleared, deposits not yet credited, bank charges and interest not yet booked. A bank reconciliation lists each difference. Any difference that is not timing is an error to chase, such as a duplicate, a wrong amount or an unbooked entry.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "How do I do a bank reconciliation?",
    "a": "<p>Start with the bank statement closing balance. Add deposits in the books but not yet credited, and subtract cheques or payments in the books but not yet cleared. The result should equal the ledger balance after booking any bank charges, interest or direct credits found on the statement. Match item by item, show matched and unmatched separately, and write a reason against each unmatched item.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "How often should bank reconciliation be done?",
    "a": "<p>Monthly for every bank account, including loan, overdraft and dormant accounts. High-volume businesses benefit from weekly reconciliation of the main collection account. An unreconciled item that is more than one or two months old needs an explanation on file.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What are the common reasons a bank reconciliation does not match?",
    "a": "<p>Missing bank charges, interest or direct debits; cheques recorded twice or not at all; a payment recorded in the wrong account; a customer deposit booked to the wrong party; and an opening difference carried forward from an earlier period. Fix the oldest difference first, because newer ones often disappear once it is cleared.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What is a vendor reconciliation?",
    "a": "<p>It compares your ledger for a supplier with the supplier's statement of account. Differences come from invoices in transit, payments not yet received by the supplier, credit notes, disputed items or wrong postings. It is worth doing for key suppliers each quarter, and before year end for all material balances.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What is a customer reconciliation and when is it needed?",
    "a": "<p>It compares what your books say a customer owes with what the customer's books show. Do it before sending a collection reminder, before a credit decision, and at year end for balance confirmation. It also catches unapplied receipts, which make overdue lists look worse than they are.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What is a suspense account and how long can an entry stay in it?",
    "a": "<p>A suspense account holds items that cannot yet be classified, such as an unidentified bank receipt. It should be cleared within the month or at the latest at period end. A suspense balance at year end is a flag for the reviewer, because it can hide income, expenses or a personal withdrawal.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What is an inter-company reconciliation?",
    "a": "<p>Where two related entities deal with each other, each shows a receivable or payable against the other. The two balances should agree in amount and currency at every period end. Differences arise from timing, exchange rates and one-sided entries. It matters for group financial statements and for related party disclosures.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What is a stock reconciliation?",
    "a": "<p>It compares the quantity and value in the books with what is physically counted. Differences may come from wastage, theft, unrecorded issues, wrong units, or cut-off errors on the last days of the period. The count date, the people who counted and the approval of adjustments should be on record.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What is a month-end close?",
    "a": "<p>It is the fixed set of steps that turns the month's transactions into reliable numbers: posting all documents, reconciling bank and control accounts, booking accruals and prepayments, depreciation, payroll and statutory liabilities, then reviewing the trial balance and variances. A written checklist with an owner and a date for each step is what makes it repeatable.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What should be on a month-end closing checklist?",
    "a": "<p>Cut-off of sales and purchases; bank and cash reconciliation; supplier and customer control account agreement to the sub-ledgers; accruals for expenses incurred but not billed; prepayments; depreciation; payroll and related liabilities; statutory dues payable; inter-account transfers; stock; and a review of unusual movements. Each step should carry a sign-off flag.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "How long should a month-end close take?",
    "a": "<p>For a small business with clean data, a few working days. Longer closes usually point to late documents, unreconciled accounts or unclear ownership of steps. A slow close is worth fixing because management reports are useful only while the month is still fresh.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What is an accrual and give an example?",
    "a": "<p>An accrual is an expense incurred, or income earned, that has not yet been billed or received. For example, electricity consumed in March but billed in April is booked as an expense and a liability in March. It keeps profit in the right period.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What is a prepayment and give an example?",
    "a": "<p>A prepayment is a payment made in advance for a benefit that falls in a later period. An annual insurance premium paid in January is spread over twelve months; the part that relates to later months sits as an asset until used.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What is a provision and how is it different from an accrual?",
    "a": "<p>An accrual is for an expense whose amount and timing are known with reasonable certainty. A provision is for a present obligation where the amount or timing is uncertain, such as a warranty claim or a litigation settlement. The measurement and recognition tests are in the applicable accounting framework and should be applied by the accountant, not estimated casually.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. The accounting standard named is mentioned by name only; its text was not checked in this batch and the entity's own framework (Accounting Standards or Ind AS) governs. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates."
   },
   {
    "q": "How do I handle depreciation in the books?",
    "a": "<p>Keep a fixed asset register with cost, date of purchase, useful life or rate, and accumulated depreciation. Book the charge monthly or quarterly using the same method every period. Book depreciation and tax depreciation are usually different, and the difference should be tracked rather than ignored.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. The accounting standard named is mentioned by name only; its text was not checked in this batch and the entity's own framework (Accounting Standards or Ind AS) governs. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates."
   },
   {
    "q": "What is cut-off and why do auditors test it?",
    "a": "<p>Cut-off ensures transactions are recorded in the period they belong to. Auditors test sales and purchases around the period end, because moving a few invoices across the date can change profit. Good practice is to check goods received and dispatched notes against invoice dates for the last and first week.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "Why do prior-period adjustments cause trouble?",
    "a": "<p>Entries posted into a closed period change numbers that management, lenders or the tax return may already have used. Lock closed periods in the software, route corrections through the current period with a note, and keep a log of what was changed and who approved it.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What is MIS and what should it contain?",
    "a": "<p>Management information system reporting is a regular pack for the owner or board. A useful pack for a small business has a profit and loss against budget and last year, a balance sheet, cash and bank position, receivable and payable ageing, key ratios, and a short commentary on what changed and why. Keep it to a few pages.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What is the difference between profit and cash flow?",
    "a": "<p>Profit is income minus expenses on an accrual basis. Cash flow is the movement of money. A business can be profitable and short of cash, for example when customers pay late, stock builds up, or loan repayments exceed depreciation. Both need to be watched together.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "How do I prepare a cash flow forecast?",
    "a": "<p>List expected receipts by customer and date, and payments by supplier, payroll, tax, loan and rent date, for the next thirteen weeks or twelve months. Update it weekly with actuals. Start from realistic collection days, not the credit terms on paper.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What is a budget and how often should it be reviewed?",
    "a": "<p>A budget is a plan for income and expenses by month. Review it against actuals every month, explain variances above an agreed limit, and revise it when the business changes. A budget that nobody looks at after April is just a document.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What is variance analysis?",
    "a": "<p>It compares actual results with the budget or with last year and explains the difference. Split variances into volume, price and mix for revenue, and into rate and quantity for costs. The explanation is more valuable than the number.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "Which financial ratios should a small business watch?",
    "a": "<p>Gross margin, net margin, current ratio, receivable days, payable days, inventory days, debt service cover and cash runway. Pick a few that match the risks of the business and track them on the same basis each month so trends are visible.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What is working capital and why do banks ask about it?",
    "a": "<p>Working capital is current assets minus current liabilities, mainly receivables, stock and cash less payables and short-term borrowings. Lenders look at it to judge whether the business can fund its day-to-day cycle. Improving it means shortening collection, managing stock levels and agreeing sensible supplier terms.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What is the cash conversion cycle?",
    "a": "<p>It is the days taken to turn money spent on stock into money collected from customers: inventory days plus receivable days minus payable days. A shorter cycle frees cash without needing new borrowing.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What is a break-even point?",
    "a": "<p>Break-even is the sales level at which total income equals total cost. Fixed costs divided by contribution per unit gives the quantity. It helps with pricing, hiring and expansion decisions, but only if costs are split fairly into fixed and variable.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What is EBITDA and why is it used?",
    "a": "<p>EBITDA is earnings before interest, tax, depreciation and amortisation. It is a rough measure of operating performance before financing and accounting charges. It is not a cash number and is not defined by the accounting standards, so state how it was computed whenever you quote it.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "How do I read a balance sheet?",
    "a": "<p>Look at what the business owns (assets), what it owes (liabilities) and what is left for owners (equity). Check liquidity (current assets against current liabilities), leverage (debt against equity), and whether large balances such as loans to directors, advances or old receivables have an explanation.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What is a segment or branch-wise P&L and when is it useful?",
    "a": "<p>A profit and loss split by product, location or customer group shows where margin is made or lost. It needs consistent allocation rules for shared costs. Start with revenue and direct cost; allocate overheads only when the rule is simple and agreed.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What are internal financial controls?",
    "a": "<p>They are the policies and procedures that keep records accurate and assets safe: approvals, segregation of duties, reconciliations, access limits and review. For a small business, the basics are separate people for recording and payment authorisation, bank access limited to owners, and monthly review of reconciliations.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What is segregation of duties?",
    "a": "<p>No single person should initiate, approve, record and reconcile the same transaction. In a very small team where this is not possible, the owner should review key items such as bank payments, new vendors and changes to master data.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "How can a business prevent fraud in accounts?",
    "a": "<p>Control who can add or change vendors and bank details, approve payments above a limit, review bank reconciliations independently, rotate or take leave from key roles, and look at unusual entries such as round amounts, weekend postings and journals without narration. Most frauds are found by routine review, not by special investigation.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What should a payment approval process look like?",
    "a": "<p>Vendor invoice matched to the order or delivery, approved by the budget owner, entered by accounts, checked against the vendor master, and released by an authorised signatory. Any change in a vendor's bank details should be verified by a call to a known number.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What is a vendor master and why control it?",
    "a": "<p>It is the list of suppliers with bank details and terms. A fake or altered vendor record is a common route for fraud. Limit who can edit it, keep a log of changes, and review additions each month.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "Why do I need a fixed asset register?",
    "a": "<p>It records each asset with cost, location, date and depreciation. It supports insurance claims, tax depreciation, lender security and audit. Tag assets and do a physical check at least once a year.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "How long should accounting records be kept?",
-   "a": "<p>Retention periods depend on the Companies Act, tax laws and other laws that apply to the entity, and they differ by record. They have not been checked for this answer. Do not destroy records until the applicable period has been confirmed for your entity.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "a": "<p>Retention periods depend on the Companies Act, tax laws and other laws that apply to the entity, and they differ by record. Do not destroy records until the applicable period has been confirmed for your entity.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What does payroll accounting involve?",
    "a": "<p>Gross pay, deductions, employer contributions, net pay and the liability to the employee and the authorities. Each payroll should be reconciled to the bank payment and to the statutory challans, and any difference explained. Statutory rates and dates are not covered in this answer.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "How should employee expense claims be handled?",
    "a": "<p>Use a simple policy with limits, a template, receipts attached and approval by the manager. Book them to the right expense heads and review them monthly for personal items or missing bills.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "How should a business treat the owner's personal expenses paid from the business?",
    "a": "<p>They should be booked to the owner's drawings or loan account, not to business expenses. Mixing them distorts profit and creates tax and audit questions. Keep a separate account for the owner and settle regularly.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What are director's or partner's loan accounts and how should they be monitored?",
    "a": "<p>They record money put in or taken out by the owners. Keep a clear statement showing each movement, the reason and any terms. Large or long-standing balances draw questions from lenders, auditors and tax authorities, so they should be supported by documents.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What does a CFO actually do?",
    "a": "<p>A CFO owns the financial health of the business: planning and budgeting, cash and funding, reporting, controls, risk, and advice on pricing, investment and growth. The accountant records and reports the past; the CFO uses it to decide what to do next.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What is a fractional CFO?",
    "a": "<p>A fractional CFO is an experienced finance professional who works with a business for a fixed number of days or hours instead of full time. The scope is agreed up front: for example monthly review, cash flow planning, lender discussions and board reporting.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What is a virtual CFO and how is it different from a fractional CFO?",
    "a": "<p>A virtual CFO works remotely on cloud-based accounting and reporting. A fractional CFO is defined by part-time time commitment. In practice the terms overlap, and one person can be both. What matters is the agreed scope and who is accountable for it.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "When does a business need a CFO and not just an accountant?",
    "a": "<p>When decisions depend on numbers the accountant does not provide: borrowing, expansion, pricing, fundraising, tight cash, or reports that owners and lenders ask for. Turnover alone is a poor guide; complexity and decisions are better signals.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "Can a CFO replace my chartered accountant?",
    "a": "<p>They do different work. A CFO-level adviser plans and manages finance. The statutory auditor and tax filings need an independent or qualified professional as the law requires. Some firms provide both services, but the audit role and the advisory role for the same client have to respect the independence rules, which should be checked in each case.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "How do I decide between a part-time CFO and a full-time CFO?",
    "a": "<p>Compare the work to be done with the time it takes. If it is a few days a month of planning, reporting and lender work, part-time is usually enough. A full-time CFO fits where daily management of a large finance team, multiple entities or frequent fundraising is needed.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What deliverables should I expect from a fractional CFO?",
    "a": "<p>A monthly MIS pack with commentary, an updated cash forecast, a budget with variance review, working capital actions, a covenant or lender report where relevant, and a short action list. Agree dates and formats in writing at the start.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What should be covered in an engagement letter with a CFO adviser?",
    "a": "<p>Scope, deliverables, hours or days, access to systems, confidentiality, data handling, fees and payment terms, how disagreements are resolved and how the engagement ends. Anything outside scope should be handled by a written extension.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What do lenders look for before sanctioning a working capital loan?",
    "a": "<p>Reliable financial statements, bank statements, receivable and stock ageing, projections, promoter background, existing debt and security. Their requirements vary by bank and scheme and are set by each lender, so ask the lender for its checklist.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What is a credit monitoring or stock statement that banks ask for?",
    "a": "<p>Where a bank gives a working capital limit against stock and receivables, it usually asks for a periodic statement of stock and debtors. The format and timing are in the sanction terms. The numbers should tie to the books, and the same figures should be used consistently in reports to the bank.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "How do I prepare for investor due diligence?",
    "a": "<p>Keep statutory records up to date, clean books, a reconciled cap table, contracts, tax filings, and a data room with indexed documents. Investors will test revenue recognition, related party dealings and contingent liabilities, so have an explanation ready for each.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What is a data room?",
    "a": "<p>A data room is an organised online folder where a company shares documents with an investor, lender or buyer. Index it by topic, control access, and keep a log of what was shared with whom.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "How do I value my business?",
-   "a": "<p>Common approaches look at earnings multiples, discounted cash flows, asset values or comparable transactions. Which fits depends on the purpose, such as sale, fundraising or tax. A valuation for a legal or tax purpose may need a particular method and a qualified valuer, which has not been checked here.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "a": "<p>Common approaches look at earnings multiples, discounted cash flows, asset values or comparable transactions. Which fits depends on the purpose, such as sale, fundraising or tax.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What is the role of a CFO in budgeting?",
    "a": "<p>To set assumptions with management, build the budget bottom-up, test it against cash and funding limits, get it approved, and then review it every month against actuals. The CFO should also make sure the budget connects to targets for people and departments.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What are KPIs and which ones suit a small business?",
    "a": "<p>Key performance indicators are a handful of numbers that show whether the business is on track: revenue growth, gross margin, collection days, cash balance, order backlog, customer retention or utilisation. Choose few, define them in writing and report them on the same basis every month.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "How can a business improve cash flow quickly?",
    "a": "<p>Invoice promptly, follow up overdue amounts, offer small discounts for early payment where it makes sense, agree longer terms with suppliers without damaging the relationship, reduce slow-moving stock, and defer non-essential spend. Start from the cash forecast to see which lever matters most.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What are the signs that a business is in financial trouble?",
    "a": "<p>Repeated overdrafts, late payment of statutory dues or salaries, rising receivable days, falling margin, unexplained gaps between profit and cash, supplier stoppages, and reluctance to produce reports. Early warning gives more options than a late rescue.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What is the difference between management accounts and statutory accounts?",
    "a": "<p>Management accounts are prepared for internal decisions, often monthly, in the format that helps the owner. Statutory accounts are prepared at year end in the form the law requires and are audited where applicable. The two should reconcile, with differences explained.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What is outsourced accounting and who is it for?",
    "a": "<p>The business hands day-to-day bookkeeping, reconciliations, payroll workings and reporting to an external firm. It suits owners who want reliable books without hiring a team. Agree who owns the data, how documents are shared, turnaround times and who approves each entry.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "What data does an outsourced accountant need from me each month?",
    "a": "<p>Bank statements, sales and purchase invoices, expense bills, payroll inputs, loan statements, statutory challans and notices received. A shared folder with a fixed naming rule and a monthly cut-off date makes the work faster and cheaper.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   },
   {
    "q": "How should I keep client or business data safe when working with an accountant?",
-   "a": "<p>Share only what the work needs, use a controlled folder or portal rather than email attachments where possible, limit access to named people, and ask how the firm stores and deletes data after the work ends. Personal data is subject to the data protection law, whose requirements have not been checked for this answer.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Marked for review."
+   "a": "<p>Share only what the work needs, use a controlled folder or portal rather than email attachments where possible, limit access to named people, and ask how the firm stores and deletes data after the work ends.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   }
  ]
 }

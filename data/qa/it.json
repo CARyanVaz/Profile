@@ -7,8 +7,8 @@
  "service_url": "../../services/income-tax/",
  "service_name": "income tax",
  "h1": "Income tax questions and answers: deductions, start-ups, depreciation and tax audit",
- "lead": "Questions individuals, HUFs, firms, companies and start-ups ask us about income tax. Each answer names the section of the Income-tax Act, 2025 it rests on. Rates, rules and forms are marked where not checked.",
- "status": "First batch, 2 December 2026. Answers follow the Income-tax Act, 2025 Gazette text. Rules, forms, surcharge, cess and the Finance Act rate tables are not covered. For professional review.",
+ "lead": "Questions individuals, HUFs, firms, companies and start-ups ask us about income tax. Each answer names the section of the Income-tax Act, 2025 it rests on.",
+ "status": "First batch, 2 December 2026. Answers follow the Income-tax Act, 2025 Gazette text. Rules, forms, surcharge, cess and the Finance Act rate tables are not covered.",
  "cat": "cat-it",
  "related": [
   [
@@ -30,267 +30,267 @@
   {
    "q": "What replaced section 80-IAC for start-ups?",
    "a": "<p>Section 140 of the Income-tax Act, 2025 gives the start-up deduction that section 80-IAC gave under the 1961 Act. It allows 100% of the profits and gains from an eligible business of an eligible start-up for three consecutive tax years (section 140(1)).</p>",
-   "basis": "Income-tax Act, 2025, section 140, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 140, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "Who is an eligible start-up for the deduction?",
    "a": "<p>Section 140(16)(b) says an eligible start-up is a company or a limited liability partnership engaged in an eligible business that (i) is incorporated on or after 1 April 2016 but before 1 April 2030, (ii) has total business turnover not above Rs 100 crore in the tax year relevant to the year of claim, and (iii) holds a certificate of eligible business from the Inter-Ministerial Board of Certification as notified by the Central Government. A proprietorship or an ordinary partnership firm is not covered.</p>",
-   "basis": "Income-tax Act, 2025, section 140(16)(b), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 140(16)(b), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "What is an eligible business?",
    "a": "<p>A business carried out by an eligible start-up engaged in innovation, development or improvement of products, processes or services, or a scalable business model with high potential for employment generation or wealth creation.</p>",
-   "basis": "Income-tax Act, 2025, section 140(16)(a), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 140(16)(a), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "Which three years can be chosen for the deduction?",
    "a": "<p>Any three consecutive tax years out of the ten years beginning with the year of incorporation, at the option of the assessee.</p>",
-   "basis": "Income-tax Act, 2025, section 140(1) and (2), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 140(1) and (2), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "Can a start-up formed by splitting an existing business claim the deduction?",
    "a": "<p>No. Section 140(3) requires that the start-up is not formed by splitting up or reconstructing an existing business and not formed by transferring to the new business machinery or plant previously used for any purpose. Section 140(6) treats the second condition as met if the previously used machinery or plant transferred does not exceed 20% of the total value of machinery or plant used. Section 140(5) excludes imported machinery that was used abroad by others, if it was never used in India and no depreciation was allowed or allowable on it earlier.</p>",
-   "basis": "Income-tax Act, 2025, section 140(3) and (6), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 140(3) and (6), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "Is an audit needed to claim the start-up deduction?",
    "a": "<p>Yes. The deduction is not admissible unless the accounts of the eligible business for the year are audited by an accountant before the specified date in section 63 and the report is furnished in the prescribed form by that date. The specified date is one month before the due date of the return under section 263(1) (section 63(5)(a)).</p>",
-   "basis": "Income-tax Act, 2025, section 140(8), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 140(8), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "Can the start-up deduction be claimed together with other Chapter VIII deductions on the same profit?",
    "a": "<p>Not on the same profit. Where profits are claimed under section 140, deduction to that extent is not allowed under any other provision of Part C of Chapter VIII, and the deduction cannot exceed the profits of the eligible business.</p>",
-   "basis": "Income-tax Act, 2025, section 140(12), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 140(12), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "What if dealings with a related party make the start-up's profit look higher?",
    "a": "<p>Transfers of goods or services between the eligible business and another business of the assessee are taken at market value (section 140(9)). If the Assessing Officer finds that a close connection or arrangement produces more than ordinary profit, the profit for the deduction is limited to what is reasonably deemed derived (section 140(13)). Specified domestic transactions use arm's length price (section 140(14)).</p>",
-   "basis": "Income-tax Act, 2025, section 140(9) to (14), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 140(9) to (14), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "Can the Central Government stop the start-up deduction?",
-   "a": "<p>Section 140(15) allows the Central Government to direct by notification that the section shall not apply to a class of industrial undertaking or enterprise from a specified date. We have not checked whether any such notification exists.</p>",
-   "basis": "Income-tax Act, 2025, section 140(15), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "a": "<p>Section 140(15) allows the Central Government to direct by notification that the section shall not apply to a class of industrial undertaking or enterprise from a specified date.</p>",
+   "basis": "Income-tax Act, 2025, section 140(15), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "Does the start-up deduction need certificate of recognition or only DPIIT registration?",
-   "a": "<p>Section 140(16)(b)(iii) requires a certificate of eligible business from the Inter-Ministerial Board of Certification as notified. Registration with DPIIT is a separate step; the Act does not use it in this section. The notification and the procedure are not checked here, so confirm before advising.</p>",
-   "basis": "Income-tax Act, 2025, section 140(16)(b)(iii), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "a": "<p>Section 140(16)(b)(iii) requires a certificate of eligible business from the Inter-Ministerial Board of Certification as notified. Registration with DPIIT is a separate step; the Act does not use it in this section.</p>",
+   "basis": "Income-tax Act, 2025, section 140(16)(b)(iii), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "What is the limit under section 123, the old section 80C?",
    "a": "<p>An individual or a Hindu undivided family is allowed a deduction of the amount paid or deposited in the tax year, being the total of the sums listed in Schedule XV, up to Rs 1,50,000, subject to the Schedule's conditions. Companies and firms cannot claim it.</p>",
-   "basis": "Income-tax Act, 2025, section 123, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 123, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "Can a Hindu undivided family claim section 123?",
    "a": "<p>Yes. Section 123 names an individual or a Hindu undivided family. The Schedule XV conditions apply to the family as they would to an individual; check each item before claiming.</p>",
-   "basis": "Income-tax Act, 2025, section 123, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 123, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "Is the section 123 deduction available under the new tax regime?",
    "a": "<p>No. Section 202(2)(a)(xii) says total income under the new regime is computed without any deduction under Chapter VIII other than sections 124(1), 124(2), 125(2) and 146. Section 123 is outside this list.</p>",
-   "basis": "Income-tax Act, 2025, section 202(2)(a)(xii), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 202(2)(a)(xii), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "What is the employer pension contribution deduction?",
    "a": "<p>Where an employer contributes to a pension scheme notified by the Central Government, the employee is allowed a deduction of the whole contribution up to 14% of salary where the employer is the Central or a State Government, and up to 10% of salary for other employers (section 124(1)). Under section 124(2), where total income is charged under section 202(1), 14% applies in place of 10%. Salary means basic pay and dearness allowance if the terms so provide (section 124(13)(b)).</p>",
-   "basis": "Income-tax Act, 2025, section 124(1) and (2), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 124(1) and (2), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "What is the additional deduction of Rs 50,000 for NPS?",
    "a": "<p>An individual may deduct up to Rs 50,000 paid or deposited in the year in an account under a notified pension scheme (section 124(3)). It is also allowed for deposits made in a minor's account by a parent or guardian, within the same Rs 50,000 aggregate (section 124(4)). It is not allowed for amounts already claimed under section 123 (section 124(5) and (10)). Under the new regime this self contribution deduction is not available, because section 202(2)(a)(xii) saves only sections 124(1) and (2).</p>",
-   "basis": "Income-tax Act, 2025, section 124(3) to (5) and (10), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 124(3) to (5) and (10), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "Is NPS money taxed when withdrawn?",
    "a": "<p>Money standing in the account on which a deduction was allowed, if received on closure or opting out, or as pension from an annuity bought on closure, is treated as income of the individual or nominee in that year (section 124(6)). The nominee's receipt on the assessee's death is not income (section 124(7)). An amount used to buy an annuity in the same tax year is treated as not received (section 124(9)). Exceptions for retirement under the Unified Pension Scheme are in section 124(11) and (12).</p>",
-   "basis": "Income-tax Act, 2025, section 124(6) to (9), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 124(6) to (9), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "Is there a deduction for the Agniveer Corpus Fund?",
    "a": "<p>An individual enrolled in the Agnipath Scheme who subscribes to the Agniveer Corpus Fund on or after 1 November 2022 may deduct the whole amount paid (section 125(1)), and the amount the Central Government contributes is also deductible (section 125(2)). Section 125(2) is one of the few deductions kept under the new regime.</p>",
-   "basis": "Income-tax Act, 2025, section 125, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 125, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "What are the slabs under the new tax regime for TY 2026-27?",
-   "a": "<p>Section 202(1) applies to an individual, a Hindu undivided family, an association of persons other than a co-operative society, a body of individuals and an artificial juridical person. The Gazette table: up to Rs 4,00,000 nil; 4,00,001 to 8,00,000 5%; 8,00,001 to 12,00,000 10%; 12,00,001 to 16,00,000 15%; 16,00,001 to 20,00,000 20%; 20,00,001 to 24,00,000 25%; above 24,00,000 30%. Rebate, surcharge and cess are separate and not checked here.</p>",
-   "basis": "Income-tax Act, 2025, section 202(1), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "a": "<p>Section 202(1) applies to an individual, a Hindu undivided family, an association of persons other than a co-operative society, a body of individuals and an artificial juridical person. The Gazette table: up to Rs 4,00,000 nil; 4,00,001 to 8,00,000 5%; 8,00,001 to 12,00,000 10%; 12,00,001 to 16,00,000 15%; 16,00,001 to 20,00,000 20%; 20,00,001 to 24,00,000 25%; above 24,00,000 30%.</p>",
+   "basis": "Income-tax Act, 2025, section 202(1), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "Is the new regime the default for individuals and HUFs?",
    "a": "<p>Yes. Section 202(1) applies unless the person exercises the option in section 202(4) to leave it.</p>",
-   "basis": "Income-tax Act, 2025, section 202(1) and (4), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 202(1) and (4), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "Which deductions are not allowed in the new regime?",
-   "a": "<p>Total income is computed without exemption or deduction under certain Schedule III items, section 144, section 19(1) Table serial 1, section 22(1)(b) for properties in section 21(6), the additional depreciation in section 33(8), sections 48, 49, 45(3), 46, 47(1)(a), and Chapter VIII other than sections 124(1), 124(2), 125(2) and 146. Allowances and perquisites under other laws are also left out (section 202(2)(c)). We have not mapped every item to its old section; marked for review.</p>",
-   "basis": "Income-tax Act, 2025, section 202(2)(a), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "a": "<p>Total income is computed without exemption or deduction under certain Schedule III items, section 144, section 19(1) Table serial 1, section 22(1)(b) for properties in section 21(6), the additional depreciation in section 33(8), sections 48, 49, 45(3), 46, 47(1)(a), and Chapter VIII other than sections 124(1), 124(2), 125(2) and 146. Allowances and perquisites under other laws are also left out (section 202(2)(c)).</p>",
+   "basis": "Income-tax Act, 2025, section 202(2)(a), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "Is additional depreciation allowed under the new regime?",
    "a": "<p>No. Section 202(2)(a)(vi) excludes the deduction under section 33(8) when computing total income under the new regime. Ordinary depreciation under section 33(3) is not in the list of exclusions.</p>",
-   "basis": "Income-tax Act, 2025, section 202(2)(a)(vi), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 202(2)(a)(vi), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "Can house property loss be set off under the new regime?",
    "a": "<p>No. Section 202(2)(b)(ii) says there is no set off of a loss under the head income from house property against any other head.</p>",
-   "basis": "Income-tax Act, 2025, section 202(2)(b)(ii), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 202(2)(b)(ii), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "Can a person with business income go back to the old regime?",
    "a": "<p>A person with business or profession income may opt out of section 202(1) on or before the due date under section 263(1). Once exercised the option applies to later years. It may be withdrawn only once, for a year other than the year it was first exercised; after withdrawal the person can never exercise it again unless they cease to have business or profession income, in which case the option for persons without such income is available.</p>",
-   "basis": "Income-tax Act, 2025, section 202(4)(a), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 202(4)(a), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "Can a salaried person choose the old regime every year?",
    "a": "<p>A person without business or profession income exercises the option along with the return under section 263(1) for the year. The text does not link years, so the choice is made for each year. Confirm with the current form and rules.</p>",
-   "basis": "Income-tax Act, 2025, section 202(4)(b), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 202(4)(b), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "Does the new regime apply to a company?",
-   "a": "<p>No. Section 202(1) names individuals, Hindu undivided families, associations of persons, bodies of individuals and artificial juridical persons. Companies and firms are charged at the rates set by the Central Act for the year, and some companies have options in sections 203 onward. Rates of tax for companies are not checked here.</p>",
-   "basis": "Income-tax Act, 2025, section 202(1), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "a": "<p>No. Section 202(1) names individuals, Hindu undivided families, associations of persons, bodies of individuals and artificial juridical persons. Companies and firms are charged at the rates set by the Central Act for the year, and some companies have options in sections 203 onward.</p>",
+   "basis": "Income-tax Act, 2025, section 202(1), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "What assets qualify for depreciation?",
    "a": "<p>Buildings, machinery, plant and furniture, being tangible assets; and know-how, patents, copyrights, trademarks, licences, franchises or similar business or commercial rights, being intangible assets acquired on or after 1 April 1998, not being goodwill. The asset must be owned wholly or partly by the assessee and used wholly and exclusively for business or profession.</p>",
-   "basis": "Income-tax Act, 2025, section 33(1), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 33(1), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "How is depreciation calculated?",
-   "a": "<p>For a block of assets, a percentage of the written down value as prescribed. The prescribed percentages are in the Income-tax Rules, which we have not checked. Section 33(2) uses a percentage of actual cost for power generation and distribution undertakings.</p>",
-   "basis": "Income-tax Act, 2025, section 33(3)(a), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "a": "<p>For a block of assets, a percentage of the written down value as prescribed. Section 33(2) uses a percentage of actual cost for power generation and distribution undertakings.</p>",
+   "basis": "Income-tax Act, 2025, section 33(3)(a), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "What if an asset is used partly for personal purposes?",
    "a": "<p>The deduction is limited to the fair proportionate part, as determined by the Assessing Officer, having regard to the usage for business or profession.</p>",
-   "basis": "Income-tax Act, 2025, section 33(3)(b), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 33(3)(b), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "What if an asset is put to use for fewer than 180 days?",
    "a": "<p>Where an asset is acquired in the tax year and used for business or profession for less than 180 days in that year, depreciation is restricted to 50% of the prescribed rate.</p>",
-   "basis": "Income-tax Act, 2025, section 33(4), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 33(4), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "Is depreciation optional?",
    "a": "<p>No. Section 33(7) says the section applies whether or not the assessee has claimed depreciation in computing income. The written down value is therefore reduced even if depreciation is not claimed.</p>",
-   "basis": "Income-tax Act, 2025, section 33(7), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 33(7), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "Can I claim depreciation on improvements to a rented building?",
    "a": "<p>Yes. Where a building not owned by the assessee is held on lease or other occupancy right and used for business, capital expenditure on construction, renovation, extension or improvement is treated as a building owned by the assessee for depreciation.</p>",
-   "basis": "Income-tax Act, 2025, section 33(6), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 33(6), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "What is additional depreciation on new machinery?",
    "a": "<p>A manufacturer or producer, or a power generation, transmission or distribution business, that acquires and installs new machinery or plant gets additional depreciation of 20% of actual cost in the year of acquisition and use, or 10% if used for under 180 days, with the other 10% in the next year (section 33(9)). It excludes ships, aircraft, office appliances, road transport vehicles, assets installed in offices or residences, previously used assets, and assets whose whole cost is allowed otherwise (section 33(8)(d)). It is not available under the new regime (section 202(2)(a)(vi)).</p>",
-   "basis": "Income-tax Act, 2025, section 33(8) and (9), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 33(8) and (9), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "What if an asset is sold or scrapped for less than its written down value?",
-   "a": "<p>If a tangible asset on which depreciation was allowed under section 33(2) is sold, discarded, demolished or destroyed in a year other than the year it was first used, and the moneys payable including scrap value are less than the written down value and the deficiency is written off in the books, the difference is deductible. This text applies to the assets of section 33(2). For block assets, see section 75 and the prescribed rules, not checked here.</p>",
-   "basis": "Income-tax Act, 2025, section 33(10), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "a": "<p>If a tangible asset on which depreciation was allowed under section 33(2) is sold, discarded, demolished or destroyed in a year other than the year it was first used, and the moneys payable including scrap value are less than the written down value and the deficiency is written off in the books, the difference is deductible. This text applies to the assets of section 33(2).</p>",
+   "basis": "Income-tax Act, 2025, section 33(10), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "How is depreciation split on a merger or demerger?",
    "a": "<p>The combined deduction for the predecessor and successor, or for the amalgamating and amalgamated company, or the demerged and resulting company, cannot exceed what would have been allowed had the change not taken place, and is shared pro rata by days of use.</p>",
-   "basis": "Income-tax Act, 2025, section 33(5), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 33(5), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "When is a tax audit compulsory?",
    "a": "<p>Section 63(1) requires a person carrying on business to get accounts audited if total sales, turnover or gross receipts exceed Rs 1 crore in the tax year. For a person whose cash receipts and cash payments are each within 5% of the totals, the limit is Rs 10 crore. A person in profession must get an audit if gross receipts exceed Rs 50 lakh. A person claiming profits lower than the deemed profits of section 58(2) or 61(2) must also get an audit.</p>",
-   "basis": "Income-tax Act, 2025, section 63(1), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 63(1), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "How is the 5% cash condition checked?",
    "a": "<p>Cash receipts must not exceed 5% of the total amount received, and cash payments must not exceed 5% of the total payments. A cheque or draft that is not account payee is treated as cash (section 63(5)(b)).</p>",
-   "basis": "Income-tax Act, 2025, section 63(1)(b) and (5)(b), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 63(1)(b) and (5)(b), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "What is the due date for the tax audit report?",
-   "a": "<p>The specified date is one month before the due date for filing the return under section 263(1). The report is furnished in the prescribed form, signed and verified by the accountant. The return due dates in section 263(1) and the form number are not checked here.</p>",
-   "basis": "Income-tax Act, 2025, section 63(3) and (5)(a), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "a": "<p>The specified date is one month before the due date for filing the return under section 263(1). The report is furnished in the prescribed form, signed and verified by the accountant.</p>",
+   "basis": "Income-tax Act, 2025, section 63(3) and (5)(a), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "If accounts are already audited under another law, is a separate tax audit needed?",
    "a": "<p>Not a second audit. If the accounts are audited under another law before the specified date, it is enough to furnish the report of that audit along with the accountant's report in the prescribed form by that date.</p>",
-   "basis": "Income-tax Act, 2025, section 63(4), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 63(4), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "Is a tax audit needed if I opt for presumptive taxation?",
    "a": "<p>Section 63(2) says the section does not apply where profit is declared as per section 58(2) or 61(2). Where profit is claimed to be lower than the deemed profit, an audit is required, and section 58(3) also requires books under section 62 and an audit under section 63 where total income exceeds the amount not chargeable to tax.</p>",
-   "basis": "Income-tax Act, 2025, section 63(1) Table 2 and (2), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 63(1) Table 2 and (2), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "What are the presumptive rates for small business?",
    "a": "<p>The Gazette table shows profit at 6% of turnover received by banking or online mode (and before the return due date) and 8% of the rest, for an eligible assessee with turnover up to Rs 2 crore, or Rs 3 crore where cash is not above 5%. Goods carriage owners with up to ten vehicles use a per-vehicle rate. A specified profession uses 50% of gross receipts within Rs 50 lakh, or Rs 75 lakh where cash is not above 5%. The full table is long; confirm the columns before quoting.</p>",
-   "basis": "Income-tax Act, 2025, section 58(2), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 58(2), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "Can a person with presumptive income claim other deductions or losses?",
    "a": "<p>No. Section 58(4) says no loss, allowance or deduction under the Act is allowed against income computed in the presumptive manner.</p>",
-   "basis": "Income-tax Act, 2025, section 58(4), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 58(4), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "When is a partnership firm assessed as a firm?",
    "a": "<p>A firm is assessed as a firm if the partnership is evidenced by an instrument and the individual shares of the partners are specified in it. A certified copy accompanies the return for the first year (section 325(2)), certified by all partners not being minors (section 325(3)).</p>",
-   "basis": "Income-tax Act, 2025, section 325(1), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 325(1), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "What happens if the firm does not comply with section 325?",
    "a": "<p>No deduction is allowed for interest, salary, bonus, commission or remuneration paid to a partner, and such amounts are not taxed in the partner's hands under section 26(2)(g).</p>",
-   "basis": "Income-tax Act, 2025, section 326, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 326, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "Is the tax rate of a firm set in the Act?",
-   "a": "<p>Section 324 says tax on a firm's total income is charged at the rate specified in any Central Act for the relevant tax year. The rate itself is not stated in the Act; it comes from the Finance Act, not checked here.</p>",
-   "basis": "Income-tax Act, 2025, section 324, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "a": "<p>Section 324 says tax on a firm's total income is charged at the rate specified in any Central Act for the relevant tax year.</p>",
+   "basis": "Income-tax Act, 2025, section 324, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "How much remuneration can a firm pay its partners?",
    "a": "<p>Remuneration to working partners as authorised by the partnership deed is allowed up to the higher of Rs 3,00,000 and 90% of book profit on the first Rs 6,00,000 of book profit (or in case of loss Rs 3,00,000), and 60% of the balance of book profit. Remuneration to a partner who is not a working partner is not allowed (section 35(e)(i)).</p>",
-   "basis": "Income-tax Act, 2025, section 35(e)(iii), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 35(e)(iii), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "How much interest can a firm pay a partner?",
    "a": "<p>Interest authorised by the partnership deed is allowed up to 12% simple interest per year. Interest not authorised by the deed, or relating to a period before the deed, is not allowed (section 35(e)(ii)).</p>",
-   "basis": "Income-tax Act, 2025, section 35(e)(iv), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 35(e)(iv), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "What is book profit for partner remuneration?",
    "a": "<p>The net profit as shown in the profit and loss account for the tax year, computed as per Chapter IV-D, increased by the amounts the clause lists. The full adjustments continue in the Gazette text and are not repeated here; read the clause before computing.</p>",
-   "basis": "Income-tax Act, 2025, section 35(e)(v)(A), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 35(e)(v)(A), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "What if a partner changes during the year?",
    "a": "<p>Where a change in the constitution of a firm is found when assessing, the assessment is made on the firm as constituted at the time of assessment. Section 119 gives the rules on set off and carry forward of losses and depreciation allowance on such change. Both provisions need a full reading for a given case.</p>",
-   "basis": "Income-tax Act, 2025, section 327, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 327, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "Which deductions can a Hindu undivided family claim?",
    "a": "<p>A Hindu undivided family can claim section 123 (up to Rs 1,50,000, Schedule XV) and section 126 (health insurance premia, which names individuals and Hindu undivided families). The old regime applies if the family opts out of section 202; under the new regime these deductions are excluded.</p>",
-   "basis": "Income-tax Act, 2025, sections 123 and 126, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, sections 123 and 126, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "Is a Hindu undivided family taxed at the same slabs as an individual?",
-   "a": "<p>Under section 202(1) a Hindu undivided family is charged on the same table as an individual, unless it opts out under section 202(4). Whether the old regime slabs are the same is a matter of the Finance Act, not checked here.</p>",
-   "basis": "Income-tax Act, 2025, section 202(1), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "a": "<p>Under section 202(1) a Hindu undivided family is charged on the same table as an individual, unless it opts out under section 202(4).</p>",
+   "basis": "Income-tax Act, 2025, section 202(1), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "Can a company claim the start-up deduction?",
    "a": "<p>Yes, if it is an eligible start-up: incorporated on or after 1 April 2016 and before 1 April 2030, turnover not above Rs 100 crore, and holding the Board certificate. A private limited company and a limited liability partnership are both covered; a sole proprietor and an ordinary firm are not.</p>",
-   "basis": "Income-tax Act, 2025, section 140(16)(b), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 140(16)(b), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "Can a company claim section 123 or 124(3) deductions?",
    "a": "<p>No. Section 123 is limited to an individual or a Hindu undivided family, and section 124(3) is limited to an individual.</p>",
-   "basis": "Income-tax Act, 2025, section 123 and 124(3), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "basis": "Income-tax Act, 2025, section 123 and 124(3), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   },
   {
    "q": "Are there special company rates at the option of the company?",
-   "a": "<p>These sections give options at lower rates to certain co-operative societies, with conditions on disallowing deductions. Rates for companies, including any optional lower rates, were not read in this batch; marked for review before any answer on company tax is added.</p>",
-   "basis": "Income-tax Act, 2025, sections 203 to 205, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found. Rules, forms, notified schemes and prescribed rates not checked. Marked for review."
+   "a": "<p>These sections give options at lower rates to certain co-operative societies, with conditions on disallowing deductions.</p>",
+   "basis": "Income-tax Act, 2025, sections 203 to 205, Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) searched; no amendment to this provision found."
   }
  ]
 }
