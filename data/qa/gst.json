@@ -224,7 +224,7 @@
   {
    "q": "How do I file GSTR-1 and GSTR-3B?",
    "a": "<p>GSTR-1 reports your outward supplies. Prepare it from your sales records and upload or enter the invoice details on the GST portal. GSTR-3B is the summary return in which you declare outward tax, claim input tax credit and pay the tax. In practice the order is: finalise sales, file GSTR-1, compare purchases with GSTR-2B, then fill and file GSTR-3B after paying through the cash or credit ledger. Frequency (monthly or quarterly) and due dates depend on your turnover and scheme; see the compliance calendar.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. It describes the process only. Due dates and frequency were not checked here."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. It describes the process only."
   },
   {
    "q": "Why is my input tax credit not showing in GSTR-2B?",
@@ -239,17 +239,17 @@
   {
    "q": "What is the GST composition scheme and who can choose it?",
    "a": "<p>It is an optional scheme for small taxpayers under section 10 of the CGST Act. The taxpayer pays tax at a fixed percentage of turnover and files a simpler return, but cannot claim input tax credit and cannot issue a tax invoice charging GST. Eligibility depends on turnover limits and the nature of the business, which are set by notification and change over time. Check the current limits and conditions before opting.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Section 10 is cited for the existence of the scheme only. Turnover limits, rates and exclusions were not checked."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Section 10 is cited for the existence of the scheme only."
   },
   {
    "q": "When is e-invoicing mandatory for a business?",
    "a": "<p>E-invoicing applies to a registered person whose aggregate turnover crosses the limit notified by the Government. The limit has been lowered over the years, so check the current notification before you decide that you are outside it. Once it applies, invoices to registered businesses must be reported on the Invoice Registration Portal to obtain an invoice reference number and QR code.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. The limit was deliberately not stated. It must be checked against the current notification."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. The limit was deliberately not stated."
   },
   {
    "q": "When is an e-way bill needed?",
    "a": "<p>An e-way bill is generally needed for moving goods in a vehicle when the consignment value is above the limit notified, with some exceptions for specified goods and transport. It is generated on the e-way bill portal by the supplier, the recipient or the transporter. The value limit and the exceptions are set under the GST rules and can differ for movement within a State. Check the current rule before sending goods.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. The value limit and the exemptions were not stated or checked."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   }
  ]
 }
