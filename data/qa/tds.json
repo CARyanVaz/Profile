@@ -43,38 +43,38 @@
   },
   {
    "q": "What is the TDS rate on contractor payments?",
-   "a": "<p>Payments to contractors are at 1% where the contractor is an individual or HUF and 2% for others. Payments for transport contractors with a PAN declaration have no deduction in the usual case.</p>",
-   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 194C."
+   "a": "<p>Payments to contractors are at 1% where the contractor is an individual or HUF and 2% for others. </p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 194C. Income-tax Act, 2025, section 393(1) Table, serial number 6(i), Gazette text of 21 Aug 2025 as passed; later amendments (Finance Act 2026) not checked."
   },
   {
    "q": "What is the threshold for TDS on contractor payments?",
    "a": "<p>Deduction applies where a single payment exceeds Rs 30,000 or total payments in the year exceed Rs 1,00,000.</p>",
-   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 194C."
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 194C. Income-tax Act, 2025, section 393(1) Table, serial number 6(i), Gazette text of 21 Aug 2025 as passed; later amendments (Finance Act 2026) not checked."
   },
   {
    "q": "What is the TDS rate on professional fees?",
-   "a": "<p>Professional and technical fees are at 10%. Fees for technical services (not professional), call-centre payments and certain others are at 2%.</p>",
-   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 194J."
+   "a": "<p>Under the 2025 Act table, fees for professional services paid by a specified person are at 10%. Fees for technical services (not professional services), royalty for films and call-centre payees are at 2%. An individual or HUF who is not a specified person pays 2% on contractor, professional or commission sums above Rs 50 lakh in the year.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 194J. Income-tax Act, 2025, section 393(1) Table, serial number 6(iii) and 6(ii), Gazette text of 21 Aug 2025 as passed; later amendments (Finance Act 2026) not checked."
   },
   {
    "q": "What is the threshold for TDS on professional fees?",
-   "a": "<p>Rs 50,000 in a year for each payee, after Finance Act 2025 raised it from Rs 30,000, with effect from 1 April 2025.</p>",
-   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 194J."
+   "a": "<p>Rs 50,000 in a year for each payee, after Finance Act 2025 raised it from Rs 30,000, with effect from 1 April 2025. The 2025 Act table shows Rs 50,000.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 194J. Income-tax Act, 2025, section 393(1) Table, serial number 6(iii), Gazette text of 21 Aug 2025 as passed; later amendments (Finance Act 2026) not checked."
   },
   {
    "q": "Is TDS on director's fees different?",
-   "a": "<p>Fees paid to a director that are not salary are treated as fees under 194J at 10%. Whether any threshold applies to them is not settled in our reading, so confirm for your case.</p>",
-   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 194J. Check for your case."
+   "a": "<p>Remuneration, fees or commission paid to a director of a company, other than salary, is at 10% with no threshold, per the 2025 Act table.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 194J. Income-tax Act, 2025, section 393(1) Table, serial number 6(iii)(c), Gazette text of 21 Aug 2025 as passed; later amendments (Finance Act 2026) not checked."
   },
   {
    "q": "What is the TDS rate on commission and brokerage?",
-   "a": "<p>5% on commission or brokerage, other than insurance commission.</p>",
-   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 194H."
+   "a": "<p>2% on commission or brokerage by a specified person in the 2025 Act table, other than insurance commission. The rate under section 194H was reduced from 5% to 2% from 1 October 2024, per our reading; confirm.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 194H. Income-tax Act, 2025, section 393(1) Table, serial number 1(ii), Gazette text of 21 Aug 2025 as passed; later amendments (Finance Act 2026) not checked."
   },
   {
    "q": "What is the threshold for TDS on commission?",
-   "a": "<p>Rs 20,000 in the year under the earlier rule. Finance Act 2025 is reported to have changed it to Rs 15,000. Sources differ in what they list. Mark for confirmation against the Act.</p>",
-   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 194H. Sources differ; confirm."
+   "a": "<p>Two views. The Income-tax Act, 2025 table (Gazette, 21 Aug 2025) shows Rs 20,000. Published commentary on Finance Act 2025 says section 194H of the 1961 Act was changed to Rs 15,000 from 1 April 2025. The two cannot both be current for the same year, so we show both and flag it.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 194H. Income-tax Act, 2025, section 393(1) Table, serial number 1(ii), Gazette text of 21 Aug 2025 as passed; later amendments (Finance Act 2026) not checked. Sources differ; confirm."
   },
   {
    "q": "What is the TDS rate on interest other than interest on securities?",
@@ -83,18 +83,18 @@
   },
   {
    "q": "What is the threshold for TDS on interest from a bank?",
-   "a": "<p>Rs 50,000 a year for ordinary customers and Rs 1,00,000 for senior citizens, after Finance Act 2025. Other interest has a Rs 10,000 threshold in the earlier rule; confirm.</p>",
-   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 194A."
+   "a": "<p>Rs 50,000 a year for others and Rs 1,00,000 for senior citizens, for interest from a bank, co-operative bank or post office deposit. For other interest paid by a specified person the threshold is Rs 10,000.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 194A. Income-tax Act, 2025, section 393(1) Table, serial number 5(ii) and 5(iii), Gazette text of 21 Aug 2025 as passed; later amendments (Finance Act 2026) not checked."
   },
   {
    "q": "What is TDS on rent and what is the threshold?",
    "a": "<p>See our guide on TDS on rent. All five sources we read give Rs 50,000 for a month or part of a month; one adds Rs 6 lakh a year. Each view is named there.</p>",
-   "basis": "Published commentary named in our guide on rent TDS. Sources differ."
+   "basis": "Income-tax Act, 2025, section 393(1) Table Sl. No. 2, Gazette 21 Aug 2025 (primary), and commentary named in our guide on rent TDS."
   },
   {
    "q": "What is TDS on purchase of property?",
-   "a": "<p>A buyer deducts 1% of the price where the seller is a resident and the value is Rs 50 lakh or more. It is paid using Form 26QB, using the buyer's PAN and no TAN.</p>",
-   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 194-IA."
+   "a": "<p>A buyer deducts 1% of the higher of the consideration and the stamp duty value where it is Rs 50 lakh or more, for a resident seller. Payment is by Form 26QB using the buyer's PAN, no TAN. Note: the 2025 Act table lists 10% for consideration under a joint development agreement, and 10% on compulsory acquisition compensation above Rs 5,00,000.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 194-IA. Income-tax Act, 2025, section 393(1) Table, serial number 3, Gazette text of 21 Aug 2025 as passed; later amendments (Finance Act 2026) not checked."
   },
   {
    "q": "What is the rate of TDS on property sold by an NRI?",
@@ -103,8 +103,8 @@
   },
   {
    "q": "Who deducts TDS on purchase of goods?",
-   "a": "<p>A buyer whose turnover exceeded Rs 10 crore in the previous year deducts 0.1% on purchases over Rs 50 lakh from one seller in the year. It applies on the amount above Rs 50 lakh.</p>",
-   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 194Q."
+   "a": "<p>0.1% on the amount above Rs 50 lakh paid for goods. The 1961 Act limits it to buyers with turnover above Rs 10 crore; the 2025 Act table does not state that condition in its columns, so confirm in the full section.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 194Q. Income-tax Act, 2025, section 393(1) Table, serial number 8(ii), Gazette text of 21 Aug 2025 as passed; later amendments (Finance Act 2026) not checked."
   },
   {
    "q": "What is TDS on salary?",
@@ -193,8 +193,8 @@
   },
   {
    "q": "What is TDS on payment to an e-commerce operator or participant?",
-   "a": "<p>The e-commerce operator deducts at 0.1% on gross sales by the participant, with a threshold of Rs 5 lakh a year for individuals or HUFs with a PAN or Aadhaar.</p>",
-   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 194-O."
+   "a": "<p>The e-commerce operator deducts at 0.1% on gross sales by the participant. Two views: the 1961 Act has a Rs 5 lakh a year threshold for individuals or HUFs with a PAN or Aadhaar, while the 2025 Act table shows no threshold.</p>",
+   "basis": "Income-tax Act, 1961 as amended to Finance Act 2025, position to 31 March 2026. Section numbers under the Income-tax Act, 2025 (from 1 April 2026) are unconfirmed because the Gazette text could not be read on 2 Dec 2026. Marked for review. Section 194-O. Income-tax Act, 2025, section 393(1) Table, serial number 8(v), Gazette text of 21 Aug 2025 as passed; later amendments (Finance Act 2026) not checked. Sources differ; confirm."
   },
   {
    "q": "Is TDS on the GST amount in an invoice?",
