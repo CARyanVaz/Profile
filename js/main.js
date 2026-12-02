@@ -213,7 +213,7 @@
     else if(/quote/i.test(a.textContent||"")) send("click_get_quote",{page:location.pathname});
   },true);
   document.addEventListener("submit",function(e){
-    var f=e.target; send("generate_lead",{form_id:f.id||"form",page:location.pathname});
+    var f=e.target; if(f.id!=="contact-form"&&f.id!=="wd-form") return; send("generate_lead",{form_id:f.id,page:location.pathname});
   },true);
 })();
 

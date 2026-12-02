@@ -20,7 +20,7 @@
     o.innerHTML = html + '<p class="t-disclaimer">Estimate only, based on the figures entered and the law as on 1 November 2026. It is not advice; please obtain specific advice before acting.</p>' +
       '<p><a class="btn btn--primary t-wa" target="_blank" rel="noopener" href="' + WA + encodeURIComponent(waText) + '">Send these figures to Ryan on WhatsApp</a></p>';
     o.hidden = false;
-    o.querySelector(".t-wa").addEventListener("click", function () { track("generate_lead", tool); });
+    o.querySelector(".t-wa").addEventListener("click", function () { track("tool_whatsapp", tool); });
     track("tool_calculate", tool);
   }
 
