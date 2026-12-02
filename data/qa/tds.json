@@ -230,6 +230,71 @@
    "q": "How does Vaz & Associates help with TDS?",
    "a": "<p>We register for TAN, work out deduction on each payment, deposit tax, file quarterly returns, issue certificates and clear TRACES defaults. Send us a sample ledger to start.</p>",
    "basis": "General practice; no statutory figure involved."
+  },
+  {
+   "q": "What does section 393(2) of the Income-tax Act 2025 cover?",
+   "a": "<p>Section 393(2) deals with TDS on income or sums credited or paid to a non-resident. The payer must deduct at the rate in column E of its Table, at the time of credit to the payee's account or payment, whichever is earlier, subject to sub-sections (4), (8) and (9). The Table has 17 serial numbers, from payments to non-resident sportspersons to a residual entry for other interest or sums.</p>",
+   "basis": "Income-tax Act, 2025, section 393(2) and Table, general, Gazette text of 21 Aug 2025 as passed; Finance Act 2026 (30 Mar 2026) section 84 checked: it did not amend sub-section (2). Rules, forms and due dates not checked. Marked for review."
+  },
+  {
+   "q": "What is the TDS rate on payments to a non-resident sportsperson or entertainer?",
+   "a": "<p>Serial number 1 covers income referred to in section 211 paid to a non-resident sportsman (including an athlete) or entertainer who is not a citizen of India, or to a non-resident sports association or institution, by any person. The rate shown is 20%. Because the Gazette table layout runs the rate column together, confirm against the printed Act before quoting.</p>",
+   "basis": "Income-tax Act, 2025, section 393(2) and Table, serial number 1, Gazette text of 21 Aug 2025 as passed; Finance Act 2026 (30 Mar 2026) section 84 checked: it did not amend sub-section (2). Rules, forms and due dates not checked. Marked for review."
+  },
+  {
+   "q": "What is TDS on interest paid to a non-resident on foreign currency loans?",
+   "a": "<p>Serial number 2 covers interest on moneys borrowed in foreign currency from a source outside India under a loan agreement or long-term infrastructure bond issued on or after 1 July 2012 but before 1 July 2023, or a long-term bond issued on or after 1 October 2014 but before 1 July 2023, approved by the Central Government. It applies where an Indian company or business trust pays a non-resident (not a company) or a foreign company. Note 1 limits taxable interest to the rate approved by the Central Government. The rate for serial number 2 was not legible in our copy of the table; the rate must be confirmed from the printed Act.</p>",
+   "basis": "Income-tax Act, 2025, section 393(2) and Table, serial numbers 2 and Note 1, Gazette text of 21 Aug 2025 as passed; Finance Act 2026 (30 Mar 2026) section 84 checked: it did not amend sub-section (2). Rules, forms and due dates not checked. Marked for review."
+  },
+  {
+   "q": "What is TDS on interest on rupee denominated bonds and on IFSC-listed bonds?",
+   "a": "<p>Serial number 3 covers interest on money borrowed from outside India by issue of a rupee denominated bond before 1 July 2023. Serial number 4 covers interest on long-term or rupee denominated bonds listed only on a recognised stock exchange in an International Financial Services Centre: 4% where issued on or after 1 April 2020 but before 1 July 2023, and 9% where issued on or after 1 July 2023. Note 1 limits taxable interest to the approved rate.</p>",
+   "basis": "Income-tax Act, 2025, section 393(2) and Table, serial numbers 3 and 4 and Note 1, Gazette text of 21 Aug 2025 as passed; Finance Act 2026 (30 Mar 2026) section 84 checked: it did not amend sub-section (2). Rules, forms and due dates not checked. Marked for review."
+  },
+  {
+   "q": "What is TDS on interest paid to a non-resident by an infrastructure fund?",
+   "a": "<p>Serial number 5 covers interest paid to a non-resident (not a company) or a foreign company by an infrastructure fund referred to in Schedule VII (Table: Sl. No. 46). The rate shown is 5%.</p>",
+   "basis": "Income-tax Act, 2025, section 393(2) and Table, serial number 5, Gazette text of 21 Aug 2025 as passed; Finance Act 2026 (30 Mar 2026) section 84 checked: it did not amend sub-section (2). Rules, forms and due dates not checked. Marked for review."
+  },
+  {
+   "q": "What is the TDS rate on income from units of an offshore fund?",
+   "a": "<p>Under serial number 11, income in respect of units referred to in section 208 paid to an offshore fund is deducted at 10%. Under serial number 12, long-term capital gains on transfer of such units is deducted at 12.5%.</p>",
+   "basis": "Income-tax Act, 2025, section 393(2) and Table, serial numbers 11 and 12, Gazette text of 21 Aug 2025 as passed; Finance Act 2026 (30 Mar 2026) section 84 checked: it did not amend sub-section (2). Rules, forms and due dates not checked. Marked for review."
+  },
+  {
+   "q": "What is the TDS on interest, dividends and gains on bonds or Global Depository Receipts of a non-resident?",
+   "a": "<p>Serial number 13: interest or dividends on bonds or Global Depository Receipts referred to in section 209, paid to a non-resident, 10%. Serial number 14: long-term capital gains on transfer of such bonds or Global Depository Receipts, 12.5%.</p>",
+   "basis": "Income-tax Act, 2025, section 393(2) and Table, serial numbers 13 and 14, Gazette text of 21 Aug 2025 as passed; Finance Act 2026 (30 Mar 2026) section 84 checked: it did not amend sub-section (2). Rules, forms and due dates not checked. Marked for review."
+  },
+  {
+   "q": "What is the TDS rate on income of a Foreign Institutional Investor?",
+   "a": "<p>Serial numbers 10 and 15 apply Note 2: tax is deducted at 20%, or, where a tax treaty agreement under section 159(1) or (2) applies to the payee and the payee has furnished the certificate referred to in section 159(8), at the treaty rate if lower than 20%. Serial number 16 covers income on securities referred to in section 210(1) paid to a specified fund referred to in Schedule VI, at 10%.</p>",
+   "basis": "Income-tax Act, 2025, section 393(2) and Table, serial numbers 10, 15, 16 and Note 2, Gazette text of 21 Aug 2025 as passed; Finance Act 2026 (30 Mar 2026) section 84 checked: it did not amend sub-section (2). Rules, forms and due dates not checked. Marked for review."
+  },
+  {
+   "q": "Can a lower treaty rate be applied on payments to a non-resident?",
+   "a": "<p>Where the Table says Note 2 applies (serial numbers 10 and 15), yes: if an agreement under section 159(1) or (2) applies to the payee and the payee has furnished the certificate referred to in section 159(8), tax is deducted at the treaty rate if lower than 20%. For the other serial numbers, the Table does not offer a treaty rate; whether a treaty rate may be applied elsewhere needs a separate reading of section 159 and professional judgment.</p>",
+   "basis": "Income-tax Act, 2025, section 393(2) and Table, serial numbers 10 and 15, Note 2, Gazette text of 21 Aug 2025 as passed; Finance Act 2026 (30 Mar 2026) section 84 checked: it did not amend sub-section (2). Rules, forms and due dates not checked. Marked for review."
+  },
+  {
+   "q": "What is the TDS rate on other payments to a non-resident, such as interest, royalty or technical fees?",
+   "a": "<p>Serial number 17 is the residual entry: any interest (other than that under serial numbers 2, 3, 4 and 5) or any other sum chargeable under the Act, other than income chargeable under the head Salaries, paid to a non-resident (not a company) or a foreign company, at rates in force. 'Rate or rates in force' is defined in section 2(90) of the Act. The actual rate depends on the tax year's Finance Act rates and any treaty relief, which we have not read for this answer.</p>",
+   "basis": "Income-tax Act, 2025, section 393(2) and Table, serial number 17 and section 2(90), Gazette text of 21 Aug 2025 as passed; Finance Act 2026 (30 Mar 2026) section 84 checked: it did not amend sub-section (2). Rules, forms and due dates not checked. Marked for review."
+  },
+  {
+   "q": "Does the non-resident have to be present in India for the payer to deduct tax?",
+   "a": "<p>No. Note 3(b) to the Table says the obligation to deduct tax at source and comply with serial number 17 extends to all persons, resident or non-resident, whether or not the non-resident payee has a residence or place of business or business connection in India or any other presence in India in any manner.</p>",
+   "basis": "Income-tax Act, 2025, section 393(2) and Table, serial number 17, Note 3(b), Gazette text of 21 Aug 2025 as passed; Finance Act 2026 (30 Mar 2026) section 84 checked: it did not amend sub-section (2). Rules, forms and due dates not checked. Marked for review."
+  },
+  {
+   "q": "When must tax be deducted on a payment to a non-resident?",
+   "a": "<p>Section 393(2)(b) requires deduction at the time of credit of the income or sum to the payee's account, or at the time of payment in cash, cheque, draft or any other mode, whichever is earlier. For interest payable by the Government, a public sector bank or a public financial institution under serial number 17, Note 3(a) says deduction is made only at the time of payment.</p>",
+   "basis": "Income-tax Act, 2025, section 393(2) and Table, section 393(2)(b) and serial number 17, Note 3(a), Gazette text of 21 Aug 2025 as passed; Finance Act 2026 (30 Mar 2026) section 84 checked: it did not amend sub-section (2). Rules, forms and due dates not checked. Marked for review."
+  },
+  {
+   "q": "Is TDS on payment of rent to a non-resident landlord under section 393(1) or 393(2)?",
+   "a": "<p>Section 393(1) serial 2 covers rent paid to residents. For a non-resident payee, section 393(2) applies. Of its serial numbers, serial number 17 is the residual entry for any sum chargeable under the Act, at rates in force, so rent paid to a non-resident would fall there, as the Table has no separate rent entry for non-residents. The rate in force was not read and a tax treaty may apply; this needs professional judgment.</p>",
+   "basis": "Income-tax Act, 2025, section 393(2) and Table, section 393(2) serial number 17; section 393(1) serial number 2, Gazette text of 21 Aug 2025 as passed; Finance Act 2026 (30 Mar 2026) section 84 checked: it did not amend sub-section (2). Rules, forms and due dates not checked. Marked for review."
   }
  ]
 }
