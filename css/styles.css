@@ -946,3 +946,13 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px
 .qa p{margin:var(--s1) 0 0;font-size:.95rem;color:var(--muted,inherit)}
 .qa-type{display:inline-block;margin-right:var(--s2);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
 [hidden]{display:none!important}
+/* blog: topic tabs, preview lists, show-more */
+.blog-chips li{padding:0}.blog-chips a{display:block;padding:var(--s1) var(--s3);cursor:pointer}
+.blog-chips li.on{background:var(--ink,#0d2240);border-color:var(--ink,#0d2240)}.blog-chips li.on a{color:#fff}
+.blog-chips .count{opacity:.7;font-size:.85em;margin-left:.2em}
+.blog-banklinks{margin:0 0 var(--s3);font-size:.95rem;color:var(--muted,inherit)}
+.btn-more{margin-top:var(--s4);padding:var(--s2) var(--s4);border:1px solid var(--line);border-radius:999px;background:var(--surface);font:inherit;cursor:pointer}
+.btn-more:hover{border-color:var(--accent);color:var(--accent)}
+.blog-cat{padding-block:var(--s5)}
+.blog-cat .qa{padding:var(--s2) 0}.blog-cat .qa p{display:none}
+.blog-cat h2{margin-bottom:var(--s2)}
