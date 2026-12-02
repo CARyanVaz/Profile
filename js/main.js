@@ -58,6 +58,29 @@
     });
   }
 
+  /* Services drop-down */
+  var subs = document.querySelectorAll(".has-sub");
+  subs.forEach(function (li) {
+    var btn = li.querySelector(".sub-toggle");
+    if (!btn) return;
+    btn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      var open = li.classList.toggle("is-open");
+      btn.setAttribute("aria-expanded", String(open));
+    });
+  });
+  function closeSubs() {
+    subs.forEach(function (li) {
+      li.classList.remove("is-open");
+      var b = li.querySelector(".sub-toggle");
+      if (b) b.setAttribute("aria-expanded", "false");
+    });
+  }
+  document.addEventListener("click", function (e) {
+    if (!e.target.closest || !e.target.closest(".has-sub")) closeSubs();
+  });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeSubs(); });
+
   /* Reveal on scroll (disabled automatically by CSS under prefers-reduced-motion) */
   var items = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window) {
