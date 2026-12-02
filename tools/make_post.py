@@ -27,10 +27,9 @@ main=f'''<main id="main">
 <nav aria-label="Breadcrumb"><p class="eyebrow"><a href="../../services/">Services</a> / <a href="{sp['service_url']}">{sp['service_name']}</a> / {sp['crumb']}</p></nav>
 <h1 class="reveal">{sp['h1']}</h1>
 <p class="lead reveal" data-delay="1">{sp['lead']}</p>
-<div class="btn-row"><a class="btn btn--primary" href="tel:+916366446161">Call me: +91 63664 46161</a><a class="btn btn--ghost" href="../../contact/">Request a call back</a></div>
 <p class="reveal" data-delay="1">{sp['status']}</p>
 </div></section>
-{secs}<section class="section"><div class="container" style="max-width:980px"><div class="note"><strong>{sp['cta_title']}</strong><p>{sp['cta_text']}</p><div class="btn-row"><a class="btn btn--primary" href="tel:+916366446161">Call me: +91 63664 46161</a><a class="btn btn--ghost" href="../../contact/">Request a call back</a><a class="btn btn--ghost" href="https://wa.me/916366446161" target="_blank" rel="noopener">WhatsApp</a></div></div></div></section>
+{secs}<section class="section"><div class="container" style="max-width:980px"><div class="note"><strong>{sp['cta_title']}</strong><p>{sp['cta_text']}</p><div class="btn-row"><a class="btn btn--primary" href="../../contact/">Book a consultation</a><a class="btn btn--ghost" href="https://wa.me/916366446161" target="_blank" rel="noopener">WhatsApp</a></div></div></div></section>
 <section class="section" aria-labelledby="faq-title"><div class="container" style="max-width:980px"><h2 id="faq-title" class="reveal">Common questions</h2><div class="faq reveal">{faq}</div></div></section>
 <section class="section"><div class="container"><h2 class="reveal" style="font-size:1.375rem">Related</h2><ul class="chips" style="margin-top:16px">{rel}</ul></div></section>
 <section class="band" aria-labelledby="band-title"><div class="container"><h2 id="band-title">Contact</h2><p>Phone <a href="tel:+916366446161" style="color:#fff">+91 63664 46161</a> or email <a href="mailto:ryan@vazassociates.in" style="color:#fff">ryan@vazassociates.in</a>. Office opposite Maxus Mall, L.T. Road, Borivali West, Mumbai 400092. Work can also be handled remotely.</p><div class="btn-row"><a class="btn btn--primary" href="../../contact/">Contact page</a><a class="btn btn--ghost" href="https://wa.me/916366446161" target="_blank" rel="noopener">WhatsApp</a></div></div></section>
