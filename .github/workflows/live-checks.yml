@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Daily checks (Mondays: weekly checks as well)
+      - name: "Daily checks (on Mondays also the weekly checks)"
         run: |
           if [ "$(date -u +%u)" = "1" ]; then python3 tools/check_live.py --weekly; else python3 tools/check_live.py; fi
       - name: Live checker tests
