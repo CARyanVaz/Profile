@@ -1,0 +1,20 @@
+# Daily live checks of vazassociates.in (tools/check_live.py): sitemap URLs return 200, robots.txt, SSL expiry.
+# Mondays also run the weekly checks: canonical, noindex, GA4 tag, contact form. Read-only; a failure turns the run red
+# and GitHub emails the repository owner. Mobile / Core Web Vitals are not included (need an API key).
+name: Live site checks
+on:
+  schedule:
+    - cron: "30 2 * * *"   # 08:00 IST daily
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Daily checks (Mondays: weekly checks as well)
+        run: |
+          if [ "$(date -u +%u)" = "1" ]; then python3 tools/check_live.py --weekly; else python3 tools/check_live.py; fi
+      - name: Live checker tests
+        run: python3 .github/tests/test_check_live.py
