@@ -1,183 +1,219 @@
 {
-  "_readme": "News items for news/index.html. Add an item, then run: python tools/update_news.py. Fields: date (YYYY-MM-DD, date of the notification, circular or advisory), act (key in acts), title (plain, factual, no superlatives), ref (notification, circular or advisory number), effective (date or short text), summary (one or two plain sentences), link (site page with the detail, relative to the site root, optional). Use only the official notification as the source. Items older than 12 months may be removed.",
-  "last_updated": "2026-11-28",
-  "last_checked": "2026-11-28",
-  "acts": {
-    "gst": "GST",
-    "income-tax": "Income tax and TDS",
-    "other": "Companies Act, LLP, labour and other laws"
+ "_readme": "News items for news/index.html. Add an item, then run: python tools/update_news.py. Fields: date (YYYY-MM-DD, date of the notification, circular or advisory), act (key in acts), title (plain, factual, no superlatives), ref (notification, circular or advisory number), effective (date or short text), summary (one or two plain sentences), link (site page with the detail, relative to the site root, optional). Use only the official notification as the source. Items older than 12 months may be removed.",
+ "last_updated": "2026-12-07",
+ "last_checked": "2026-12-07",
+ "acts": {
+  "gst": "GST",
+  "income-tax": "Income tax and TDS",
+  "other": "Companies Act, LLP, labour and other laws"
+ },
+ "items": [
+  {
+   "date": "2026-11-26",
+   "act": "gst",
+   "title": "Revised refund application (RFD-01) on the GST portal from 1 December 2026",
+   "ref": "GSTN advisory dated 26 November 2026; Notification 05/2026-Central Tax",
+   "effective": "1 December 2026",
+   "summary": "Revised statements with HSN/SAC and tax rate columns, revised declarations and two new refund categories. Applications in draft, saved draft or submitted status on 1 December 2026 cannot be used and must be started afresh; applications with an ARN are not affected.",
+   "link": "services/gst-updates/#rfd-01-december-2026"
   },
-  "items": [
-    {
-      "date": "2026-11-26",
-      "act": "gst",
-      "title": "Revised refund application (RFD-01) on the GST portal from 1 December 2026",
-      "ref": "GSTN advisory dated 26 November 2026; Notification 05/2026-Central Tax",
-      "effective": "1 December 2026",
-      "summary": "Revised statements with HSN/SAC and tax rate columns, revised declarations and two new refund categories. Applications in draft, saved draft or submitted status on 1 December 2026 cannot be used and must be started afresh; applications with an ARN are not affected.",
-      "link": "services/gst-updates/#rfd-01-december-2026"
-    },
-    {
-      "date": "2026-11-25",
-      "act": "gst",
-      "title": "Cancellation of registration on application: electronic where returns and dues are complete",
-      "ref": "Notification 08/2026-Central Tax; rule 20(5) and (6) of the CGST Rules substituted",
-      "effective": "1 December 2026",
-      "summary": "Where the required returns were filed in time and all tax, interest, fee, penalty and other dues are paid, the portal cancels the registration from the date sought and communicates it in Form GST REG-38. Where returns or CMP-08 statements are not filed, or dues are unpaid, the application goes to the proper officer.",
-      "link": "services/gst-updates/#reg-16-automatic-cancellation"
-    },
-    {
-      "date": "2026-11-25",
-      "act": "gst",
-      "title": "Two grounds for cancellation of registration added back to rule 21 by corrigendum",
-      "ref": "CBIC corrigendum G.S.R. 1005(E) dated 25 November 2026",
-      "effective": "Corrects the rules notified on 26 October 2026",
-      "summary": "The corrigendum inserts two clauses: not conducting any business from the declared place of business, and issuing an invoice or bill without supply of goods or services in violation of the Act or rules.",
-      "link": "services/gst-updates/"
-    },
-    {
-      "date": "2026-11-20",
-      "act": "gst",
-      "title": "Metro Rail added as a mode of transport in e-way bills",
-      "ref": "GSTN advisory dated 20 November 2026; rule 138(2A) of the CGST Rules as amended by Notification 05/2026-Central Tax",
-      "effective": "Rule from 1 November 2026; web facility available now, API in sandbox",
-      "summary": "Metro Rail can now be selected as the mode of transport when generating an e-way bill, updating Part-B or the vehicle, and for consolidated e-way bills. A transport document number must be entered when Metro Rail is selected.",
-      "link": "services/gst-updates/"
-    },
-    {
-      "date": "2026-11-18",
-      "act": "gst",
-      "title": "Corrections to the CGST (Amendment) Rules, 2026",
-      "ref": "CBIC corrigendum G.S.R. 1001(E) dated 18 November 2026",
-      "effective": "Corrects the rules notified on 26 October 2026",
-      "summary": "CBIC corrected errors in the English version of the CGST (Amendment) Rules, 2026 (Notification 05/2026-Central Tax), including provisions on refunds, input tax credit declarations and registration documents. The rules should be read with the corrigendum.",
-      "link": "faq/#gst-changes-november-2026"
-    },
-    {
-      "date": "2026-11-17",
-      "act": "gst",
-      "title": "E-invoices for reverse charge self-invoices: live from 15 December 2026, required from 1 January 2027",
-      "ref": "GSTN advisory dated 17 November 2026; Notifications 04/2026 and 05/2026-Central Tax",
-      "effective": "1 January 2027 (voluntary from 15 December 2026)",
-      "summary": "Self-invoices issued under reverse charge for supplies from unregistered persons (RCMDOM) and for imports of services (RCMIMP) are to be reported on the invoice registration portals for an IRN, with scope and exemptions as set out in the notifications. The facility is proposed to go live on 15 December 2026 for documents dated from that day, is voluntary until 31 December 2026 and mandatory from 1 January 2027.",
-      "link": "services/gst-updates/"
-    },
-    {
-      "date": "2026-11-04",
-      "act": "gst",
-      "title": "E-way bill numbers to go from 12 to 14 digits",
-      "ref": "GSTN advisory dated 4 November 2026",
-      "effective": "1 January 2027",
-      "summary": "Consolidated e-way bill numbers go from 10 to 11 digits. Businesses using ERP systems or APIs should update fields and validation rules; the change appears in the sandbox first.",
-      "link": "services/gst-updates/"
-    },
-    {
-      "date": "2026-11-01",
-      "act": "gst",
-      "title": "Registration amendments other than principal place of business approved on submission",
-      "ref": "GSTN advisory dated 1 November 2026; rule 19 of the CGST Rules substituted by Notification 05/2026-Central Tax",
-      "effective": "1 November 2026",
-      "summary": "Changes such as legal name, partners or directors and additional places of business now amend the certificate on submission, after OTP verification of the authorised signatory and one promoter within 3 days and online checks of PAN, DIN and CIN. A change of principal place of business is still examined by the officer.",
-      "link": "services/gst/"
-    },
-    {
-      "date": "2026-10-30",
-      "act": "gst",
-      "title": "No further arrests, no notice below Rs 10,000, limits on e-way bill interception",
-      "ref": "Instruction 02/2026-GST",
-      "effective": "In force",
-      "summary": "Instruction to GST officers following the 57th GST Council meeting.",
-      "link": "services/gst-notices/#gst-small-notice-change"
-    },
-    {
-      "date": "2026-10-28",
-      "act": "gst",
-      "title": "Classification of goods and GST on certain services",
-      "ref": "Circulars 265 and 266",
-      "effective": "Issued",
-      "summary": "Two clarificatory circulars on classification and on the GST treatment of certain services.",
-      "link": "services/gst-updates/"
-    },
-    {
-      "date": "2026-10-27",
-      "act": "other",
-      "title": "Cost audit report (CRA-4) for FY 2025-26: no additional fee up to 31 December 2026",
-      "ref": "MCA General Circular 06/2026 dated 27 October 2026",
-      "effective": "Up to 31 December 2026",
-      "summary": "Form CRA-4, the cost audit report in XBRL, for FY 2025-26 can be filed without additional fees up to 31 December 2026.",
-      "link": "compliance-calendar/"
-    },
-    {
-      "date": "2026-10-26",
-      "act": "gst",
-      "title": "Post-sale discounts: credit note under section 34, no prior agreement needed",
-      "ref": "Notification 03/2026-Central Tax",
-      "effective": "1 November 2026",
-      "summary": "Brings sections 153 to 155 of the Finance Act, 2026 into force. A discount given after supply is excluded from taxable value if the supplier issues a credit note under section 34 and the recipient reverses the related ITC; the earlier condition of an agreement linked to specific invoices no longer applies. The same notification brings in the refund changes.",
-      "link": "services/gst-updates/#post-sale-discount-rules"
-    },
-    {
-      "date": "2026-10-26",
-      "act": "gst",
-      "title": "New REG-01 and REG-14, rule 14B for e-commerce sellers, revised cancellation, refund rules",
-      "ref": "Notification 05/2026-Central Tax",
-      "effective": "1 November 2026, with later dates for some forms",
-      "summary": "Revised registration and amendment forms, registration in a State through an e-commerce operator's warehouse, system approval of compliant REG-16 applications, and faster refund acknowledgement. Revised REG-16 and RFD-01 apply from 1 December 2026.",
-      "link": "services/gst-updates/"
-    },
-    {
-      "date": "2026-10-26",
-      "act": "gst",
-      "title": "GST TDS on purchases of specified scrap above Rs 2.5 lakh",
-      "ref": "Notifications 06/2026 and 07/2026-Central Tax",
-      "effective": "1 November 2026",
-      "summary": "A registered buyer deducts 2% GST TDS on used cooking oil, plastic and tyre scrap, metal scrap and e-waste bought from a registered supplier where the contract value exceeds Rs 2.5 lakh.",
-      "link": "services/gst-updates/"
-    },
-    {
-      "date": "2026-10-26",
-      "act": "gst",
-      "title": "Registration, demand and appeals, pre-deposit, ISD, section 17(4) and export receipts",
-      "ref": "Circulars 257 to 264",
-      "effective": "Issued",
-      "summary": "Circular 257 gives officers document lists for registration and limits on queries; Circular 258 allows up to four personal hearings on a show cause notice.",
-      "link": "services/gst-updates/"
-    },
-    {
-      "date": "2026-10-24",
-      "act": "other",
-      "title": "Annual filings for FY 2025-26: AOC-4 up to 31 December 2026, MGT-7 and MGT-7A up to 31 January 2027",
-      "ref": "MCA General Circular 05/2026 dated 24 October 2026",
-      "effective": "Without additional fees up to 31 December 2026 (AOC-4) and 31 January 2027 (MGT-7, MGT-7A)",
-      "summary": "Financial statements in AOC-4, AOC-4 CFS, AOC-4 XBRL and the NBFC Ind AS versions can be filed without additional fees up to 31 December 2026, and annual returns in MGT-7 or MGT-7A up to 31 January 2027. The time for holding the annual general meeting is not extended.",
-      "link": "compliance-calendar/"
-    },
-    {
-      "date": "2026-10-01",
-      "act": "income-tax",
-      "title": "Resident individual or HUF buying property from an NRI can deduct TDS without a TAN",
-      "ref": "Income-tax Act, 2025",
-      "effective": "1 October 2026",
-      "summary": "The buyer deducts and deposits the TDS using a PAN-based challan-cum-statement. Companies and firms buying from an NRI still need a TAN.",
-      "link": "blog/tds-nri-property-sale-mumbai/"
-    },
-    {
-      "date": "2026-09-28",
-      "act": "income-tax",
-      "title": "Tax audit report due 21 October 2026 and audit-case returns due 21 November 2026",
-      "ref": "CBDT Circular 07/2026 dated 28 September 2026",
-      "effective": "Assessment year 2026-27 (FY 2025-26)",
-      "summary": "For taxpayers whose accounts must be audited, the audit report date moved from 30 September to 21 October 2026 and the return due date from 31 October to 21 November 2026. Returns with a transfer pricing report remain due on 30 November 2026.",
-      "link": "compliance-calendar/"
-    },
-    {
-      "date": "2026-07-06",
-      "act": "income-tax",
-      "title": "CBDT FAQs on the move to the Income-tax Act, 2025",
-      "ref": "CBDT FAQs dated 6 July 2026",
-      "effective": "Issued",
-      "summary": "Proceedings for tax years before 1 April 2026 continue under the 1961 Act; section 12AB and 80G registrations already granted remain valid.",
-      "link": "services/income-tax/"
-    }
-  ]
+  {
+   "date": "2026-11-25",
+   "act": "gst",
+   "title": "Cancellation of registration on application: electronic where returns and dues are complete",
+   "ref": "Notification 08/2026-Central Tax; rule 20(5) and (6) of the CGST Rules substituted",
+   "effective": "1 December 2026",
+   "summary": "Where the required returns were filed in time and all tax, interest, fee, penalty and other dues are paid, the portal cancels the registration from the date sought and communicates it in Form GST REG-38. Where returns or CMP-08 statements are not filed, or dues are unpaid, the application goes to the proper officer.",
+   "link": "services/gst-updates/#reg-16-automatic-cancellation"
+  },
+  {
+   "date": "2026-11-25",
+   "act": "gst",
+   "title": "Two grounds for cancellation of registration added back to rule 21 by corrigendum",
+   "ref": "CBIC corrigendum G.S.R. 1005(E) dated 25 November 2026",
+   "effective": "Corrects the rules notified on 26 October 2026",
+   "summary": "The corrigendum inserts two clauses: not conducting any business from the declared place of business, and issuing an invoice or bill without supply of goods or services in violation of the Act or rules.",
+   "link": "services/gst-updates/"
+  },
+  {
+   "date": "2026-11-20",
+   "act": "gst",
+   "title": "Metro Rail added as a mode of transport in e-way bills",
+   "ref": "GSTN advisory dated 20 November 2026; rule 138(2A) of the CGST Rules as amended by Notification 05/2026-Central Tax",
+   "effective": "Rule from 1 November 2026; web facility available now, API in sandbox",
+   "summary": "Metro Rail can now be selected as the mode of transport when generating an e-way bill, updating Part-B or the vehicle, and for consolidated e-way bills. A transport document number must be entered when Metro Rail is selected.",
+   "link": "services/gst-updates/"
+  },
+  {
+   "date": "2026-11-18",
+   "act": "gst",
+   "title": "Corrections to the CGST (Amendment) Rules, 2026",
+   "ref": "CBIC corrigendum G.S.R. 1001(E) dated 18 November 2026",
+   "effective": "Corrects the rules notified on 26 October 2026",
+   "summary": "CBIC corrected errors in the English version of the CGST (Amendment) Rules, 2026 (Notification 05/2026-Central Tax), including provisions on refunds, input tax credit declarations and registration documents. The rules should be read with the corrigendum.",
+   "link": "faq/#gst-changes-november-2026"
+  },
+  {
+   "date": "2026-11-17",
+   "act": "gst",
+   "title": "E-invoices for reverse charge self-invoices: live from 15 December 2026, required from 1 January 2027",
+   "ref": "GSTN advisory dated 17 November 2026; Notifications 04/2026 and 05/2026-Central Tax",
+   "effective": "1 January 2027 (voluntary from 15 December 2026)",
+   "summary": "Self-invoices issued under reverse charge for supplies from unregistered persons (RCMDOM) and for imports of services (RCMIMP) are to be reported on the invoice registration portals for an IRN, with scope and exemptions as set out in the notifications. The facility is proposed to go live on 15 December 2026 for documents dated from that day, is voluntary until 31 December 2026 and mandatory from 1 January 2027.",
+   "link": "services/gst-updates/"
+  },
+  {
+   "date": "2026-11-04",
+   "act": "gst",
+   "title": "E-way bill numbers to go from 12 to 14 digits",
+   "ref": "GSTN advisory dated 4 November 2026",
+   "effective": "1 January 2027",
+   "summary": "Consolidated e-way bill numbers go from 10 to 11 digits. Businesses using ERP systems or APIs should update fields and validation rules; the change appears in the sandbox first.",
+   "link": "services/gst-updates/"
+  },
+  {
+   "date": "2026-11-01",
+   "act": "gst",
+   "title": "Registration amendments other than principal place of business approved on submission",
+   "ref": "GSTN advisory dated 1 November 2026; rule 19 of the CGST Rules substituted by Notification 05/2026-Central Tax",
+   "effective": "1 November 2026",
+   "summary": "Changes such as legal name, partners or directors and additional places of business now amend the certificate on submission, after OTP verification of the authorised signatory and one promoter within 3 days and online checks of PAN, DIN and CIN. A change of principal place of business is still examined by the officer.",
+   "link": "services/gst/"
+  },
+  {
+   "date": "2026-10-30",
+   "act": "gst",
+   "title": "No further arrests, no notice below Rs 10,000, limits on e-way bill interception",
+   "ref": "Instruction 02/2026-GST",
+   "effective": "In force",
+   "summary": "Instruction to GST officers following the 57th GST Council meeting.",
+   "link": "services/gst-notices/#gst-small-notice-change"
+  },
+  {
+   "date": "2026-10-28",
+   "act": "gst",
+   "title": "Classification of goods and GST on certain services",
+   "ref": "Circulars 265 and 266",
+   "effective": "Issued",
+   "summary": "Two clarificatory circulars on classification and on the GST treatment of certain services.",
+   "link": "services/gst-updates/"
+  },
+  {
+   "date": "2026-10-27",
+   "act": "other",
+   "title": "Cost audit report (CRA-4) for FY 2025-26: no additional fee up to 31 December 2026",
+   "ref": "MCA General Circular 06/2026 dated 27 October 2026",
+   "effective": "Up to 31 December 2026",
+   "summary": "Form CRA-4, the cost audit report in XBRL, for FY 2025-26 can be filed without additional fees up to 31 December 2026.",
+   "link": "compliance-calendar/"
+  },
+  {
+   "date": "2026-10-26",
+   "act": "gst",
+   "title": "Post-sale discounts: credit note under section 34, no prior agreement needed",
+   "ref": "Notification 03/2026-Central Tax",
+   "effective": "1 November 2026",
+   "summary": "Brings sections 153 to 155 of the Finance Act, 2026 into force. A discount given after supply is excluded from taxable value if the supplier issues a credit note under section 34 and the recipient reverses the related ITC; the earlier condition of an agreement linked to specific invoices no longer applies. The same notification brings in the refund changes.",
+   "link": "services/gst-updates/#post-sale-discount-rules"
+  },
+  {
+   "date": "2026-10-26",
+   "act": "gst",
+   "title": "New REG-01 and REG-14, rule 14B for e-commerce sellers, revised cancellation, refund rules",
+   "ref": "Notification 05/2026-Central Tax",
+   "effective": "1 November 2026, with later dates for some forms",
+   "summary": "Revised registration and amendment forms, registration in a State through an e-commerce operator's warehouse, system approval of compliant REG-16 applications, and faster refund acknowledgement. Revised REG-16 and RFD-01 apply from 1 December 2026.",
+   "link": "services/gst-updates/"
+  },
+  {
+   "date": "2026-10-26",
+   "act": "gst",
+   "title": "GST TDS on purchases of specified scrap above Rs 2.5 lakh",
+   "ref": "Notifications 06/2026 and 07/2026-Central Tax",
+   "effective": "1 November 2026",
+   "summary": "A registered buyer deducts 2% GST TDS on used cooking oil, plastic and tyre scrap, metal scrap and e-waste bought from a registered supplier where the contract value exceeds Rs 2.5 lakh.",
+   "link": "services/gst-updates/"
+  },
+  {
+   "date": "2026-10-26",
+   "act": "gst",
+   "title": "Registration, demand and appeals, pre-deposit, ISD, section 17(4) and export receipts",
+   "ref": "Circulars 257 to 264",
+   "effective": "Issued",
+   "summary": "Circular 257 gives officers document lists for registration and limits on queries; Circular 258 allows up to four personal hearings on a show cause notice.",
+   "link": "services/gst-updates/"
+  },
+  {
+   "date": "2026-10-24",
+   "act": "other",
+   "title": "Annual filings for FY 2025-26: AOC-4 up to 31 December 2026, MGT-7 and MGT-7A up to 31 January 2027",
+   "ref": "MCA General Circular 05/2026 dated 24 October 2026",
+   "effective": "Without additional fees up to 31 December 2026 (AOC-4) and 31 January 2027 (MGT-7, MGT-7A)",
+   "summary": "Financial statements in AOC-4, AOC-4 CFS, AOC-4 XBRL and the NBFC Ind AS versions can be filed without additional fees up to 31 December 2026, and annual returns in MGT-7 or MGT-7A up to 31 January 2027. The time for holding the annual general meeting is not extended.",
+   "link": "compliance-calendar/"
+  },
+  {
+   "date": "2026-10-01",
+   "act": "income-tax",
+   "title": "Resident individual or HUF buying property from an NRI can deduct TDS without a TAN",
+   "ref": "Income-tax Act, 2025",
+   "effective": "1 October 2026",
+   "summary": "The buyer deducts and deposits the TDS using a PAN-based challan-cum-statement. Companies and firms buying from an NRI still need a TAN.",
+   "link": "blog/tds-nri-property-sale-mumbai/"
+  },
+  {
+   "date": "2026-09-28",
+   "act": "income-tax",
+   "title": "Tax audit report due 21 October 2026 and audit-case returns due 21 November 2026",
+   "ref": "CBDT Circular 07/2026 dated 28 September 2026",
+   "effective": "Assessment year 2026-27 (FY 2025-26)",
+   "summary": "For taxpayers whose accounts must be audited, the audit report date moved from 30 September to 21 October 2026 and the return due date from 31 October to 21 November 2026. Returns with a transfer pricing report remain due on 30 November 2026.",
+   "link": "compliance-calendar/"
+  },
+  {
+   "date": "2026-07-06",
+   "act": "income-tax",
+   "title": "CBDT FAQs on the move to the Income-tax Act, 2025",
+   "ref": "CBDT FAQs dated 6 July 2026",
+   "effective": "Issued",
+   "summary": "Proceedings for tax years before 1 April 2026 continue under the 1961 Act; section 12AB and 80G registrations already granted remain valid.",
+   "link": "services/income-tax/"
+  },
+  {
+   "date": "2026-12-01",
+   "act": "gst",
+   "title": "Cancellation applications now processed electronically on the GST portal",
+   "ref": "GSTN Advisory No. 693 dated 1 December 2026 (gst.gov.in, News and Updates)",
+   "effective": "1 December 2026",
+   "summary": "Applications for cancellation of registration that meet the conditions in rule 20 of the CGST Rules (pending returns and CMP-08 filed, all dues paid, filed within 30 days of the event) are processed electronically, whatever the output tax liability. Otherwise the application goes to the proper officer.",
+   "link": "services/gst-updates/#reg-16-automatic-cancellation"
+  },
+  {
+   "date": "2026-12-01",
+   "act": "gst",
+   "title": "Change of principal place of business for rule 14A registrations: approval by OTP",
+   "ref": "GSTN Advisory No. 694 dated 1 December 2026 (gst.gov.in, News and Updates)",
+   "effective": "1 December 2026",
+   "summary": "For taxpayers registered under rule 14A, an amendment of the principal place of business is deemed approved once the selected promoters or partners and the primary authorised signatory complete OTP verification within 3 days of filing. If OTP verification is not completed, no ARN is generated.",
+   "link": "services/gst-updates/"
+  },
+  {
+   "date": "2026-12-04",
+   "act": "income-tax",
+   "title": "New rule on proving tax residence for treaty relief (rule 75, Form 41A)",
+   "ref": "Notification No. 161/2026, G.S.R. 1032(E) dated 4 December 2026, Income-tax (Eleventh Amendment) Rules, 2026 (incometaxindia.gov.in, Notifications)",
+   "effective": "4 December 2026",
+   "summary": "Rule 75 of the Income-tax Rules, 2026 is substituted. A non-resident claiming relief under a tax treaty must give prescribed documents and information along with the Tax Residency Certificate; for gains on investments made before 1 April 2017 these go in new Form 41A.",
+   "link": "services/nri-taxation/"
+  },
+  {
+   "date": "2026-12-04",
+   "act": "income-tax",
+   "title": "New rule 75 also applies to pending assessments under the 1961 Act",
+   "ref": "Notification No. 162/2026, S.O. 6584(E) dated 4 December 2026, Income-tax (Removal of Difficulties) Second Order, 2026 (incometaxindia.gov.in, Notifications)",
+   "effective": "4 December 2026",
+   "summary": "For assessment year 2026-27 and earlier years, tax residence of a non-resident claiming treaty benefit under section 90 of the Income-tax Act, 1961 is verified as per rule 75 of the 2026 Rules. Where documents are not on record, the Assessing Officer must allow reasonable time to furnish them.",
+   "link": "services/nri-taxation/"
+  }
+ ]
 }
