@@ -1,6 +1,6 @@
 {
  "slug": "nri-taxation-questions-and-answers",
- "date": "2026-12-02",
+ "date": "2026-12-07",
  "title": "NRI Taxation Questions and Answers: Residential Status, Income and Special Provisions",
  "desc": "Q&A bank for NRIs: residential status, the 182 and 60-day tests, Rs 15 lakh rule, income taxed in India, and the special NRI provisions, each with the section relied on.",
  "crumb": "NRI taxation questions and answers",
@@ -131,6 +131,31 @@
    "q": "Is the deduction under Chapter VIII allowed against NRI investment income?",
    "a": "<p>Section 213(2) says that where gross total income consists only of investment income or long-term capital gains, no Chapter VIII deduction is allowed. Where it includes other income, the investment income and long-term gains are excluded and the deductions are worked as if the reduced gross total income were the whole.</p>",
    "basis": "Income-tax Act, 2025, section 213(2), Gazette text of 21 Aug 2025 as passed. Finance Act 2026 (30 Mar 2026) was searched for amendments to section 6 and none was found."
+  },
+  {
+   "q": "How is capital gains tax worked out when an NRI sells property in India?",
+   "a": "<p>The gain is the sale price less the cost of acquisition and improvement and the expenses of sale. Whether it is short-term or long-term depends on the holding period. The buyer must deduct TDS, often on the full sale price rather than on the gain, unless the NRI obtains a lower deduction certificate. The NRI can claim reinvestment exemptions where eligible and files a return to claim any excess TDS. See our guide on TDS on NRI property sales.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Not checked against the official text in this session."
+  },
+  {
+   "q": "What are Forms 15CA and 15CB, and when are they needed?",
+   "a": "<p>Form 15CA is an online declaration by the person sending money to a non-resident, or when an NRI sends money abroad from an NRO account. For many remittances that are taxable in India, a chartered accountant's certificate on Form 15CB, confirming the tax position, is needed first. Some remittances need no forms, and some need only part of 15CA. Banks ask for these before releasing the remittance.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Section and form names are from the earlier law as generally known and were not checked against the official text in this session; numbering under the Income-tax Act, 2025 and the 2026 Rules is not confirmed."
+  },
+  {
+   "q": "How much can an NRI repatriate from an NRO account?",
+   "a": "<p>Funds in an NRO account, including sale proceeds, can be remitted abroad up to USD 1 million per financial year, subject to tax having been paid. The bank will usually ask for Forms 15CA and 15CB. NRE account balances are freely repatriable.</p>",
+   "basis": "Same basis as the repatriation answers on our NRI taxation page: RBI Master Direction 13 (updated 29 Jun 2026) and RBI FAQs (16 Jan 2025)."
+  },
+  {
+   "q": "How does an NRI claim tax treaty (DTAA) benefits?",
+   "a": "<p>To get a lower treaty rate on Indian income, the NRI gives the payer a tax residency certificate from the country of residence, Form 10F and sometimes a declaration that there is no permanent establishment in India. Where Indian tax is still paid, the NRI may claim credit for it in the country of residence under that country's rules. A resident who pays tax abroad claims foreign tax credit in India by filing the prescribed form before the return.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Section and form names are from the earlier law as generally known and were not checked against the official text in this session; numbering under the Income-tax Act, 2025 and the 2026 Rules is not confirmed."
+  },
+  {
+   "q": "How can an NRI get a lower TDS certificate on a property sale?",
+   "a": "<p>The NRI applies online to the Assessing Officer on TRACES with a computation of the expected capital gain and supporting documents, before the sale. If approved, the certificate states the lower rate and the buyer deducts at that rate. Apply early, because the buyer must otherwise deduct at the full rate on the sale.</p>",
+   "basis": "Income-tax Act, 1961, section 197 and Form 13, as in our TDS questions. Section and form numbers under the Income-tax Act, 2025 are not confirmed."
   }
  ]
 }

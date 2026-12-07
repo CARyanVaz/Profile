@@ -1,6 +1,6 @@
 {
  "slug": "accounts-and-cfo-questions-and-answers",
- "date": "2026-12-02",
+ "date": "2026-12-07",
  "title": "Accounts and CFO Questions and Answers: Bookkeeping, MIS, Reconciliations and Fractional CFO",
  "desc": "Q&A bank on bookkeeping, bank and vendor reconciliations, month-end close, MIS, cash flow, internal controls and fractional or virtual CFO services. Practice guidance, checked 2 Dec 2026.",
  "crumb": "Accounts and CFO questions and answers",
@@ -435,6 +435,41 @@
    "q": "What is Udyam registration and who should consider it?",
    "a": "<p>Udyam registration is the online registration of a micro, small or medium enterprise with the Government. It is free to apply. Owners consider it because it may help with bank loans under priority-sector lending, certain government schemes and tenders, and because the law on timely payment to micro and small suppliers refers to registered enterprises. Whether you qualify, and under which category, depends on current investment and turnover limits, which this page does not state.</p>",
    "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. It describes the scheme in general terms only."
+  },
+  {
+   "q": "How does a company file its ROC annual return (AOC-4 and MGT-7)?",
+   "a": "<p>After the annual general meeting, a company files its financial statements on Form AOC-4 and its annual return on Form MGT-7 (MGT-7A for small companies and one person companies) on the MCA portal. Each form is signed with a director's digital signature and, where required, certified by a practising professional. The financial statements must be audited and approved by the board before the AGM. Start with the audit, then the board meeting, then the AGM, then the two forms.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. The forms are named; periods and fees were not stated. Not checked against the official text in this session."
+  },
+  {
+   "q": "What are the ROC filing due dates?",
+   "a": "<p>The two main annual forms are tied to the date of the annual general meeting, not to a fixed calendar date. The AGM must itself be held within a set time after the financial year ends. Other forms, such as DIR-3 KYC and DPT-3, have their own due dates. See our compliance calendar for the dates we track, and check the MCA portal for any extension.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. The periods were deliberately not stated."
+  },
+  {
+   "q": "What is DIR-3 KYC for directors?",
+   "a": "<p>Every person who holds a Director Identification Number (DIN) must file a KYC with the MCA, confirming personal details, mobile number and email. If it is not filed by the due date, the DIN is marked deactivated and can be reactivated only by filing with a late fee. The frequency and due date are set by the MCA rules and have been changed before, so check the current rule.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Not checked against the official text in this session."
+  },
+  {
+   "q": "What is Form DPT-3?",
+   "a": "<p>DPT-3 is an annual return of deposits, and of money received that does not count as a deposit, such as loans from directors and certain advances. Companies other than government companies file it on the MCA portal, usually with an auditor's certificate where deposits are involved. It needs the loan balances to agree with the audited accounts, so it is easiest done once the audit is finished.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Not checked against the official text in this session."
+  },
+  {
+   "q": "What happens if a company misses ROC filings?",
+   "a": "<p>Late filing attracts additional fees that grow with every day of delay, and penalties can be imposed on the company and its officers. If financial statements or annual returns are not filed for a continuous run of years, directors can be disqualified and the Registrar can start striking the company off the register. Catching up early is much cheaper than waiting.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Fees, penalties and the number of years were deliberately not stated. Not checked against the official text in this session."
+  },
+  {
+   "q": "How does an LLP file its annual returns (Form 8 and Form 11)?",
+   "a": "<p>An LLP files Form 11, its annual return with partner and contribution details, and Form 8, its statement of account and solvency, on the MCA portal each year. Form 8 is signed by designated partners and certified by a practising professional. Both have fixed due dates after the financial year, and late fees apply per day. An LLP whose turnover or contribution crosses the prescribed limits also needs its accounts audited.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Due dates, fees and audit limits were not stated. Not checked against the official text in this session."
+  },
+  {
+   "q": "What are the rules on board meetings, minutes and the AGM?",
+   "a": "<p>A company must hold a minimum number of board meetings each year with no long gap between them, keep minutes of every board and general meeting, and hold an annual general meeting each year within the set time after year-end. Minutes must be signed and kept at the registered office. Small companies and one person companies have some relaxations. Meetings and minutes matter at audit and in due diligence, so keep them current.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Numbers and periods were deliberately not stated. Not checked against the official text in this session."
   }
  ]
 }

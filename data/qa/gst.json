@@ -1,6 +1,6 @@
 {
  "slug": "gst-questions-and-answers",
- "date": "2026-12-02",
+ "date": "2026-12-07",
  "title": "GST Questions and Answers: Registration, Input Tax Credit, Returns, Refunds and Appeals",
  "desc": "Q&A bank on GST: registration, input tax credit, invoices, returns, late fee, interest, refunds, demands and appeals, each with the section relied on.",
  "crumb": "GST questions and answers",
@@ -250,6 +250,46 @@
    "q": "When is an e-way bill needed?",
    "a": "<p>An e-way bill is generally needed for moving goods in a vehicle when the consignment value is above the limit notified, with some exceptions for specified goods and transport. It is generated on the e-way bill portal by the supplier, the recipient or the transporter. The value limit and the exceptions are set under the GST rules and can differ for movement within a State. Check the current rule before sending goods.</p>",
    "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "What is the e-way bill value limit?",
+   "a": "<p>An e-way bill is needed when goods are moved and the consignment value is above the limit notified under the GST rules. The consignment value generally includes the tax on the invoice but not exempt goods on the same invoice. The limit for movement between States is set nationally, and States can set their own limit for movement inside the State. Check the current notification before you rely on a figure.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. The limit was deliberately not stated."
+  },
+  {
+   "q": "Do e-way bill limits differ from State to State?",
+   "a": "<p>For movement inside a State, yes, they can. Each State notifies its own limit and its own exceptions, for example for certain goods or for movement within a city. Movement between States follows the national rule. Before sending goods, check the rule of the State where the movement starts.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "How long is an e-way bill valid?",
+   "a": "<p>Validity depends on the distance the goods travel, counted in days from the time the e-way bill is generated. Over-dimensional cargo has a different scale. If goods cannot reach in time, for example because of a breakdown, the validity can be extended on the portal within a short window around expiry. The exact distance bands are in the GST rules.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. The distance bands were deliberately not stated."
+  },
+  {
+   "q": "What happens if an e-way bill is not generated?",
+   "a": "<p>Goods moving without a valid e-way bill, where one is required, can be stopped and detained along with the vehicle, and released only after the tax and penalty demanded are paid or secured. A penalty can also be levied on the person responsible. Small errors in the e-way bill are treated differently from not having one at all. If goods are detained, act quickly, because the release and reply periods are short.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Detention and penalty are described in general terms; the amounts and periods are in the CGST Act and rules and were not stated. Not checked against the official text in this session."
+  },
+  {
+   "q": "Who generates the e-way bill, the sender or the receiver?",
+   "a": "<p>Usually the supplier who causes the movement generates it. The recipient can generate it where the recipient causes the movement, for example when buying from an unregistered person. The transporter must generate it if neither has done so and the goods are handed over for transport. Whoever generates it, the vehicle details must be updated before the goods move.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Not checked against the official text in this session."
+  },
+  {
+   "q": "What is reverse charge under GST and who pays?",
+   "a": "<p>Under reverse charge the recipient, not the supplier, pays the GST to the Government. It applies to services and goods notified for this purpose, for example certain legal services, goods transport agency services and services imported from abroad, and in some cases to purchases from unregistered persons. The recipient pays the tax in cash and can then claim it as input tax credit if the normal conditions are met. The list of notified supplies changes, so check it each year.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. The notified list was not reproduced. Not checked against the official text in this session."
+  },
+  {
+   "q": "How does GST apply to exports, and what is an LUT?",
+   "a": "<p>Exports of goods and services are zero-rated. An exporter can export without paying IGST under a Letter of Undertaking (LUT) and claim a refund of the unused input tax credit, or pay IGST on the export and claim a refund of that tax. The LUT is filed online on the GST portal for each financial year, before the first export of the year. For services, the payment must generally be received in convertible foreign exchange, or in rupees where RBI permits, for the supply to count as an export.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Not checked against the official text in this session."
+  },
+  {
+   "q": "Does an e-commerce seller need GST registration in every State?",
+   "a": "<p>GST registration is State-wise. A seller needs a registration in each State from which it supplies, which includes any State where its goods are stored in a marketplace warehouse. Sellers of goods through e-commerce operators have generally needed registration even below the normal threshold, though relaxations have been notified for some small suppliers. Check the current conditions before listing products on a marketplace in a new State.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. The relaxations were not detailed. Not checked against the official text in this session."
   }
  ]
 }

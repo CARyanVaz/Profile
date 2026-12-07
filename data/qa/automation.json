@@ -1,6 +1,6 @@
 {
  "slug": "automation-questions-and-answers",
- "date": "2026-12-02",
+ "date": "2026-12-07",
  "title": "Accounting Automation Questions and Answers: Python, VBA, Excel, Tally, TDS and Payroll",
  "desc": "Q&A bank on automating accounting work: Python, VBA and Excel, Power Query, Tally, bank and GST reconciliation, TDS working and payroll.",
  "crumb": "Automation questions and answers",
@@ -389,6 +389,21 @@
   {
    "q": "Which payroll and TDS tasks can be automated within an outsourced arrangement?",
    "a": "<p>Salary computation, payslip generation, bank files, challan and ledger matching, TDS working and return data preparation can be largely automated. Approvals, exception handling and final review stay with people.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "Can Tally Prime work directly with the GST portal?",
+   "a": "<p>Recent Tally Prime releases offer connected GST features, such as uploading GSTR-1, downloading GSTR-2A or 2B for reconciliation, and generating e-invoices and e-way bills, using the taxpayer's GST login. Older releases can still export returns in the portal's JSON or Excel format for upload. Check which features your release supports, and keep the GST login with the person responsible for filing.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Features vary by Tally release. Not checked against the official text in this session."
+  },
+  {
+   "q": "What are some Google Apps Script examples for finance work?",
+   "a": "<p>Common ones: sending due-date or payment reminders from a Google Sheet by Gmail; collecting bank or sales files from a Drive folder into one sheet; producing invoices or statements as PDFs from a Google Docs template; logging Google Form responses into a register with a running number; and flagging unmatched entries between two sheets. Keep client data inside your own Google account, and give scripts only the access they need.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "How do I set up a compliance calendar with automatic reminder emails?",
+   "a": "<p>Keep one sheet with each due date, the law it falls under, the person responsible and its status. Add a small script, for example Google Apps Script with a daily trigger, that emails each person a list of items due in the next few days and not yet marked done. Review the dates each month, because due dates are often extended. Our compliance calendar can be used as a starting list.</p>",
    "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
   }
  ]

@@ -1,6 +1,6 @@
 {
  "slug": "income-tax-questions-and-answers",
- "date": "2026-12-02",
+ "date": "2026-12-07",
  "title": "Income Tax Questions and Answers: Deductions, Start-ups, Depreciation and Tax Audit",
  "desc": "Q&A bank on income tax in India under the Income-tax Act, 2025: start-up deduction (old 80-IAC), section 123 (old 80C), NPS, the new regime, depreciation, tax audit, firms, HUFs and companies.",
  "crumb": "Income tax questions and answers",
@@ -316,6 +316,56 @@
    "q": "Can I pay my family members a salary and claim it as a business expense?",
    "a": "<p>Only where they actually work for the business, the pay is reasonable for the work and comparable to what you would pay an outsider, and it is paid through the bank and recorded. A salary to a family member who does no work, or pay far above market, is likely to be disallowed. Deduct TDS where it applies, and keep attendance or work records, an appointment letter and bank proof.</p>",
    "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "Which ITR form should an individual file: ITR-1, ITR-2, ITR-3 or ITR-4?",
+   "a": "<p>In outline: ITR-1 is for resident individuals with salary, one house property and other income within a limit; ITR-2 is for individuals without business income who have capital gains, more than one house, foreign assets or income, or are non-resident or directors; ITR-3 is for individuals with business or professional income; ITR-4 is for residents who use the presumptive scheme within its limit. The forms and their conditions are notified every year and do change, so check the current year's form instructions before filing.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Conditions are summarised; limits were not stated. Not checked against the official text in this session."
+  },
+  {
+   "q": "How does presumptive taxation for professionals work (old section 44ADA)?",
+   "a": "<p>Specified professionals, such as doctors, lawyers, engineers, architects and chartered accountants, whose gross receipts are within the notified limit can declare income at a fixed percentage of receipts instead of keeping full books. A higher income can be declared. A lower income needs books of account and, in many cases, a tax audit. Advance tax is still payable.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Section and form names are from the earlier law as generally known and were not checked against the official text in this session; numbering under the Income-tax Act, 2025 and the 2026 Rules is not confirmed."
+  },
+  {
+   "q": "How is HRA exemption claimed?",
+   "a": "<p>A salaried employee who receives house rent allowance and pays rent can claim part of it as exempt. The exempt part is the lowest of the HRA received, the rent paid less a share of salary, and a share of salary that is higher in the larger metro cities. It is claimed through the employer with rent receipts, and the landlord's PAN where the rent crosses a set level. It is available only under the old regime, and not for rent paid for a house you own and live in.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Percentages, cities and limits were deliberately not stated. Not checked against the official text in this session."
+  },
+  {
+   "q": "What is the deduction for health insurance (old section 80D)?",
+   "a": "<p>Under the old regime, premiums paid for health insurance of yourself, your spouse, children and parents, and some preventive health check-up costs, can be deducted within limits. Separate limits apply for parents and are higher where the insured person is a senior citizen. Premiums must be paid other than in cash, except check-ups. This deduction is not available under the new regime.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Section and form names are from the earlier law as generally known and were not checked against the official text in this session; numbering under the Income-tax Act, 2025 and the 2026 Rules is not confirmed."
+  },
+  {
+   "q": "Can I file my ITR after the due date, and what does it cost?",
+   "a": "<p>Yes. A belated return can be filed after the due date up to a later cut-off, with a late fee and interest on any tax unpaid. Filing late can also mean losing the right to carry forward certain losses. After that cut-off, an updated return may still be possible, with extra tax. If a refund is due and both windows have passed, a condonation request is the remaining route.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Late fees and cut-off dates were not stated. See our article on condonation of delay for ITR refunds."
+  },
+  {
+   "q": "What is an updated return (ITR-U)?",
+   "a": "<p>An updated return lets you report income you missed or correct an error after the normal filing windows, for a set number of years after the relevant year. You pay the tax, interest and an additional tax that rises the later you file. It cannot be used to reduce tax, increase a refund or report a loss, and it is not allowed in some cases, such as where a search or assessment is pending.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. The number of years and the additional tax percentages were deliberately not stated. Not checked against the official text in this session."
+  },
+  {
+   "q": "How are shares and mutual funds taxed: short-term or long-term?",
+   "a": "<p>It depends on how long you held them and what they are. Listed equity shares and equity mutual funds on which securities transaction tax is paid have their own holding period, rates and a yearly exemption for long-term gains. Other assets have a longer holding period. Certain debt mutual funds bought after a cut-off date are taxed as short-term gains whatever the holding period. Rates have changed recently, so check the rate for the date of sale.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Holding periods, rates and the exemption amount were deliberately not stated. Not checked against the official text in this session."
+  },
+  {
+   "q": "Is indexation still available on sale of property?",
+   "a": "<p>For most long-term assets, indexation was removed for transfers made after July 2024 by the Finance (No. 2) Act, 2024, and a lower rate applies without it. For land or buildings bought before that change, resident individuals and HUFs were given an option to compare the tax with and without indexation and pay the lower. Non-residents did not get that option. The position under the Income-tax Act, 2025 was not checked.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. The 2024 change is described from general knowledge and was not checked against the official text in this session."
+  },
+  {
+   "q": "How can capital gains tax be saved by reinvesting (old section 54 and related)?",
+   "a": "<p>Long-term gain on a residential house can be exempt if it is reinvested in another residential house within set periods. Gain on other long-term assets can be exempt if the net sale price is invested in a house, and gain on land or buildings can be invested in specified bonds within a short period. If the money is not invested before the return due date, it can be parked in the Capital Gains Account Scheme. Each exemption has conditions and caps, and a lock-in on the new asset.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Section and form names are from the earlier law as generally known and were not checked against the official text in this session; numbering under the Income-tax Act, 2025 and the 2026 Rules is not confirmed."
+  },
+  {
+   "q": "Can capital losses be set off and carried forward?",
+   "a": "<p>A short-term capital loss can be set off against short-term or long-term gains. A long-term capital loss can be set off only against long-term gains. Capital losses cannot be set off against salary, business or other income. Unused losses can be carried forward for a set number of years, but only if the return for the year of loss is filed by its due date.</p>",
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. The number of years was not stated. Not checked against the official text in this session."
   }
  ]
 }
