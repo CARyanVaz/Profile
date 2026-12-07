@@ -353,8 +353,8 @@
   },
   {
    "q": "How are fees for outsourced payroll usually decided?",
-   "a": "<p>Commonly a fixed monthly fee based on headcount and the services in scope, with extra charges for one-off work such as year-end returns. The fee is agreed in the engagement letter, and varies by firm and city.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+   "a": "<p>Fees depend on your work, so we quote after understanding it. Please <a href=\"../../contact/\">contact us</a> for a quote.</p>",
+   "basis": "Vaz & Associates practice. Not a statutory position."
   },
   {
    "q": "Can a CA also file the company's TDS returns?",
@@ -405,6 +405,11 @@
    "q": "How do I set up a compliance calendar with automatic reminder emails?",
    "a": "<p>Keep one sheet with each due date, the law it falls under, the person responsible and its status. Add a small script, for example Google Apps Script with a daily trigger, that emails each person a list of items due in the next few days and not yet marked done. Review the dates each month, because due dates are often extended. Our compliance calendar can be used as a starting list.</p>",
    "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold."
+  },
+  {
+   "q": "What does it cost to automate accounting work?",
+   "a": "<p>Fees depend on your work, so we quote after understanding it. Please <a href=\"../../contact/\">contact us</a> for a quote.</p>",
+   "basis": "Vaz & Associates practice. Not a statutory position."
   }
  ]
 }
