@@ -186,7 +186,8 @@
    "ref": "GSTN Advisory No. 693 dated 1 December 2026 (gst.gov.in, News and Updates)",
    "effective": "1 December 2026",
    "summary": "Applications for cancellation of registration that meet the conditions in rule 20 of the CGST Rules (pending returns and CMP-08 filed, all dues paid, filed within 30 days of the event) are processed electronically, whatever the output tax liability. Otherwise the application goes to the proper officer.",
-   "link": "services/gst-updates/#reg-16-automatic-cancellation"
+   "link": "services/gst-updates/#reg-16-automatic-cancellation",
+   "source": "https://www.gst.gov.in/newsandupdates/read/693"
   },
   {
    "date": "2026-12-01",
@@ -195,7 +196,8 @@
    "ref": "GSTN Advisory No. 694 dated 1 December 2026 (gst.gov.in, News and Updates)",
    "effective": "1 December 2026",
    "summary": "For taxpayers registered under rule 14A, an amendment of the principal place of business is deemed approved once the selected promoters or partners and the primary authorised signatory complete OTP verification within 3 days of filing. If OTP verification is not completed, no ARN is generated.",
-   "link": "services/gst-updates/"
+   "link": "services/gst-updates/",
+   "source": "https://www.gst.gov.in/newsandupdates/read/694"
   },
   {
    "date": "2026-12-04",
@@ -204,7 +206,8 @@
    "ref": "Notification No. 161/2026, G.S.R. 1032(E) dated 4 December 2026, Income-tax (Eleventh Amendment) Rules, 2026 (incometaxindia.gov.in, Notifications)",
    "effective": "4 December 2026",
    "summary": "Rule 75 of the Income-tax Rules, 2026 is substituted. A non-resident claiming relief under a tax treaty must give prescribed documents and information along with the Tax Residency Certificate; for gains on investments made before 1 April 2017 these go in new Form 41A.",
-   "link": "services/nri-taxation/"
+   "link": "services/nri-taxation/",
+   "source": "https://www.incometaxindia.gov.in/"
   },
   {
    "date": "2026-12-04",
@@ -213,7 +216,8 @@
    "ref": "Notification No. 162/2026, S.O. 6584(E) dated 4 December 2026, Income-tax (Removal of Difficulties) Second Order, 2026 (incometaxindia.gov.in, Notifications)",
    "effective": "4 December 2026",
    "summary": "For assessment year 2026-27 and earlier years, tax residence of a non-resident claiming treaty benefit under section 90 of the Income-tax Act, 1961 is verified as per rule 75 of the 2026 Rules. Where documents are not on record, the Assessing Officer must allow reasonable time to furnish them.",
-   "link": "services/nri-taxation/"
+   "link": "services/nri-taxation/",
+   "source": "https://www.incometaxindia.gov.in/"
   }
  ]
 }
