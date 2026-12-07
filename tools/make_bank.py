@@ -36,6 +36,10 @@ def recount(idx):
         idx=re.sub(rf'(<a href="#{cid}">[^<]*<span class="count">)\d+',lambda x:x.group(1)+str(c),idx)
     return idx,total
 idx,total=recount(idx)
+import datetime as _dt
+_t=_dt.date.today(); upd=f'<p class="reveal blog-updated" data-delay="1"><strong>Updated till {_t.day} {_t.strftime("%B %Y")}.</strong></p>'
+if 'class="reveal blog-updated"' in idx: idx=re.sub(r'<p class="reveal blog-updated".*?</p>',lambda m:upd,idx)
+else: idx=re.sub(r'(<p class="lead reveal" data-delay="1">Practical guides.*?</p>)',lambda m:m.group(1)+'\n    '+upd,idx,count=1,flags=re.S)
 idx=re.sub(r'Search \d+ (guides|questions)',f'Search {total} questions',idx)
 open('blog/index.html','w',encoding='utf-8',newline='\n').write(idx)
 open('sitemap.xml','w',encoding='utf-8',newline='\n').write(sm)

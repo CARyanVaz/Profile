@@ -2,7 +2,7 @@
 
 Usage (from the repository root):  python tools/update_news.py
 Rewrites the part of news/index.html between the NEWS markers, the
-"Status as on" line, and dateModified in the page markup.
+"Updated till" line, and dateModified in the page markup.
 Standard library only.
 """
 import json, os, re, sys, datetime as dt
@@ -67,7 +67,7 @@ def main():
                       lambda m: m.group(1) + "\n" + block + "\n" + m.group(2), page, flags=re.S)
     if n != 1:
         sys.exit("NEWS markers not found in news/index.html")
-    page = re.sub(r"Status as on [0-9]{1,2} [A-Z][a-z]+ [0-9]{4}\.", "Status as on %s." % human(lu), page)
+    page = re.sub(r"(Status as on|Updated till) [0-9]{1,2} [A-Z][a-z]+ [0-9]{4}\.", "Updated till %s." % human(lu), page)
     page = re.sub(r'"dateModified":"[0-9-]+"', '"dateModified":"%s"' % lu.isoformat(), page)
     open(PAGE, "w", encoding="utf-8", newline="\n").write(page)
     print("news/index.html rebuilt: %d items, status as on %s" % (len(data["items"]), human(lu)))
