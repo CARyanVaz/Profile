@@ -134,13 +134,13 @@
   },
   {
    "q": "How is capital gains tax worked out when an NRI sells property in India?",
-   "a": "<p>The gain is the sale price less the cost of acquisition and improvement and the expenses of sale. Whether it is short-term or long-term depends on the holding period. The buyer must deduct TDS, often on the full sale price rather than on the gain, unless the NRI obtains a lower deduction certificate. The NRI can claim reinvestment exemptions where eligible and files a return to claim any excess TDS. See our guide on TDS on NRI property sales.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Not checked against the official text in this session."
+   "a": "<p>Under section 72 of the Income-tax Act, 2025, the gain is the sale price less the cost of acquisition and improvement and the expenses of sale. Whether it is short-term or long-term depends on the holding period in section 2(101). Long-term gain is taxed under section 197 without indexation; the option of indexation for property bought before 23 July 2024 is for residents only. The buyer must deduct TDS, often on the full sale price rather than on the gain, unless the NRI obtains a lower deduction certificate under section 395. The NRI can claim reinvestment exemptions under section 82 or 85 where eligible and files a return to claim any excess TDS. See our guide on TDS on NRI property sales.</p>",
+   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026 (consolidated text on file), sections 2(101), 72, 82, 85, 197 and 395. Rates were not stated here."
   },
   {
    "q": "What are Forms 15CA and 15CB, and when are they needed?",
-   "a": "<p>Form 15CA is an online declaration by the person sending money to a non-resident, or when an NRI sends money abroad from an NRO account. For many remittances that are taxable in India, a chartered accountant's certificate on Form 15CB, confirming the tax position, is needed first. Some remittances need no forms, and some need only part of 15CA. Banks ask for these before releasing the remittance.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Section and form names are from the earlier law as generally known and were not checked against the official text in this session; numbering under the Income-tax Act, 2025 and the 2026 Rules is not confirmed."
+   "a": "<p>Under section 397(3)(d) of the Income-tax Act, 2025, a person paying any sum to a non-resident (other than a company) must furnish information about the payment in the prescribed form and manner, whether or not the sum is taxable. In practice this is the online declaration known as Form 15CA, supported for many taxable remittances by a chartered accountant's certificate known as Form 15CB. Some remittances need no forms. Banks ask for these before releasing the remittance.</p>",
+   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026 (consolidated text on file), section 397(3)(d). Form names and numbers under the Income-tax Rules, 2026 were not confirmed in this session. Form names follow past practice."
   },
   {
    "q": "How much can an NRI repatriate from an NRO account?",
@@ -149,13 +149,13 @@
   },
   {
    "q": "How does an NRI claim tax treaty (DTAA) benefits?",
-   "a": "<p>To get a lower treaty rate on Indian income, the NRI gives the payer a tax residency certificate from the country of residence, Form 10F and sometimes a declaration that there is no permanent establishment in India. Where Indian tax is still paid, the NRI may claim credit for it in the country of residence under that country's rules. A resident who pays tax abroad claims foreign tax credit in India by filing the prescribed form before the return.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Section and form names are from the earlier law as generally known and were not checked against the official text in this session; numbering under the Income-tax Act, 2025 and the 2026 Rules is not confirmed."
+   "a": "<p>Under section 159(8) of the Income-tax Act, 2025, a non-resident can claim treaty relief only with a tax residency certificate from the government of the country of residence and the other documents and information prescribed, in practice Form 10F and sometimes a declaration of no permanent establishment in India. Where Indian tax is still paid, the NRI may claim credit for it in the country of residence under that country's rules. A resident who pays tax abroad claims foreign tax credit in India under section 159 by filing the prescribed form.</p>",
+   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026 (consolidated text on file), section 159, in particular sub-section (8). Form names and numbers under the Income-tax Rules, 2026 were not confirmed in this session. Form names follow past practice."
   },
   {
    "q": "How can an NRI get a lower TDS certificate on a property sale?",
-   "a": "<p>The NRI applies online to the Assessing Officer on TRACES with a computation of the expected capital gain and supporting documents, before the sale. If approved, the certificate states the lower rate and the buyer deducts at that rate. Apply early, because the buyer must otherwise deduct at the full rate on the sale.</p>",
-   "basis": "Income-tax Act, 1961, section 197 and Form 13, as in our TDS questions. Section and form numbers under the Income-tax Act, 2025 are not confirmed."
+   "a": "<p>Under section 395(1) of the Income-tax Act, 2025, the NRI applies to the Assessing Officer, online through TRACES, with a computation of the expected capital gain and supporting documents, before the sale. If the officer is satisfied, a certificate is issued and the buyer deducts at the rate in it during its validity. Apply early, because otherwise the buyer must deduct at the full rate on the sale.</p>",
+   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026 (consolidated text on file), section 395(1). This replaces section 197 of the 1961 Act. Form names and numbers under the Income-tax Rules, 2026 were not confirmed in this session. The form was known earlier as Form 13."
   }
  ]
 }
