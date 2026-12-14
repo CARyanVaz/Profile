@@ -295,6 +295,11 @@
    "q": "Is TDS on payment of rent to a non-resident landlord under section 393(1) or 393(2)?",
    "a": "<p>Section 393(1) serial 2 covers rent paid to residents. For a non-resident payee, section 393(2) applies. Of its serial numbers, serial number 17 is the residual entry for any sum chargeable under the Act, at rates in force, so rent paid to a non-resident would fall there, as the Table has no separate rent entry for non-residents.</p>",
    "basis": "Income-tax Act, 2025, section 393(2) and Table, section 393(2) serial number 17; section 393(1) serial number 2, Gazette text of 21 Aug 2025 as passed; Finance Act 2026 (30 Mar 2026) section 84 checked: it did not amend sub-section (2)."
+  },
+  {
+   "q": "How is TDS applied on advertisement charges and advertising services?",
+   "a": "<p>It depends on what is being paid for. The 2025 Act mentions advertising in two places.</p><p>An advertising contract is \"work\". A designated person (for example a company or a firm) paying a resident under such a contract deducts 1% if the contractor is an individual or HUF, and 2% otherwise, where a single sum exceeds Rs 30,000 or the total for the year exceeds Rs 1,00,000.</p><p>Advertising carried on as a profession is also listed under \"professional services\". Fees for professional services paid by a specified person are at 10%, above Rs 50,000. A sum taxed this way is not treated as \"work\".</p><p>So placing or running an advertisement under a contract usually points to the contractor rate, while a fee for professional advertising advice may point to 10%. The contract and invoice decide it. Payments to non-residents, including foreign advertising platforms, follow different provisions and are not covered here.</p>",
+   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026 (consolidated text on file), sections 402(28), 402(47) and 393(1) Table, serial number 6(i) and 6(iii). The line between the two in a given contract is a matter of judgement."
   }
  ]
 }

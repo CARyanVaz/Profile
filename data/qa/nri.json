@@ -8,7 +8,7 @@
  "service_name": "NRI taxation",
  "h1": "NRI taxation questions and answers: residential status, income and special provisions",
  "lead": "Questions NRIs ask us about residence and tax in India. Each answer names the section of the Income-tax Act, 2025 it rests on.",
- "status": "First batch, 2 December 2026. Answers follow the Income-tax Act, 2025 Gazette text, sections 5, 6, 9 and 212 to 218. Rules, treaties, FEMA and RBI directions not covered.",
+ "status": "First batch, 2 December 2026, with later additions. Tax answers follow the Income-tax Act, 2025 Gazette text. Rules and treaties are not covered. FEMA and RBI points are noted in the answer where used.",
  "cat": "cat-nri",
  "related": [
   [
@@ -156,6 +156,16 @@
    "q": "How can an NRI get a lower TDS certificate on a property sale?",
    "a": "<p>Under section 395(1) of the Income-tax Act, 2025, the NRI applies to the Assessing Officer, online through TRACES, with a computation of the expected capital gain and supporting documents, before the sale. If the officer is satisfied, a certificate is issued and the buyer deducts at the rate in it during its validity. Apply early, because otherwise the buyer must deduct at the full rate on the sale.</p>",
    "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026 (consolidated text on file), section 395(1). This replaces section 197 of the 1961 Act. Form names and numbers under the Income-tax Rules, 2026 were not confirmed in this session. The form was known earlier as Form 13."
+  },
+  {
+   "q": "After I become an NRI, can my business in India still run?",
+   "a": "<p>Generally yes, but the form of the business matters and FEMA conditions apply.</p><p>An NRI or OCI may contribute capital to a firm or proprietary concern in India on a non-repatriation basis, meaning the capital cannot be taken out of India as repatriable funds. This is not open where the concern is engaged in certain activities, which include agricultural or plantation activity and print media; check the full current list for your line of business. A company or LLP follows other rules.</p><p>Income from the business in India remains taxable in India. Tell your bank, so that your accounts can be changed to NRO, and update other registrations where needed.</p>",
+   "basis": "Foreign Exchange Management (Non-debt Instruments) Rules, 2019, rule 12 and Schedule IV; Income-tax Act, 2025, section 9. The FEMA text was seen only in search extracts, and the full list of excluded activities was not checked. Please confirm the current rules before acting."
+  },
+  {
+   "q": "Can an NRI continue to use a resident savings account?",
+   "a": "<p>No. When a person becomes resident outside India under FEMA, the existing resident account should be designated as an NRO (Non-Resident Ordinary) account. Tell your bank and complete its change of status process.</p><p>The FEMA test of residence is not the same as the income-tax test, so your status under one may differ from the other in a given year. Money earned abroad can be held in an NRE account, subject to the RBI conditions.</p>",
+   "basis": "RBI FAQ, Accounts in India by Non-residents, as on 16 January 2025 (rbi.org.in), seen through a search extract; the page itself was not opened."
   }
  ]
 }
