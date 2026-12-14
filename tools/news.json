@@ -1,13 +1,21 @@
 {
  "_readme": "News items for news/index.html. Add an item, then run: python tools/update_news.py. Fields: date (YYYY-MM-DD, date of the notification, circular or advisory), act (key in acts), title (plain, factual, no superlatives), ref (notification, circular or advisory number), effective (date or short text), summary (one or two plain sentences), link (site page with the detail, relative to the site root, optional). Use only the official notification as the source. Items older than 12 months may be removed.",
- "last_updated": "2026-12-07",
- "last_checked": "2026-12-07",
+ "last_updated": "2026-12-14",
+ "last_checked": "2026-12-14",
  "acts": {
   "gst": "GST",
   "income-tax": "Income tax and TDS",
   "other": "Companies Act, LLP, labour and other laws"
  },
  "items": [
+  {
+   "date": "2026-12-10",
+   "act": "other",
+   "title": "EPFO portal for employers to respond to non-compliance alerts",
+   "ref": "Ministry of Labour and Employment press release dated 10 December 2026, PIB Release ID 2347883 (pib.gov.in)",
+   "effective": "10 December 2026",
+   "summary": "Employers can reply online, through the EPFO Establishment Portal, to alerts about ECRs not filed or PF contributions not remitted. Interest and damages for late remittance continue to apply."
+  },
   {
    "date": "2026-11-26",
    "act": "gst",
