@@ -1,6 +1,6 @@
 {
  "slug": "nri-taxation-questions-and-answers",
- "date": "2026-12-07",
+ "date": "2026-12-18",
  "title": "NRI Taxation Questions and Answers: Residential Status, Income and Special Provisions",
  "desc": "Q&A bank for NRIs: residential status, the 182 and 60-day tests, Rs 15 lakh rule, income taxed in India, and the special NRI provisions, each with the section relied on.",
  "crumb": "NRI taxation questions and answers",
@@ -166,6 +166,46 @@
    "q": "Can an NRI continue to use a resident savings account?",
    "a": "<p>No. When a person becomes resident outside India under FEMA, the existing resident account should be designated as an NRO (Non-Resident Ordinary) account. Tell your bank and complete its change of status process.</p><p>The FEMA test of residence is not the same as the income-tax test, so your status under one may differ from the other in a given year. Money earned abroad can be held in an NRE account, subject to the RBI conditions.</p>",
    "basis": "RBI FAQ, Accounts in India by Non-residents, as on 16 January 2025 (rbi.org.in), seen through a search extract; the page itself was not opened."
+  },
+  {
+   "q": "Can I sell my property in India while living abroad, and what are the steps?",
+   "a": "<p>Yes. A sale can be completed from abroad, either by visiting to sign or through a power of attorney to a trusted person in India. An NRI or OCI selling residential or commercial property to a resident generally does not need prior RBI approval. Agricultural land, plantation property and farmhouses have separate restrictions.</p><ol><li>Check the title, society records and original documents.</li><li>Prepare a specific power of attorney, attested or apostilled abroad and stamped in India as the state requires.</li><li>Work out the expected capital gain.</li><li>Agree the terms and tell the buyer that you are a non-resident.</li><li>Apply for a lower TDS certificate in Form 128, if it helps.</li><li>Sign the agreement for sale.</li><li>Register the sale deed.</li><li>Receive payment into your NRO account, with TDS deducted, and collect the TDS certificate.</li><li>Remit the money abroad with Forms 145 and 146 (formerly 15CA and 15CB), as required.</li><li>File your Indian return and claim credit or a refund.</li></ol>",
+   "basis": "FEMA: Non-debt Instruments Rules, 2019 and RBI directions on immovable property. The steps are our working sequence, not a statutory list."
+  },
+  {
+   "q": "What is the cost of an inherited or gifted property when an NRI sells it?",
+   "a": "<p>It is not nil. Where the property came to you by gift, will, succession or inheritance, your cost is the cost at which the previous owner acquired it, plus improvements made by them or by you. The previous owner means the last one who acquired it other than in one of these ways. If the previous owner acquired it before 1 April 2001, you may take its fair market value on 1 April 2001 instead; for land or building this cannot exceed the stamp duty value on that date, where one is available. The previous owner's holding period is added to yours. Inheriting the property is not itself taxed; tax arises when you sell.</p>",
+   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026 (consolidated text on file), sections 2(101), 73, 90 and 92."
+  },
+  {
+   "q": "Is the holding period counted from the allotment letter or from possession?",
+   "a": "<p>It depends on your documents. For an under-construction flat, the allotment letter, the registered agreement and possession can fall years apart. The date from which you held the asset turns on the rights each document gave you, and the point has been disputed. Do not assume the possession date. Have the allotment letter, agreement and payment record reviewed before working out whether the gain is long-term (held more than 24 months).</p>",
+   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026 (consolidated text on file), section 2(101) for the 24-month test. The allotment question depends on facts and case law, which is not set out here."
+  },
+  {
+   "q": "I have a lower TDS certificate. What if the buyer backs out?",
+   "a": "<p>A certificate is issued for a particular transaction and buyer. If the deal falls through or the buyer changes, do not use it for the new buyer. Apply again with the new details, and allow time for this before the next payment is due.</p>",
+   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026 (consolidated text on file), section 395(1); Form 128 practice."
+  },
+  {
+   "q": "Can an NRI choose 20% with indexation instead of 12.5% without indexation?",
+   "a": "<p>No. For land or building acquired before 23 July 2024, the Act protects a resident individual or HUF: if tax at 12.5% without indexation is more than tax at 20% with indexation, the excess is ignored. This does not extend to a non-resident, who pays 12.5% without indexation on a long-term gain, plus surcharge and cess. Your status is that of the tax year of the sale.</p>",
+   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026 (consolidated text on file), section 197(1) and (3)."
+  },
+  {
+   "q": "Is the USD 1 million limit separate for NRO savings, sale proceeds and inheritance?",
+   "a": "<p>No. It is one limit for each financial year. NRO balances, sale proceeds of property, inherited assets and transfers from NRO to NRE all count towards it. Separately, repatriating the sale proceeds of residential property bought with foreign exchange is restricted to two such properties. NRE and FCNR(B) balances are repatriable and are outside this NRO limit. A larger amount from NRO funds needs RBI approval.</p>",
+   "basis": "Same basis as the repatriation answers on our NRI taxation page: RBI Master Direction 13 (updated 29 Jun 2026) and RBI FAQs (16 Jan 2025). The two-property restriction is under the RBI rules for immovable property; check the conditions before the sale."
+  },
+  {
+   "q": "I inherited a flat in India. Can I sell it and take the money abroad?",
+   "a": "<p>Generally yes. First get the property into your name or establish your right to it (will, succession documents, society transfer, mutation). Then sell it; the buyer deducts TDS as for any non-resident seller. The proceeds go to your NRO account and can be remitted within the USD 1 million yearly limit after tax, with a declaration, proof of inheritance and Forms 145 and 146 as required.</p>",
+   "basis": "Same basis as the repatriation answers on our NRI taxation page: RBI Master Direction 13 (updated 29 Jun 2026) and RBI FAQs (16 Jan 2025). Income-tax Act, 2025 as amended by the Finance Act, 2026 (consolidated text on file), sections 73 and 395."
+  },
+  {
+   "q": "Should I reinvest to save capital gains tax, or pay the tax and repatriate?",
+   "a": "<p>Compare both before the sale. For a residential house, section 82 (formerly section 54) exempts the long-term gain to the extent reinvested in a residential house in India, bought within one year before or two years after the sale, or constructed within three years. Money not yet used by the time you file must be deposited under the Capital Gains Account Scheme, by the return due date. Section 85 (formerly section 54EC) exempts gain on land or building invested within six months in specified bonds, up to Rs 50 lakh; the exemption is lost if the bonds are sold, converted into money or borrowed against within five years. Weigh the tax saved against money locked in India, the return it earns and when you need it abroad. Sometimes paying the tax and remitting is the better choice.</p>",
+   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026 (consolidated text on file), sections 82 and 85."
   }
  ]
 }
