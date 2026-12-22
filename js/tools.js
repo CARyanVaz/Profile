@@ -168,7 +168,7 @@
       '<ul class="t-points"><li>Without a lower deduction certificate, TDS is on the full sale price, not only on the gain. The seller can apply on TRACES for a lower deduction certificate before the sale so that TDS is limited to the tax on the gain.</li>' +
       "<li>From 1 October 2026, a buyer who is a resident individual or HUF can deduct and deposit this TDS using a PAN-based challan-cum-statement, without a TAN. Companies and firms still need a TAN.</li>" +
       "<li>The buyer must issue a TDS certificate to the seller. If the seller has no PAN, a higher rate applies.</li></ul>";
-    var wa = "Hello Ryan, I used the NRI property TDS calculator on your website. Sale price " + inr(price) + ", " + (term === "lt" ? "long-term" : "short-term") + ". TDS estimate " + inr(tds) + ". I would like help with the TDS and filings.";
+    var wa = "Hello Ryan, I used the NRI property TDS calculator on your website. Sale price " + inr(price) + ", " + (term === "lt" ? "long-term" : "short-term") + ". TDS estimate " + inr(note ? (certAmt > 0 ? certAmt : price * certRate) : tds) + (note ? " as per the lower deduction certificate" : "") + ". I would like help with the TDS and filings.";
     show("n-out", html, wa, "nri-tds");
   }
 
