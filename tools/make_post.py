@@ -14,7 +14,7 @@ head=re.sub(r'(<meta (?:name="description"|property="og:description"|name="twitt
 head=re.sub(r'(<meta (?:property="og:title"|name="twitter:title") content=")[^"]*',lambda m:m.group(1)+e(sp['title']),head)
 plain=lambda s:html.unescape(re.sub('<[^>]+>','',s))
 ld={"@context":"https://schema.org","@graph":[
- {"@type":"Article","headline":sp['h1'],"description":sp['desc'],"mainEntityOfPage":url,"author":{"@type":"Person","name":"Ryan Vaz, FCA"},"publisher":{"@type":"Organization","name":"Vaz & Associates, Chartered Accountants"},"datePublished":sp['date'],"dateModified":sp['date']},
+ {"@type":"Article","headline":sp['h1'],"description":sp['desc'],"mainEntityOfPage":url,"author":{"@type":"Person","name":"Ryan Vaz, FCA"},"publisher":{"@type":"Organization","name":"Vaz & Associates, Chartered Accountants"},"datePublished":sp['date'],"dateModified":sp.get('modified',sp['date'])},
  {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":plain(a)}} for q,a in sp['faq']]}]}
 head+='<script type="application/ld+json">'+json.dumps(ld,ensure_ascii=False)+'</script>'
 pre=tail.split('<main id="main">',1)[0]

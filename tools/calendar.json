@@ -1,7 +1,7 @@
 {
  "_readme": "Compliance calendar data for vazassociates.in/compliance-calendar/. Edit rows here, then run: python tools/update_calendar.py. act must be one of the keys in 'acts'. Dates are YYYY-MM-DD. Add 'note' to record the source of an extension.",
- "last_updated": "2026-11-21",
-  "last_checked": "2026-11-24",
+ "last_updated": "2026-12-29",
+ "last_checked": "2026-12-29",
  "acts": {
   "it": "Income-tax Act",
   "gst": "GST",
@@ -279,12 +279,6 @@
   },
   {
    "date": "2027-01-15",
-   "act": "it",
-   "text": "Quarterly TCS statement for October to December 2026",
-   "who": "Collectors"
-  },
-  {
-   "date": "2027-01-15",
    "act": "pf",
    "text": "Provident Fund and ESI contributions for December 2026",
    "who": "Employers"
@@ -320,10 +314,11 @@
    "who": "Individual and HUF payers"
   },
   {
-   "date": "2027-01-30",
+   "date": "2027-01-31",
    "act": "it",
-   "text": "Quarterly TCS certificates for October to December 2026",
-   "who": "Collectors"
+   "text": "Quarterly TCS statement for October to December 2026",
+   "who": "Collectors",
+   "note": "Rule 219, Income-tax Rules, 2026: same due date as TDS statements"
   },
   {
    "date": "2027-01-31",
@@ -367,6 +362,13 @@
    "act": "gst",
    "text": "GSTR-6 for January 2027",
    "who": "Input service distributors"
+  },
+  {
+   "date": "2027-02-15",
+   "act": "it",
+   "text": "Quarterly TCS certificates for October to December 2026",
+   "who": "Collectors",
+   "note": "Rule 215, Income-tax Rules, 2026: within 15 days of the statement due date"
   },
   {
    "date": "2027-02-15",

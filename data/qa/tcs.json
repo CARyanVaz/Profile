@@ -8,7 +8,7 @@
  "service_name": "TDS and TCS",
  "h1": "TCS questions and answers: rates, exemptions and certificates",
  "lead": "Questions we are asked about tax collected at source. Each answer names the section of the Income-tax Act, 2025 it rests on and the change made by the Finance Act, 2026.",
- "status": "First batch, 2 December 2026. Answers follow the Income-tax Act, 2025 Gazette text and Finance Act, 2026 section 85. Rules, forms and due dates not covered.",
+ "status": "First batch, 2 December 2026. Answers follow the Income-tax Act, 2025 Gazette text and Finance Act, 2026 section 85. Forms are given under the Income-tax Rules, 2026 where stated.",
  "cat": "cat-tds",
  "related": [
   [
@@ -79,8 +79,8 @@
   },
   {
    "q": "Can the buyer get TCS collected at a lower rate?",
-   "a": "<p>Section 395(3) lets the buyer, licensee or lessee apply to the Assessing Officer for collection at a lower rate. If the officer is satisfied that the total income justifies it, a certificate is issued and the collector collects at the certificate rate until its validity ends. The Assessing Officer may cancel it after a reasonable opportunity under section 395(5). The procedure is by rules, which we have not read.</p>",
-   "basis": "Income-tax Act, 2025, section 395(3) and (5), Gazette text of 21 Aug 2025 as passed, read with Finance Act 2026 (30 Mar 2026) section 85, which amends section 394(1) from 1 April 2026 (section 1(2)(a))."
+   "a": "<p>Section 395(3) lets the buyer, licensee or lessee apply to the Assessing Officer for collection at a lower rate. If the officer is satisfied that the total income justifies it, a certificate is issued and the collector collects at the certificate rate until its validity ends. The Assessing Officer may cancel it after a reasonable opportunity under section 395(5). The application is made online in Form 128 (earlier Form 13) under rule 213.</p>",
+   "basis": "Income-tax Act, 2025, section 395(3) and (5); Income-tax Rules, 2026, rule 213 and Form 128."
   },
   {
    "q": "What happens if the buyer does not give a PAN for TCS?",
@@ -89,13 +89,14 @@
   },
   {
    "q": "Does the collector have to issue a TCS certificate?",
-   "a": "<p>Yes. Section 395(4)(a) requires every person deducting or collecting tax to issue a certificate to the collectee stating the amount collected, the rate and other particulars as prescribed, within the prescribed period. The form and time limit are in the rules, which we have not read.</p>",
-   "basis": "Income-tax Act, 2025, section 395(4)(a), Gazette text of 21 Aug 2025 as passed, read with Finance Act 2026 (30 Mar 2026) section 85, which amends section 394(1) from 1 April 2026 (section 1(2)(a))."
+   "a": "<p>Yes. Section 395(4)(a) requires every person deducting or collecting tax to issue a certificate to the collectee stating the amount collected, the rate and other particulars as prescribed, within the prescribed period. The certificate is Form 133 (earlier Form 27D), downloaded from TRACES. It is due within 15 days of the due date of the quarterly TCS statement in Form 143.</p>",
+   "basis": "Income-tax Act, 2025, section 395(4)(a); Income-tax Rules, 2026, rule 215; Income Tax Department guidance note on Forms 130 to 133."
   },
   {
    "q": "Does the collector need a TAN?",
    "a": "<p>Section 397(1)(a) requires every person deducting or collecting tax to apply for a tax deduction and collection account number within the prescribed time, if not already allotted, and clause (b) requires it to be quoted in challans, statements and certificates. Clause (c) exempts only listed persons, none of which is a TCS collector. Finance Act 2026 section 87 also amends section 397; that amendment is not covered here.</p>",
    "basis": "Income-tax Act, 2025, section 397(1), Gazette text of 21 Aug 2025 as passed, read with Finance Act 2026 (30 Mar 2026) section 85, which amends section 394(1) from 1 April 2026 (section 1(2)(a))."
   }
- ]
+ ],
+ "modified": "2026-12-29"
 }

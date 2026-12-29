@@ -10,7 +10,7 @@ sm=open('sitemap.xml',encoding='utf-8').read()
 for n in names:
     d=json.load(open(f'data/qa/{n}.json',encoding='utf-8'))
     faq=[[it['q'],it['a']+f'<p><em>Basis: {it["basis"]}</em></p>'] for it in d['items']]
-    spec=dict(slug=d['slug'],date=d['date'],title=d['title'],desc=d['desc'],crumb=d['crumb'],service_url=d['service_url'],service_name=d['service_name'],h1=d['h1'],lead=d['lead'],status=d['status'],sections=d.get('sections',[]),faq=faq,related=d['related'],cta_title=d['cta_title'],cta_text=d['cta_text'])
+    spec=dict(slug=d['slug'],date=d['date'],modified=d.get('modified',d['date']),title=d['title'],desc=d['desc'],crumb=d['crumb'],service_url=d['service_url'],service_name=d['service_name'],h1=d['h1'],lead=d['lead'],status=d['status'],sections=d.get('sections',[]),faq=faq,related=d['related'],cta_title=d['cta_title'],cta_text=d['cta_text'])
     tf=os.path.join(tempfile.gettempdir(),'bank_spec.json'); json.dump(spec,open(tf,'w',encoding='utf-8'),ensure_ascii=False)
     subprocess.run([sys.executable,'-X','utf8','tools/make_post.py',tf],check=True)
     pre=d['slug'][:3]

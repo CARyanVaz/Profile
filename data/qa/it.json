@@ -8,7 +8,7 @@
  "service_name": "income tax",
  "h1": "Income tax questions and answers: deductions, start-ups, depreciation and tax audit",
  "lead": "Questions individuals, HUFs, firms, companies and start-ups ask us about income tax. Each answer names the section of the Income-tax Act, 2025 it rests on.",
- "status": "First batch, 2 December 2026. Answers follow the Income-tax Act, 2025 Gazette text. Rules, forms, surcharge, cess and the Finance Act rate tables are not covered.",
+ "status": "First batch, 2 December 2026. Answers follow the Income-tax Act, 2025 Gazette text. Rules and forms are covered only where stated. Surcharge, cess and the Finance Act rate tables are not covered.",
  "cat": "cat-it",
  "related": [
   [
@@ -294,8 +294,8 @@
   },
   {
    "q": "Which income tax return form should a small business use?",
-   "a": "<p>Under the Income-tax Act, 2025, returns for each tax year are filed under section 263, in the form the Rules prescribe. In outline, a proprietor with business or professional income uses the form for business income, or the simpler presumptive form if the person has opted for presumptive taxation under section 58 and is eligible. A partnership firm or LLP and a company each have their own form. The forms are notified afresh, so confirm the form for the tax year on the income tax portal before filing.</p>",
-   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026 (consolidated text on file), section 263(1) and section 58. Form names follow past practice (ITR-3, ITR-4, ITR-5, ITR-6). Form names and numbers under the Income-tax Rules, 2026 were not confirmed in this session."
+   "a": "<p>For FY 2025-26 (AY 2026-27), the forms are:</p><ul><li><strong>ITR-3:</strong> an individual or HUF with business or professional income.</li><li><strong>ITR-4:</strong> a resident individual, HUF or firm (not an LLP) using presumptive taxation, with total income up to Rs 50 lakh.</li><li><strong>ITR-5:</strong> a partnership firm or LLP.</li><li><strong>ITR-6:</strong> a company, other than one claiming exemption for charitable or religious purposes.</li></ul><p>Returns for tax year 2026-27 come under section 263 of the Income-tax Act, 2025. Use the form notified for that year.</p>",
+   "basis": "Income-tax Rules, 1962, rule 12, as amended by CBDT Notification No. 45/2026 dated 30 March 2026; Income-tax Act, 2025, section 263(1)."
   },
   {
    "q": "How is advance tax worked out for a business?",
@@ -319,58 +319,59 @@
   },
   {
    "q": "Which ITR form should an individual file: ITR-1, ITR-2, ITR-3 or ITR-4?",
-   "a": "<p>Returns under the Income-tax Act, 2025 are filed under section 263 in the form the Rules prescribe for the tax year. In outline, the simplest form is for resident individuals with salary, one house property and other income within a limit; another is for individuals without business income who have capital gains, more than one house, foreign assets or income, or are non-resident or directors; another is for business or professional income; and the presumptive form is for residents using section 58. The forms and their conditions are notified each year, so check the current form instructions before filing.</p>",
-   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026 (consolidated text on file), section 263(1) and section 58. Form names follow past practice (ITR-1 to ITR-4); conditions are summarised and limits were not stated. Form names and numbers under the Income-tax Rules, 2026 were not confirmed in this session."
+   "a": "<p>For FY 2025-26 (AY 2026-27):</p><ul><li><strong>ITR-1:</strong> an ordinarily resident individual with total income up to Rs 50 lakh from salary or pension, up to two house properties, other sources such as interest, long-term gains under section 112A up to Rs 1.25 lakh and agricultural income up to Rs 5,000.</li><li><strong>ITR-2:</strong> no business income, but ITR-1 does not fit. Examples are non-residents, company directors, larger capital gains, and foreign assets or income.</li><li><strong>ITR-3:</strong> business or professional income.</li><li><strong>ITR-4:</strong> a resident using presumptive taxation, with total income up to Rs 50 lakh.</li></ul><p>Other conditions apply to ITR-1 and ITR-4, so check the form instructions. Returns for tax year 2026-27 use the form notified for that year.</p>",
+   "basis": "Income-tax Rules, 1962, rule 12, as amended by CBDT Notification No. 45/2026 dated 30 March 2026; Income-tax Act, 2025, section 263(1)."
   },
   {
    "q": "How does presumptive taxation for professionals work (old section 44ADA)?",
    "a": "<p>Under section 58(2) of the Income-tax Act, 2025 (Table, Sl. No. 3), a resident carrying on a specified profession, such as medicine, law, engineering, architecture or accountancy, whose gross receipts are within the limit in the Table can declare 50% of gross receipts, or a higher amount, as income instead of computing actual profit. Declaring lower income takes the person outside the scheme, with books of account under section 62 and possibly a tax audit under section 63. Advance tax is still payable.</p>",
-   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026 (consolidated text on file), section 58(2) (Table, Sl. No. 3), sections 62 and 63. This replaces section 44ADA of the 1961 Act. The receipts limit was not stated here."
+   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026, section 58(2) (Table, Sl. No. 3), sections 62 and 63. This replaces section 44ADA of the 1961 Act. Check the current rules and figures before acting."
   },
   {
    "q": "How is HRA exemption claimed?",
-   "a": "<p>Under the Income-tax Act, 2025, house rent allowance is exempt under Schedule III (Table, Sl. No. 12) to the extent the Rules prescribe, having regard to where the house is, if the employee actually pays rent for a house he or she lives in and does not own it. It is claimed through the employer with rent receipts, and the landlord's PAN where the rent crosses the prescribed level. It is not available under the new tax regime of section 202 (subject to any exception the Rules prescribe).</p>",
-   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026 (consolidated text on file), Schedule III (Table, Sl. No. 12) and section 202(2)(a)(ii). The computation formula, city list and limits are in the Rules and were not checked in this session."
+   "a": "<p>House rent allowance is exempt only if you actually pay rent for a house you live in and do not own. The exempt amount is the least of:</p><ul><li>the HRA received for the period you occupied the house;</li><li>rent paid less 10% of salary; and</li><li>50% of salary in Mumbai, Delhi, Kolkata, Chennai, Bengaluru, Hyderabad, Pune or Ahmedabad, or 40% elsewhere.</li></ul><p>Salary here includes dearness allowance if your terms of employment provide for it, and no other allowance or perquisite. Give your employer Form 124 (earlier Form 12BB). If rent for the year is over Rs 1 lakh, give the landlord's name, address and PAN, and state any relationship with the landlord. The exemption is not available under the new tax regime. These rules apply from tax year 2026-27; for FY 2025-26 the 50% limit covered only Mumbai, Delhi, Kolkata and Chennai.</p>",
+   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026, Schedule III (Table, Sl. No. 11) and section 202; Income-tax Rules, 2026, rules 205 and 279."
   },
   {
    "q": "What is the deduction for health insurance (old section 80D)?",
    "a": "<p>Under section 126 of the Income-tax Act, 2025, an individual or Hindu undivided family can deduct health insurance premiums paid for self, spouse, children and parents, and some preventive health check-up costs, within limits. Separate limits apply for parents and are higher where the insured person is a senior citizen. Premiums must be paid other than in cash, except check-ups. The deduction is not available under the new tax regime, because section 202 excludes Chapter VIII deductions other than those it names.</p>",
-   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026 (consolidated text on file), section 126 and section 202(2)(a)(xii). This replaces section 80D of the 1961 Act. Amounts were not stated here."
+   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026, section 126 and section 202(2)(a)(xii). This replaces section 80D of the 1961 Act. Check the current rules and figures before acting."
   },
   {
    "q": "Can I file my ITR after the due date, and what does it cost?",
    "a": "<p>Yes. Under section 263(4) of the Income-tax Act, 2025, a belated return can be filed within nine months from the end of the tax year, or before the assessment is completed, whichever is earlier. A late fee under section 428 and interest on unpaid tax apply. Filing late can also mean losing the right to carry forward certain losses (section 121). After that, an updated return under section 263(6) may still be possible, with extra tax. If a refund is due and both routes have closed, a condonation request is the remaining route.</p>",
-   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026 (consolidated text on file), sections 263(4), 263(6), 121 and 428. Late fee amounts were not stated. See our article on condonation of delay for ITR refunds."
+   "basis": "See our article on condonation of delay for ITR refunds. Check the current rules and figures before acting."
   },
   {
    "q": "What is an updated return (ITR-U)?",
    "a": "<p>Under section 263(6) of the Income-tax Act, 2025, an updated return can be filed within forty-eight months from the end of the financial year after the tax year, to report income missed or correct an error. Tax, interest and the additional tax under section 267 are payable, and the additional tax rises the later you file. It cannot reduce tax or increase a refund. It cannot be a return of loss, except where a loss return was filed on time and the update reduces that loss. It is not allowed in some cases, such as where an assessment or search proceeding is pending.</p>",
-   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026 (consolidated text on file), sections 263(6) and 267. Sub-section (6)(b) was substituted by the Finance Act, 2026. Additional tax percentages were not stated."
+   "basis": "Check the current rules and figures before acting."
   },
   {
    "q": "How are shares and mutual funds taxed: short-term or long-term?",
    "a": "<p>Under section 2(101) of the Income-tax Act, 2025, listed securities and units of equity-oriented funds are long-term if held for more than twelve months; most other assets need more than twenty-four months. Short-term gains on listed equity shares and equity fund units on which securities transaction tax is paid are taxed under section 196, and long-term gains on them under section 198, with an exempt amount each year. Units of a Specified Mutual Fund (mainly debt funds) acquired on or after 1 April 2023 are treated as short-term whatever the holding period (section 76). Check the rate for the date of sale.</p>",
-   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026 (consolidated text on file), sections 2(101), 76, 196 and 198. Rates and the exempt amount were not stated here."
+   "basis": "Check the current rules and figures before acting."
   },
   {
    "q": "Is indexation still available on sale of property?",
    "a": "<p>Long-term capital gains under section 197 of the Income-tax Act, 2025 are taxed without indexation. For land or a building acquired before 23 July 2024, a resident individual or Hindu undivided family can limit the tax to what it would be at the older rate with indexation (section 197(3), read with the indexed cost in section 72(2) and (8)), so in effect the lower of the two is paid. Non-residents do not get this option.</p>",
-   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026 (consolidated text on file), sections 72(2), 72(8) and 197(1) and (3)."
+   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026, sections 72(2), 72(8) and 197(1) and (3)."
   },
   {
    "q": "How can capital gains tax be saved by reinvesting (old section 54 and related)?",
    "a": "<p>Under section 82 of the Income-tax Act, 2025, an individual or Hindu undivided family can exempt long-term gain on a residential house by buying another house in India within one year before or two years after the sale, or building one within three years. Gain on land or buildings can be invested in specified bonds under section 85, and gain on other long-term assets can be exempt if the net sale price is invested in a house under section 86. Money not invested before the return is filed must be deposited in the notified scheme by the return due date. Each exemption has conditions, caps and a lock-in on the new asset.</p>",
-   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026 (consolidated text on file), sections 82, 85 and 86. These replace sections 54, 54EC and 54F of the 1961 Act. Caps were not stated here."
+   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026, sections 82, 85 and 86. These replace sections 54, 54EC and 54F of the 1961 Act. Check the current rules and figures before acting."
   },
   {
    "q": "Can capital losses be set off and carried forward?",
    "a": "<p>Under sections 108 and 111 of the Income-tax Act, 2025, a short-term capital loss can be set off against short-term or long-term gains, and a long-term capital loss only against long-term gains. Capital losses cannot be set off against salary, business or other income. Unused losses are carried forward for up to eight tax years, but only if the return for the year of loss was filed by its due date (section 121).</p>",
-   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026 (consolidated text on file), sections 108, 109, 111 and 121."
+   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026, sections 108, 109, 111 and 121."
   },
   {
    "q": "Can I claim a refund in a belated return?",
    "a": "<p>Yes. A refund is claimed by filing a return, and a belated return is a return.</p><p>For FY 2025-26 (AY 2026-27), still under the Income-tax Act, 1961, a belated return can be filed up to 31 December 2026, or before the assessment is completed if that is earlier.</p><p>For Tax Year 2026-27, under the 2025 Act, the time is nine months from the end of the tax year, that is up to 31 December 2027, or before the assessment is completed if earlier.</p><p>A late filing fee applies, and some losses cannot be carried forward if the return is filed after the due date. Early commentary on the 2025 Bill said a refund would need a return filed by the due date. We did not find that condition in the enacted text we read.</p>",
-   "basis": "Income-tax Act, 1961, sections 139(3), 139(4), 234F and 239(1); Income-tax Act, 2025 as amended by the Finance Act, 2026, sections 263(1), 263(4), 428 and 433 (consolidated texts on file)."
+   "basis": "Income-tax Act, 1961, sections 139(3), 139(4), 234F and 239(1); Income-tax Act, 2025 as amended by the Finance Act, 2026, sections 263(1), 263(4), 428 and 433."
   }
- ]
+ ],
+ "modified": "2026-12-29"
 }

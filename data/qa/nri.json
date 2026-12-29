@@ -8,7 +8,7 @@
  "service_name": "NRI taxation",
  "h1": "NRI taxation questions and answers: residential status, income and special provisions",
  "lead": "Questions NRIs ask us about residence and tax in India. Each answer names the section of the Income-tax Act, 2025 it rests on.",
- "status": "Updated till 27 December 2026. First batch 2 December 2026, with later additions. Tax answers follow the Income-tax Act, 2025 Gazette text. Rules and treaties are not covered. FEMA and RBI points are noted in the answer where used.",
+ "status": "Updated till 27 December 2026. First batch 2 December 2026, with later additions. Tax answers follow the Income-tax Act, 2025 Gazette text. Forms are given under the Income-tax Rules, 2026 where stated. Individual treaties are not covered. FEMA and RBI points are noted in the answer where used.",
  "cat": "cat-nri",
  "related": [
   [
@@ -135,12 +135,12 @@
   {
    "q": "How is capital gains tax worked out when an NRI sells property in India?",
    "a": "<p>Under section 72 of the Income-tax Act, 2025, the gain is the sale price less the cost of acquisition and improvement and the expenses of sale. Whether it is short-term or long-term depends on the holding period in section 2(101). Long-term gain is taxed under section 197 without indexation; the option of indexation for property bought before 23 July 2024 is for residents only. The buyer must deduct TDS, often on the full sale price rather than on the gain, unless the NRI obtains a lower deduction certificate under section 395. The NRI can claim reinvestment exemptions under section 82 or 85 where eligible and files a return to claim any excess TDS. See our guide on TDS on NRI property sales.</p>",
-   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026 (consolidated text on file), sections 2(101), 72, 82, 85, 197 and 395. Rates were not stated here."
+   "basis": "Check the current rules and figures before acting."
   },
   {
    "q": "What are Forms 15CA and 15CB, and when are they needed?",
-   "a": "<p>Under section 397(3)(d) of the Income-tax Act, 2025, a person paying any sum to a non-resident (other than a company) must furnish information about the payment in the prescribed form and manner, whether or not the sum is taxable. In practice this is the online declaration known as Form 15CA, supported for many taxable remittances by a chartered accountant's certificate known as Form 15CB. Some remittances need no forms. Banks ask for these before releasing the remittance.</p>",
-   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026 (consolidated text on file), section 397(3)(d). Form names and numbers under the Income-tax Rules, 2026 were not confirmed in this session. Form names follow past practice."
+   "a": "<p>They are now Form 145 and Form 146. Under section 397(3)(d) of the Income-tax Act, 2025, a person paying a non-resident (not a company) or a foreign company gives details of the payment online in Form 145 before the money is sent.</p><ul><li><strong>Part A:</strong> taxable, up to Rs 5 lakh in the tax year.</li><li><strong>Part B:</strong> taxable, above Rs 5 lakh, with an Assessing Officer's certificate.</li><li><strong>Part C:</strong> taxable, above Rs 5 lakh, with a chartered accountant's certificate in Form 146.</li><li><strong>Part D:</strong> not taxable.</li></ul><p>Form 145 is not needed where an individual's remittance does not need prior RBI approval, such as under the Liberalised Remittance Scheme, or for remittances listed in the rule. Banks may still ask for papers.</p>",
+   "basis": "Income-tax Act, 2025, section 397(3)(d); Income-tax Rules, 2026, rule 220; Income Tax Department FAQs on Form 145 and Form 146."
   },
   {
    "q": "How much can an NRI repatriate from an NRO account?",
@@ -149,18 +149,18 @@
   },
   {
    "q": "How does an NRI claim tax treaty (DTAA) benefits?",
-   "a": "<p>Under section 159(8) of the Income-tax Act, 2025, a non-resident can claim treaty relief only with a tax residency certificate from the government of the country of residence and the other documents and information prescribed, in practice Form 10F and sometimes a declaration of no permanent establishment in India. Where Indian tax is still paid, the NRI may claim credit for it in the country of residence under that country's rules. A resident who pays tax abroad claims foreign tax credit in India under section 159 by filing the prescribed form.</p>",
-   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026 (consolidated text on file), section 159, in particular sub-section (8). Form names and numbers under the Income-tax Rules, 2026 were not confirmed in this session. Form names follow past practice."
+   "a": "<p>Under section 159(8) of the Income-tax Act, 2025, a non-resident needs a tax residency certificate from the country of residence and the information prescribed in rule 75, given in Form 41 (earlier Form 10F). Rule 75 was replaced from 4 December 2026. Form 41 covers interest, dividends and other income, and gains on investments made on or after 1 April 2017. Form 41A covers gains on investments made before 1 April 2017. Claims on the sale of investments need more supporting documents.</p><p>Where Indian tax is still paid, the NRI may claim credit for it in the country of residence under that country's rules. A resident of India who pays tax abroad claims foreign tax credit in Form 44 (earlier Form 67).</p>",
+   "basis": "Income-tax Act, 2025, section 159; Income-tax Rules, 2026, rule 75 as substituted by CBDT Notification No. 161/2026 dated 4 December 2026, and rule 76."
   },
   {
    "q": "How can an NRI get a lower TDS certificate on a property sale?",
-   "a": "<p>Under section 395(1) of the Income-tax Act, 2025, the NRI applies to the Assessing Officer, online through TRACES, with a computation of the expected capital gain and supporting documents, before the sale. If the officer is satisfied, a certificate is issued and the buyer deducts at the rate in it during its validity. Apply early, because otherwise the buyer must deduct at the full rate on the sale.</p>",
-   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026 (consolidated text on file), section 395(1). This replaces section 197 of the 1961 Act. Form names and numbers under the Income-tax Rules, 2026 were not confirmed in this session. The form was known earlier as Form 13."
+   "a": "<p>Under section 395(1) of the Income-tax Act, 2025, the NRI applies to the Assessing Officer, online through TRACES in Form 128 (earlier Form 13), with a computation of the expected capital gain and supporting documents, before the sale. If the officer is satisfied, a certificate is issued and the buyer deducts at the rate in it during its validity. Apply early, because otherwise the buyer must deduct at the full rate on the sale.</p>",
+   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026, section 395(1), which replaces section 197 of the 1961 Act; Income-tax Rules, 2026, rule 213 and Form 128."
   },
   {
    "q": "After I become an NRI, can my business in India still run?",
-   "a": "<p>Generally yes, but the form of the business matters and FEMA conditions apply.</p><p>An NRI or OCI may contribute capital to a firm or proprietary concern in India on a non-repatriation basis, meaning the capital cannot be taken out of India as repatriable funds. This is not open where the concern is engaged in certain activities, which include agricultural or plantation activity and print media; check the full current list for your line of business. A company or LLP follows other rules.</p><p>Income from the business in India remains taxable in India. Tell your bank, so that your accounts can be changed to NRO, and update other registrations where needed.</p>",
-   "basis": "Foreign Exchange Management (Non-debt Instruments) Rules, 2019, rule 12 and Schedule IV; Income-tax Act, 2025, section 9. The FEMA text was seen only in search extracts, and the full list of excluded activities was not checked. Please confirm the current rules before acting."
+   "a": "<p>Generally yes, but the form of the business matters and FEMA conditions apply.</p><p>An NRI or OCI may contribute capital to a firm or proprietary concern in India on a non-repatriation basis, meaning the capital cannot be taken out of India as repatriable funds. This is not open where the firm or concern is engaged in agricultural or plantation activity, print media or real estate business. A company or LLP follows other rules.</p><p>Income from the business in India remains taxable in India. Tell your bank, so that your accounts can be changed to NRO, and update other registrations where needed.</p>",
+   "basis": "Foreign Exchange Management (Non-debt Instruments) Rules, 2019, rule 12 and Schedule IV, Part B; Income-tax Act, 2025, section 9. Confirm the current FEMA position before acting."
   },
   {
    "q": "Can an NRI continue to use a resident savings account?",
@@ -175,22 +175,22 @@
   {
    "q": "What is the cost of an inherited or gifted property when an NRI sells it?",
    "a": "<p>It is not nil. Where the property came to you by gift, will, succession or inheritance, your cost is the cost at which the previous owner acquired it, plus improvements made by them or by you. The previous owner means the last one who acquired it other than in one of these ways. If the previous owner acquired it before 1 April 2001, you may take its fair market value on 1 April 2001 instead; for land or building this cannot exceed the stamp duty value on that date, where one is available. The previous owner's holding period is added to yours. Inheriting the property is not itself taxed; tax arises when you sell.</p>",
-   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026 (consolidated text on file), sections 2(101), 73, 90 and 92."
+   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026, sections 2(101), 73, 90 and 92."
   },
   {
    "q": "Is the holding period counted from the allotment letter or from possession?",
    "a": "<p>It depends on your documents. For an under-construction flat, the allotment letter, the registered agreement and possession can fall years apart. The date from which you held the asset turns on the rights each document gave you, and the point has been disputed. Do not assume the possession date. Have the allotment letter, agreement and payment record reviewed before working out whether the gain is long-term (held more than 24 months).</p>",
-   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026 (consolidated text on file), section 2(101) for the 24-month test. The allotment question depends on facts and case law, which is not set out here."
+   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026, section 2(101) for the 24-month test. The allotment question depends on facts and case law, which is not set out here."
   },
   {
    "q": "I have a lower TDS certificate. What if the buyer backs out?",
    "a": "<p>A certificate is issued for a particular transaction and buyer. If the deal falls through or the buyer changes, do not use it for the new buyer. Apply again with the new details, and allow time for this before the next payment is due.</p>",
-   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026 (consolidated text on file), section 395(1); Form 128 practice."
+   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026, section 395(1); Form 128 practice."
   },
   {
    "q": "Can an NRI choose 20% with indexation instead of 12.5% without indexation?",
    "a": "<p>No. For land or building acquired before 23 July 2024, the Act protects a resident individual or HUF: if tax at 12.5% without indexation is more than tax at 20% with indexation, the excess is ignored. This does not extend to a non-resident, who pays 12.5% without indexation on a long-term gain, plus surcharge and cess. Your status is that of the tax year of the sale.</p>",
-   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026 (consolidated text on file), section 197(1) and (3)."
+   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026, section 197(1) and (3)."
   },
   {
    "q": "Is the USD 1 million limit separate for NRO savings, sale proceeds and inheritance?",
@@ -200,12 +200,13 @@
   {
    "q": "I inherited a flat in India. Can I sell it and take the money abroad?",
    "a": "<p>Generally yes. First get the property into your name or establish your right to it (will, succession documents, society transfer, mutation). Then sell it; the buyer deducts TDS as for any non-resident seller. The proceeds go to your NRO account and can be remitted within the USD 1 million yearly limit after tax, with a declaration, proof of inheritance and Forms 145 and 146 as required.</p>",
-   "basis": "Same basis as the repatriation answers on our NRI taxation page: RBI Master Direction 13 (updated 29 Jun 2026) and RBI FAQs (16 Jan 2025). Income-tax Act, 2025 as amended by the Finance Act, 2026 (consolidated text on file), sections 73 and 395."
+   "basis": "Same basis as the repatriation answers on our NRI taxation page: RBI Master Direction 13 (updated 29 Jun 2026) and RBI FAQs (16 Jan 2025). Income-tax Act, 2025 as amended by the Finance Act, 2026, sections 73 and 395."
   },
   {
    "q": "Should I reinvest to save capital gains tax, or pay the tax and repatriate?",
    "a": "<p>Compare both before the sale. For a residential house, section 82 (formerly section 54) exempts the long-term gain to the extent reinvested in a residential house in India, bought within one year before or two years after the sale, or constructed within three years. Money not yet used by the time you file must be deposited under the Capital Gains Account Scheme, by the return due date. Section 85 (formerly section 54EC) exempts gain on land or building invested within six months in specified bonds, up to Rs 50 lakh; the exemption is lost if the bonds are sold, converted into money or borrowed against within five years. Weigh the tax saved against money locked in India, the return it earns and when you need it abroad. Sometimes paying the tax and remitting is the better choice.</p>",
-   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026 (consolidated text on file), sections 82 and 85."
+   "basis": "Income-tax Act, 2025 as amended by the Finance Act, 2026, sections 82 and 85."
   }
- ]
+ ],
+ "modified": "2026-12-29"
 }

@@ -394,7 +394,7 @@
   {
    "q": "Can Tally Prime work directly with the GST portal?",
    "a": "<p>Recent Tally Prime releases offer connected GST features, such as uploading GSTR-1, downloading GSTR-2A or 2B for reconciliation, and generating e-invoices and e-way bills, using the taxpayer's GST login. Older releases can still export returns in the portal's JSON or Excel format for upload. Check which features your release supports, and keep the GST login with the person responsible for filing.</p>",
-   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Features vary by Tally release. Not checked against the official text in this session."
+   "basis": "Professional practice guidance from Vaz & Associates. It is not a statutory position and relies on no section, rate or threshold. Features vary by Tally release. Check the current rules and figures before acting."
   },
   {
    "q": "What are some Google Apps Script examples for finance work?",
@@ -411,5 +411,6 @@
    "a": "<p>Fees depend on your work, so we quote after understanding it. Please <a href=\"../../contact/\">contact us</a> for a quote.</p>",
    "basis": "Vaz & Associates practice. Not a statutory position."
   }
- ]
+ ],
+ "modified": "2026-12-29"
 }
